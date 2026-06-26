@@ -1,0 +1,176 @@
+{
+    "items": [
+        {
+            "shift_name": " Shift",
+            "shift_code": null,
+            "allowance_name": "HA",
+            "amount": 5
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "HA",
+            "amount": 6
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "HA",
+            "amount": 7
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "SA",
+            "amount": 76
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "SA",
+            "amount": 3
+        },
+        {
+            "shift_name": "Morning Shift",
+            "shift_code": null,
+            "allowance_name": "Shift Allowance",
+            "amount": 1500
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "Shift Allowance",
+            "amount": 867
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "Shift Allowance",
+            "amount": 3
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "Meal Allowance",
+            "amount": 87
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "Meal Allowance",
+            "amount": 4
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "Overtime Allowance",
+            "amount": 98
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "Overtime Allowance",
+            "amount": 54
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "Special Allowance",
+            "amount": 77
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "Special Allowance",
+            "amount": 4
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "Health Allowance",
+            "amount": 87
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "Health Allowance",
+            "amount": 34
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "Daily Allowance",
+            "amount": 78
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "Daily Allowance",
+            "amount": 43
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "Transport Allowance",
+            "amount": 56
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "Transport Allowance",
+            "amount": 32
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "house allowance",
+            "amount": 32
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "AA",
+            "amount": 45
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "allowance_name": "AA",
+            "amount": 43
+        },
+        {
+            "shift_name": "Night Shift",
+            "shift_code": null,
+            "allowance_name": "er",
+            "amount": 87
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "allowance_name": "er",
+            "amount": 87
+        }
+    ],
+    "hasMore": true,
+    "limit": 25,
+    "offset": 0,
+    "count": 25,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCES_GETJOIN"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCES_GETJOIN"
+        },
+        {
+            "rel": "next",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCES_GETJOIN?offset=25"
+        }
+    ]
+}

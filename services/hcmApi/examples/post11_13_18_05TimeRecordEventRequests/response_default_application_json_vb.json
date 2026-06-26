@@ -1,0 +1,390 @@
+{
+    "timeRecordEventRequestId": 300001803926979,
+    "processMode": "TIME_SUBMIT",
+    "processInline": "Y",
+    "timeRecordEvent": [
+        {
+            "comment": "Time Entry Test",
+            "crudStatusValue": 0,
+            "personId": "300000322476169",
+            "referenceDate": null,
+            "reporterId": "60004",
+            "reporterIdType": "PERSON",
+            "startTime": "2024-02-12T08:00:00.000-08:00",
+            "stopTime": "2024-02-12T16:00:00.000-08:00",
+            "subresourceId": 300000322476182,
+            "timeRecordEventId": 300001803926980,
+            "timeRecordEventRequestId": 300001803926979,
+            "timeRecordId": null,
+            "timeRecordVersion": null,
+            "operationType": "ADD",
+            "assignmentNumber": "E60004",
+            "eventStatusValue": 5,
+            "eventStatus": "COMPLETE",
+            "measure": 8,
+            "changeReason": null,
+            "timeRecordEventAttribute": [
+                {
+                    "timeAttributeFieldId": 300000050048742,
+                    "timeRecordEventAttributeId": 300001803926981,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "300000322436882",
+                    "changeReason": null,
+                    "attributeName": "PJC_PROJECT_ID",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926981",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926981",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926981/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "timeAttributeFieldId": 300000050048744,
+                    "timeRecordEventAttributeId": 300001803926982,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "100002471920507",
+                    "changeReason": null,
+                    "attributeName": "PJC_TASK_ID",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926982",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926982",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926982/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "timeAttributeFieldId": 300000076439809,
+                    "timeRecordEventAttributeId": 300001803926983,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "300000047429450 - ST",
+                    "changeReason": null,
+                    "attributeName": "PJC_EXPENDITURE_TYPE_NAME",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926983",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926983",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926983/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "timeAttributeFieldId": 300000050048743,
+                    "timeRecordEventAttributeId": 300001803926984,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "300000047370493",
+                    "changeReason": null,
+                    "attributeName": "PJC_PROJECT_UNIT",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926984",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926984",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926984/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "timeAttributeFieldId": 300000050051422,
+                    "timeRecordEventAttributeId": 300001803926985,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "300000047429450",
+                    "changeReason": null,
+                    "attributeName": "PJC_EXPENDITURE_TYPE_ID",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926985",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926985",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926985/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "timeAttributeFieldId": 300000050051423,
+                    "timeRecordEventAttributeId": 300001803926986,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "ST",
+                    "changeReason": null,
+                    "attributeName": "PJC_SYSTEM_LINKAGE_FUNCTION",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926986",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926986",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926986/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "timeAttributeFieldId": 300000050051424,
+                    "timeRecordEventAttributeId": 300001803926987,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "Regular Hours US TL",
+                    "changeReason": null,
+                    "attributeName": "PayrollTimeType",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926987",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926987",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926987/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "timeAttributeFieldId": 300001690746250,
+                    "timeRecordEventAttributeId": 300001803926988,
+                    "timeRecordEventId": 300001803926980,
+                    "attributeValue": "Test Director",
+                    "changeReason": null,
+                    "attributeName": "JOB_OVERRIDE",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926988",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item",
+                            "properties": {
+                                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                            }
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926988",
+                            "name": "timeRecordEventAttribute",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                            "name": "timeRecordEvent",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "lov",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute/300001803926988/lov/HcmLookupPVO1",
+                            "name": "HcmLookupPVO1",
+                            "kind": "collection"
+                        }
+                    ]
+                }
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                    "name": "timeRecordEvent",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980",
+                    "name": "timeRecordEvent",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979",
+                    "name": "timeRecordEventRequests",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/lov/HcmLookupPVO1",
+                    "name": "HcmLookupPVO1",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventAttribute",
+                    "name": "timeRecordEventAttribute",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent/300001803926980/child/timeRecordEventMessage",
+                    "name": "timeRecordEventMessage",
+                    "kind": "collection"
+                }
+            ]
+        }
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979",
+            "name": "timeRecordEventRequests",
+            "kind": "item",
+            "properties": {
+                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+            }
+        },
+        {
+            "rel": "canonical",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979",
+            "name": "timeRecordEventRequests",
+            "kind": "item"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/hcmRestApi/resources/11.13.18.05/timeRecordEventRequests/300001803926979/child/timeRecordEvent",
+            "name": "timeRecordEvent",
+            "kind": "collection"
+        }
+    ]
+}

@@ -1,0 +1,600 @@
+<oj-sp-welcome-page id="oj-sp-wp1" page-title=" Setup & Configuration"
+  illustration-background="[[ $variables.illustrationBackground ]]"
+  illustration-foreground="[[ $variables.illustrationForeground ]]" background-color="dark-pebble"
+  description-text="Configure System Parameters and Shift Definitions">
+
+  <div class="oj-flex">
+    <div class="oj-flex-item oj-sm-12 oj-md-12">
+
+      <!-- System Configuration Heading -->
+      <div style="margin-bottom: 1rem;">
+        <h3 style="margin: 0; font-weight: 600; font-size: 1.25rem; color: var(--oj-ux-eds-text-color-primary);">
+          System Configuration
+        </h3>
+      </div>
+
+      <!-- SECTION 1 -->
+      <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:1px solid #E0E0E0;">
+        <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Integration Configuration</h6>
+      </div>
+      <oj-form-layout direction="row" max-columns="3" label-edge="top">
+
+        <oj-select-single label-hint="OTL Implementation Status" data="[[ $variables.otlImplementStatusADP ]]">
+        </oj-select-single>
+        <oj-select-single label-hint="Enable Clearance Account" data="[[ $variables.clearanceAccountADP ]]">
+        </oj-select-single>
+        <oj-input-text label-hint="Clearance Account Code"></oj-input-text>
+
+      </oj-form-layout>
+
+
+      <!-- SECTION 2  -->
+      <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+        <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Validation & Tolerance Settings</h6>
+      </div>
+      <oj-form-layout direction="row" max-columns="3" label-edge="top">
+
+        <oj-input-text label-hint="PO Overage Tolerance (%)"></oj-input-text>
+        <oj-input-text label-hint="PO Underage Tolerance (%)"></oj-input-text>
+        <oj-select-single label-hint="Error Handling Preference" data="[[ $variables.ErrorPreferenceListADP ]]">
+        </oj-select-single>
+
+      </oj-form-layout>
+
+      <!-- SECTION 3 Allowance  Definitions -->
+      <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+        <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Allowance Definitions</h6>
+      </div>
+      <oj-form-layout direction="column" label-edge="top" class="oj-formlayout-full-width">
+
+
+        <!-- Save Button -->
+
+        <div class="oj-flex oj-helper-justify-content-flex-end oj-helper-text-align-center">
+          <div class="oj-flex-item oj-sm-flex-initial">
+            <oj-button style="margin-right:0.5rem;" label="Save" chroming="callToAction" class="oj-button-sm"
+              on-oj-action="[[$listeners.buttonAction17]]">
+              <span class="oj-ux-ico-save" slot="startIcon"></span>
+            </oj-button>
+          </div>
+          <oj-button label="Add Allowance" style="margin-right:0.5rem;" chroming="callToAction" class="oj-button-sm"
+            on-oj-action="[[$listeners.buttonAction16]]">
+            <span class="oj-ux-ico-plus" slot="startIcon"></span>
+          </oj-button>
+
+        </div>
+        <oj-table id="allowanceTable" class="oj-lg-width-full oj-sm-width-full" style="max-height:340px; overflow:auto;"
+          data="[[ $variables.AllowanceDefinitionADP ]]" edit-mode="rowEdit" selection-mode.row="single" display="grid"
+          on-oj-before-row-edit="[[$listeners.tableBeforeRowEdit3]]"
+          on-oj-before-row-edit-end="[[$listeners.tableBeforeRowEditEnd3]]"
+          columns='[{"headerText":"Allowance Name","field":"p_allowance_name","template":"AllowanceName","headerStyle":"background-color:black;color:white;"},{"headerText":"Allowance Code","field":"p_allowance_code","template":"AllowanceCode","headerStyle":"background-color:black;color:white;"},{"headerText":"Unit","field":"p_unit","template":"Unit","headerStyle":"background-color:black;color:white;"},{"headerText":"Type","field":"p_type","template":"Type","headerStyle":"background-color:black;color:white;"}]'>
+
+  <!-- Allowance Name -->
+  <template slot="AllowanceName">
+    <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+      <oj-bind-text value="[[ $current.row.p_allowance_name ]]"></oj-bind-text>
+    </oj-bind-if>
+
+    <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+      <oj-input-text value="{{ $variables.newAllowanceRow.p_allowance_name }}"></oj-input-text>
+    </oj-bind-if>
+  </template>
+
+  <!-- Allowance Code -->
+  <template slot="AllowanceCode">
+    <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+      <oj-bind-text value="[[ $current.row.p_allowance_code ]]"></oj-bind-text>
+    </oj-bind-if>
+
+    <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+      <oj-input-text value="{{ $variables.newAllowanceRow.p_allowance_code }}"></oj-input-text>
+    </oj-bind-if>
+  </template>
+
+  <!-- Unit -->
+  <template slot="Unit">
+    <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+      <oj-bind-text value="[[ $current.row.p_unit ]]"></oj-bind-text>
+    </oj-bind-if>
+
+    <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+      <oj-select-single
+        data="[[ $variables.AllowanceStaticUnitADP ]]"
+        value="{{ $variables.newAllowanceRow.p_unit }}">
+      </oj-select-single>
+    </oj-bind-if>
+  </template>
+
+  <!-- Type -->
+  <template slot="Type">
+    <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+      <oj-bind-text value="[[ $current.row.p_type ]]"></oj-bind-text>
+    </oj-bind-if>
+
+    <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+      <oj-select-single
+        data="[[ $variables.AllowanceTypeADP ]]"
+        item-text="value"
+        value="{{ $variables.newAllowanceRow.p_type }}">
+      </oj-select-single>
+    </oj-bind-if>
+  </template>
+
+  <!-- Actions -->
+  <!-- <template slot="Actions">
+    <span
+      class="oj-ux-ico-trash"
+      style="cursor:pointer"
+      on-click="[[$listeners.iconClick4]]">
+    </span>
+  </template> -->
+
+</oj-table>
+
+
+
+
+
+
+
+      </oj-form-layout>
+      <!-- SECTION 4 Shift Definitions -->
+      <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+        <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Shift Definitions</h6>
+      </div>
+      <oj-form-layout direction="column" label-edge="top" class="oj-formlayout-full-width">
+
+        <div class="oj-flex oj-helper-justify-content-flex-end oj-helper-text-align-center">
+
+          <oj-button label="Add Shift" chroming="callToAction" class="oj-button-sm"
+            on-oj-action="[[$listeners.buttonAction]]">
+            <span class="oj-ux-ico-plus" slot="startIcon"></span>
+          </oj-button>
+        </div>
+
+
+        <oj-table style="max-height:340px; overflow:auto;" class="oj-lg-width-full oj-sm-width-full"
+          selection-mode.row="single" edit-mode="rowEdit" on-oj-before-row-edit="[[$listeners.tableBeforeRowEdit]]"
+          on-oj-before-row-edit-end="[[$listeners.tableBeforeRowEditEnd]]" display="grid"
+          columns='[{"headerText":"Shift Name","field":"p_shift_name","template":"Shift Name","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Shift Code","field":"p_shift_code","template":"Shift Code","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Start Time","field":"p_start_time","template":"Start Time","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"End Time","field":"p_end_time","template":"End Time","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Duration Hours","field":"p_duration_hours","template":"Duration Hours","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Actions","template":"Actions","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"}]'
+          data="[[ $variables.shiftDataADP ]]">
+
+          <!-- Shift Name Template -->
+          <template slot="Shift Name">
+            <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+              <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+            </oj-bind-if>
+            <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+              <oj-input-text value="{{ $variables.shift_definition.p_shift_name }}"></oj-input-text>
+            </oj-bind-if>
+          </template>
+
+          <!-- Shift Code Template -->
+          <template slot="Shift Code">
+            <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+              <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+            </oj-bind-if>
+            <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+              <oj-input-text value="{{ $variables.shift_definition.p_shift_code }}"></oj-input-text>
+            </oj-bind-if>
+          </template>
+
+          <!-- Start Time Template -->
+          <template slot="Start Time">
+            <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+              <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+            </oj-bind-if>
+
+            <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+              <div class="oj-flex" style="position:relative;">
+                <oj-input-time id="StartTimeInput" value="{{ $variables.shift_definition_start_time_iso }}"
+                  placeholder="HH:mm" style="width:100%; padding-right:32px;"
+                  on-value-changed="[[$listeners.inputDateTimeValue]]" converter='{
+            "type": "datetime",
+            "options": {
+              "hour": "2-digit",
+              "minute": "2-digit",
+              "hour12": false
+            }
+          }'>
+                </oj-input-time>
+
+                <span
+          class="oj-ux-ico-clock oj-icon"
+          title="Select Start Time"
+          on-click="[[$listeners.iconClick5]]"
+          style="position:absolute; right:8px; top:50%;
+                 transform:translateY(-50%); cursor:pointer; pointer-events:auto;">
+        </span>
+              </div>
+            </oj-bind-if>
+          </template>
+
+          <!-- End Time Template -->
+          <template slot="End Time">
+            <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+              <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+            </oj-bind-if>
+
+            <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+              <div class="oj-flex" style="position:relative;">
+                <oj-input-time id="endTimeInput" value="{{ $variables.shift_definition_end_time_iso }}"
+                  placeholder="HH:mm" style="width:100%; padding-right:32px;"
+                  on-value-changed="[[$listeners.inputDateTimeValue2]]" converter='{
+            "type": "datetime",
+            "options": {
+              "hour": "2-digit",
+              "minute": "2-digit",
+              "hour12": false
+            }
+          }'>
+                </oj-input-time>
+
+                <span
+          class="oj-ux-ico-clock oj-icon"
+          title="Select End Time"
+          on-click="[[$listeners.iconClick6]]"
+          style="position:absolute; right:8px; top:50%;
+                 transform:translateY(-50%); cursor:pointer; pointer-events:auto;">
+        </span>
+              </div>
+            </oj-bind-if>
+          </template>
+
+          <!-- Duration Hours Template -->
+          <template slot="Duration Hours">
+            <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+              <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+            </oj-bind-if>
+
+            <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+              <oj-input-number value="{{ $variables.shift_definition.p_duration_hours }}" readonly="true">
+              </oj-input-number>
+            </oj-bind-if>
+          </template>
+
+          <!-- Actions Template -->
+       
+<template slot="Actions">
+  <oj-button chroming="borderless"
+    on-oj-action="[[$listeners.buttonAction23]]"
+    >
+    <span class="oj-ux-ico-action" slot="startIcon"></span>
+  </oj-button>
+</template>
+        </oj-table>
+
+
+
+
+
+
+      </oj-form-layout>
+      <!-- shift definition action popup  -->
+     <oj-popup id="action">
+  <oj-form-layout columns="1">
+
+    <!-- Add Allowance -->
+    <oj-button
+      chroming="callToAction"
+      on-oj-action="[[$listeners.buttonAction14]]" class="oj-button-sm">
+      <span class="oj-ux-ico-plus" slot="startIcon"></span>
+      Add Allowance
+    </oj-button>
+
+    <!-- Delete Shift -->
+    <oj-button
+      chroming="callToAction"
+      on-oj-action="[[$listeners.buttonAction2]]" class="oj-button-sm">
+      <span class="oj-ux-ico-trash" slot="startIcon"></span>
+      Delete 
+    </oj-button>
+
+  </oj-form-layout>
+</oj-popup>
+
+
+
+      <!-- SECTION 4 Timesheet Approval Configuration -->
+      <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+        <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Timesheet Approval Configuration</h6>
+      </div>
+      <oj-form-layout direction="row" max-columns="3" label-edge="top">
+
+        <oj-select-single label-hint="Default Approval Method" data="[[ $variables.TimesheetApprovalADP ]]">
+        </oj-select-single>
+        <oj-input-text label-hint="Approval Threshold (Hours)"></oj-input-text>
+        <oj-input-text label-hint="Notification Email">
+        </oj-input-text>
+
+      </oj-form-layout>
+
+      <!-- SECTION 5 Integration Endpoints -->
+      <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+        <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Integration Endpoints</h6>
+      </div>
+      <oj-form-layout direction="column" label-edge="top" class="oj-formlayout-full-width">
+        <div class="oj-flex oj-helper-justify-content-flex-end oj-helper-text-align-center ">
+          <oj-button label="Save" chroming="callToAction" style="margin-right:0.5rem;" class="oj-button-sm"
+            on-oj-action="[[$listeners.buttonAction4]]">
+            <span class="oj-ux-ico-save" slot="startIcon"></span>
+          </oj-button>
+          <oj-button label="Add Endpoints" chroming="callToAction" class="oj-button-sm"
+            on-oj-action="[[$listeners.buttonAction3]]">
+            <span class="oj-ux-ico-plus" slot="startIcon"></span>
+          </oj-button>
+        </div>
+
+        <oj-table style="max-height:340px; over-flow:auto;"
+          class="oj-lg-width-full oj-lg-margin-2x-top oj-lg-margin-3x-bottom oj-sm-width-full"
+          data="[[ $variables.integrationEndpointADP ]]"
+          columns='[{"headerText":"Module","field":"p_module","template":"Module","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"API Endpoint","field":"p_api_endpoint","template":"API Endpoint","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Status","field":"p_status","template":"Status","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Last Sync","field":"p_last_sync","template":"Last Sync","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Test Connection","template":"Test Connection","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Actions","template":"Actions","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"}]'
+          on-oj-before-row-edit="[[$listeners.tableBeforeRowEdit2]]"
+          on-oj-before-row-edit-end="[[$listeners.tableBeforeRowEditEnd2]]" edit-mode="rowEdit" display="grid">
+
+
+          <template slot="Module">
+            <oj-bind-if test='[[$current.mode=="navigation"]]'>
+              <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+            </oj-bind-if>
+            <oj-bind-if test='[[$current.mode=="edit"]]'>
+              <oj-input-text label-hint="Module" value="{{ $variables.integration_endpoint.p_module }}">
+              </oj-input-text>
+            </oj-bind-if>
+          </template>
+          <template slot="API Endpoint">
+            <oj-bind-if test='[[$current.mode=="navigation"]]'>
+              <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+            </oj-bind-if>
+            <oj-bind-if test='[[$current.mode=="edit"]]'>
+              <oj-input-text label-hint="API Endpoint" value="{{ $variables.integration_endpoint.p_api_endpoint }}">
+              </oj-input-text>
+            </oj-bind-if>
+          </template>
+
+          <template slot="Status">
+            <oj-bind-if test='[[$current.mode=="navigation"]]'>
+              <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+            </oj-bind-if>
+            <oj-bind-if test='[[$current.mode=="edit"]]'>
+
+              <oj-select-single label-hint="Select (Single)" data="[[ $variables.integrateEndpointStatusListADP ]]"
+                value="{{ $variables.integration_endpoint.p_status }}"></oj-select-single>
+            </oj-bind-if>
+          </template>
+          <template slot="Last Sync">
+            <oj-bind-if test='[[$current.mode=="navigation"]]'>
+              <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+            </oj-bind-if>
+            <oj-bind-if test='[[$current.mode=="edit"]]'>
+              <oj-input-date label-hint="Date Time" value="{{ $variables.integration_endpoint.p_last_sync }}">
+              </oj-input-date>
+            </oj-bind-if>
+          </template>
+
+          <template slot="Test Connection">
+            <oj-button label="Test Connection" chroming="outlined" class="oj-button-sm"></oj-button>
+
+          </template>
+          <template slot="Actions">
+            <span class="oj-ux-ico-delete-all" slot="startIcon" on-click="[[$listeners.buttonAction13]]"></span>
+
+          </template>
+
+        </oj-table>
+
+        <!-- Button Row -->
+        <div class="oj-flex oj-sm-flex-direction-row oj-sm-justify-content-start">
+
+          <oj-button label="Save Configuration" chroming="callToAction" style="margin-right:0.45rem; "
+            class="oj-button-sm">
+          </oj-button>
+
+
+          <oj-button label="Reset to Default" chroming="callToAction" style="margin-right:0.45rem" class="oj-button-sm">
+          </oj-button>
+
+          <oj-button label="Export Settings" chroming="callToAction" class="oj-button-sm">
+          </oj-button>
+
+        </div>
+
+        <!-- Bottom Horizontal Line -->
+        <hr style="margin-top:16px;" />
+
+      </oj-form-layout>
+
+      <!-- Add allowance dialog -->
+      <oj-dialog dialog-title="Create Allowance" id="oj-dialog-1532492421-1" style="width:900px; max-width:90%;"
+        modality="modeless">
+
+        <div slot="body" class="oj-sm-padding-4x">
+
+          <!-- Add button row -->
+          <div class="oj-flex oj-sm-justify-content-flex-end oj-sm-margin-3x-bottom">
+            <oj-button chroming="callToAction" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction7]]">
+              <span slot="startIcon" class="oj-ux-ico-plus"></span>
+              Add
+            </oj-button>
+          </div>
+
+          <div>
+
+
+            <oj-bind-if test="[[ $variables.createAllowanceInputs.length === 0 ]]">
+              <p
+                class="oj-typography-body-md oj-text-color-secondary oj-sm-margin-2x-bottom oj-helper-text-align-center">
+                Not yet created. Click <strong>Add</strong> to create a new allowance.
+              </p>
+            </oj-bind-if>
+
+            <!-- When rows exist => show the input fields -->
+            <oj-bind-if test="[[ $variables.createAllowanceInputs.length > 0 ]]">
+              <oj-bind-for-each data="[[ $variables.createAllowanceInputs ]]">
+                <template>
+                  <div
+                    style="display:flex;justify-content:space-between;align-items:center; gap:1rem; margin-bottom:8px;">
+
+                    <oj-input-text label-hint="Allowance Code" value="{{ $current.data.p_allowance_code }}"
+                      class="oj-flex-item">
+                    </oj-input-text>
+
+                    <oj-input-text label-hint="Allowance Name" value="{{ $current.data.p_allowance_name }}"
+                      class="oj-flex-item">
+                    </oj-input-text>
+
+                    <oj-button chroming="danger" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction11]]">
+                      <span class="oj-ux-ico-delete-all" slot="startIcon"></span>
+                    </oj-button>
+
+                  </div>
+                </template>
+              </oj-bind-for-each>
+            </oj-bind-if>
+          </div>
+
+          <div class="oj-flex oj-helper-justify-content-flex-end oj-helper-text-align-center "
+            style="margin-bottom:0.4rem;">
+
+            <oj-button chroming="callToAction" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction8]]">
+              <span slot="startIcon" class="oj-ux-ico-save"></span>
+              Save
+            </oj-button>
+          </div>
+
+          <!-- Table -->
+          <div class="oj-sm-margin-top-4x">
+            <oj-table display="grid" style="height:250px;"
+              columns='[{"headerText":"allowance_id","field":"allowance_id","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"allowance_code","field":"allowance_code","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"allowance_name","field":"allowance_name","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"}]'
+              class="oj-sm-width-full" data="[[$variables.getCWKALLOWANCESTYPE2ListSDP]]">
+            </oj-table>
+          </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div slot="footer" class="oj-flex oj-sm-justify-content-flex-end">
+          <oj-button chroming="callToAction" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction10]]">
+            Submit
+          </oj-button>
+
+          <oj-button chroming="solid" class="oj-button-sm oj-sm-margin-start-2x"
+            on-oj-action="[[$listeners.buttonAction5]]">
+            Cancel
+          </oj-button>
+
+        </div>
+
+      </oj-dialog>
+      <!-- add shift dialog -->
+      <oj-dialog dialog-title="Shift Allowances" id="oj-dialog-1532492421-2" style="width:900px; max-width:90%;">
+
+        <div slot="body">
+
+
+          <!-- ✅ DYNAMIC ALLOWANCE INPUT ROWS (OUTSIDE TABLE) -->
+          <oj-bind-for-each data="[[ $variables.dynamicAllowanceInputs ]]">
+            <template>
+
+              <!-- FORM + BUTTON IN ONE ROW -->
+              <div class="oj-flex oj-sm-align-items-flex-end">
+
+                <!-- FORM (TAKES FULL AVAILABLE WIDTH) -->
+                <div class="oj-flex-item oj-sm-12 oj-md-11">
+                  <oj-form-layout columns="2" label-edge="top">
+
+                    <oj-select-single label-hint="Allowance Name" value="{{ $current.data.allowance_id }}"
+                      options-keys.value="allowance_id" options-keys.label="allowance_name" item-text="allowance_name"
+                      data="[[$variables.getCWKALLOWANCESTYPE2ListSDP6]]">
+</oj-select-single>
+
+
+
+
+                    <oj-input-number label-hint="Amount" value="{{ $current.data.amount }}">
+                    </oj-input-number>
+
+                  </oj-form-layout>
+                </div>
+
+                <!-- + BUTTON (RIGHT SIDE) -->
+                <div class="oj-flex-item oj-sm-flex-initial oj-margin-start-sm oj-sm-padding-10x-bottom"
+                  style="margin-left:2.5px;">
+
+                  <!-- Show + button only on last row -->
+                  <oj-bind-if test="[[ $current.index === $variables.dynamicAllowanceInputs.length - 1 ]]">
+                    <oj-button display="icons" chroming="callToAction" class="oj-button-sm"
+                      on-oj-action="[[$listeners.buttonAction19]]">
+                      <span class="oj-ux-ico-plus" slot="startIcon"></span>
+                    </oj-button>
+                  </oj-bind-if>
+
+                  <!-- Show delete button if more than 1 row -->
+                  <oj-bind-if test="[[ $variables.dynamicAllowanceInputs.length > 1 ]]">
+                    <oj-button chroming="borderless" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction20]]"
+                      :data-row-id="[[ $current.data.id ]]" style="margin-left:5px;">
+                      <span class="oj-ux-ico-trash" slot="startIcon"></span>
+                    </oj-button>
+                  </oj-bind-if>
+
+                </div>
+
+              </div>
+
+            </template>
+          </oj-bind-for-each>
+
+
+          <!-- ✅ TABLE SECTION (EXISTING ALLOWANCES FROM DB) -->
+          <div class="oj-flex oj-margin-top">
+            <div class="oj-flex-item oj-sm-12">
+              <h6 style="margin-bottom:10px;">Existing Allowances</h6>
+              <oj-table display="grid" data="[[ $variables.shiftDefinitionAllowanceADP ]]"
+                columns='[{"headerText":"Shift Name","field":"shift_name","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Allowance Name","field":"allowance_name","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"},{"headerText":"Amount","template":"amountTemplate","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;","field":"amount"},{"headerText":"Edit","field":"edit","template":"edit","headerStyle":"background-color:black; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"}]'
+                selection-mode.row="single" class="oj-sm-width-full">
+
+   <template slot="amountTemplate" data-oj-as="cell">
+  <oj-bind-if test="[[ cell.row.p_type === 'AMOUNT' ]]">
+    <oj-input-text value="[[ cell.row.amount ]]"></oj-input-text>
+  </oj-bind-if>
+  <oj-bind-if test="[[ cell.row.p_type !== 'AMOUNT' ]]">
+    <span></span>
+  </oj-bind-if>
+</template>
+
+
+<template slot="edit" data-oj-as="cell">
+  <!-- Show edit icon ONLY for AMOUNT type -->
+  <oj-bind-if test="[[ cell.row.p_type === 'AMOUNT' ]]">
+    <span
+      class="oj-ux-ico-edit"
+      style="cursor:pointer"
+      on-click="[[$listeners.iconClick2]]">
+    </span>
+  </oj-bind-if>
+
+</template>
+
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div slot="footer">
+          <oj-button label="Update" chroming="callToAction" class="oj-button-sm"
+            on-oj-action="[[$listeners.buttonAction21]]">
+            <span class="oj-ux-ico-save" slot="startIcon"></span>
+          </oj-button>
+
+          <oj-button label="Close" chroming="callToAction" class="oj-button-sm"
+            on-oj-action="[[$listeners.buttonAction15]]"> 
+            <span class="oj-ux-ico-close" slot="startIcon"></span>
+</oj-button>
+        </div>
+
+      </oj-dialog>
+    </div>
+  </div>
+</oj-sp-welcome-page>

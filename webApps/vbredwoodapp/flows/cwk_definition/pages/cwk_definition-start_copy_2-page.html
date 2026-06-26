@@ -1,0 +1,486 @@
+<oj-sp-welcome-page id="oj-sp-wp1" page-title="CWK Master"
+  illustration-background="[[ $variables.illustrationBackground ]]"
+  illustration-foreground="[[ $variables.illustrationForeground ]]"
+  description-text="Maintain Contingent Worker to Project and PO Mapping" background-color="dark-pebble">
+
+
+
+
+
+
+  <!-- FLEX WRAPPER -->
+  <!-- OUTER CONTAINER -->
+  <div style="display:flex; gap:15px; align-items:flex-start;">
+
+    <!-- 🔹 FORM (UNCHANGED LOGIC) -->
+    <oj-form-layout columns="3" label-edge="top" style="flex:1;">
+
+     <oj-select-single label-hint="CWK Worker Number" data="[[ $variables.PersonnumberADP ]]" item-text="person_number"
+        value="{{ $variables.searchObj.person_number }}" on-value-item-changed="[[$listeners.selectValueItem]]">
+      </oj-select-single>
+
+
+
+      <oj-select-single label-hint="CWK Worker Name" data="[[ $variables.diaplaynameADP ]]" item-text="display_name"
+        value="{{ $variables.searchObj.display_name }}" on-value-item-changed="[[$listeners.selectValueItem6]]">
+      </oj-select-single>
+
+      <oj-select-single label-hint="Status" data="[[ $variables.statusADP ]]" item-text="value"
+        value="{{ $variables.searchObj.status }}">
+      </oj-select-single>
+
+    </oj-form-layout>
+
+    <!-- 🔹 BUTTONS (ALIGNED WITH INPUTS) -->
+    <div style="
+      display:flex;
+      gap:10px;
+      padding-top:28px;
+      white-space:nowrap;
+    ">
+
+
+      <oj-button label="Search" chroming="callToAction" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction]]">
+        <span class="oj-ux-ico-search" slot="startIcon"></span>
+      </oj-button>
+
+      <oj-button chroming="callToAction" on-oj-action="[[$listeners.buttonAction7]]" class="oj-button-sm">
+        <span class="oj-ux-ico-dirty-data-reset" slot="startIcon"></span>
+        Reset
+      </oj-button>
+
+    </div>
+
+  </div>
+
+
+
+
+  <!-- ========== SEARCH / EXPORT BUTTONS ========== -->
+  <div style="display:flex; justify-content:flex-end; gap:12px; margin-bottom:28px;">
+
+
+
+
+    <!-- <oj-button label="Export" chroming="callToAction" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction2]]">
+      <span class="oj-ux-ico-export" slot="startIcon"></span>
+    </oj-button> -->
+  </div>
+
+
+  <!-- ========== SECTION TITLE ========== -->
+  <div style="
+        margin-bottom:22px;
+        padding-bottom:8px;
+        border-bottom:2px solid #C74634;
+    ">
+    <h6 style="margin:0; font-weight:600; font-size:1.1rem;">
+      Worker Information
+    </h6>
+  </div>
+
+  <!-- ========== ASSIGNMENT HEADER ========== -->
+  <div style="
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+">
+
+    <!-- LEFT : Heading -->
+    <h6 class="oj-header" style="margin:0;">
+      Assignment Details
+    </h6>
+
+    <!-- RIGHT : Buttons -->
+    <div style="display:flex; gap:8px;">
+
+      <oj-button label="Search All" chroming="callToAction" class="oj-button-sm"
+        on-oj-action="[[$listeners.buttonAction5]]">
+        <span class="oj-ux-ico-search" slot="startIcon"></span>
+      </oj-button>
+
+      <oj-button label="Add Worker Details" chroming="callToAction" class="oj-button-sm"
+        on-oj-action="[[$listeners.buttonAction3]]">
+        <span class="oj-ux-ico-plus" slot="startIcon"></span>
+      </oj-button>
+
+    </div>
+
+  </div>
+
+
+  <!-- ========== ASSIGNMENT TABLE ========== -->
+
+  <div style="width:95vw !important">
+    <div style="width:95vw !important">
+      <oj-table scroll-policy="loadMoreOnScroll" data="[[ $variables.employeeBDP.instance ]]"
+        columns='[{"headerText":"Worker Name","field":"display_name","width":"140px","template":"display_name","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Person Number","field":"person_number","template":"person_number","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Project Number","field":"project_number","template":"project_number","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Supplier","field":"supplier","template":"supplier","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Supplier Site","field":"supplier_site","template":"supplier_site","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"PO NUMBER","field":"po_number","template":"ponum","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Task Number","field":"task_number","template":"task_number","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Status","field":"status","template":"status","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Rate","field":"rate","template":"rate","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Price Type","field":"price_type","template":"price_type","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Employee Email","field":"email_address","template":"email_address","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"Start Date","field":"start_date","width":"130px","template":"start_date","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"End Date","field":"end_date","width":"130px","template":"end_date","headerStyle":"background:#000; color:#fff; font-weight:bold;"},{"headerText":"%  of Allocation","field":"allocation","headerStyle":"background:#000; color:#fff; font-weight:bold;","template":"allocation"},{"headerText":"Amount","field":"amount","headerStyle":"background:#000; color:#fff; font-weight:bold;","template":"amount"},{"headerText":"Quantity","field":"quantity","headerStyle":"background:#000; color:#fff; font-weight:bold;","template":"qty"}]'
+        edit-mode="rowEdit" style="width:100%; border-radius:6px;" display="grid" class=""
+        on-oj-before-row-edit="[[$listeners.tableBeforeRowEdit2]]"
+        on-oj-before-row-edit-end="[[$listeners.tableBeforeRowEditEnd2]]">
+
+        <!-- ------------ 3. task_number ---------------- -->
+      
+
+
+        <!-- <template slot="task_number">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-select-single on-value-item-changed="[[$listeners.selectValueItem7]]"
+              data="[[$variables.getCWKERPPROJECTNUMBERCONDITIONListSDP4]]" item-text="task_number"
+              value="{{ $variables.workerdterp.task_number }}">
+            </oj-select-single>
+          </oj-bind-if>
+        </template> -->
+
+        <template slot="task_number">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-select-single on-value-item-changed="[[$listeners.selectValueItem7]]"
+              value="{{ $variables.workerdterp.task_number }}" item-text="TaskNumber" data="[[ $variables.taskadpf ]]">
+            </oj-select-single>
+          </oj-bind-if>
+        </template>
+
+
+          
+
+        <!-- ------------ 4. supplier_site ---------------- -->
+        <template slot="supplier_site">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <span :title="[[$current.data]]" > <oj-bind-text value="[[ $current.data ]]" ></oj-bind-text></span>
+          </oj-bind-if>
+
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-text disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.workerdterp.supplier_site }}">
+            </oj-input-text>
+          </oj-bind-if>
+        </template>
+
+         
+
+        <!-- ------------ 5. system_person_type ---------------- -->
+
+
+        <!-- ------------ 6. supplier ---------------- -->
+        <template slot="supplier">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <span :title="[[$current.data]]" > <oj-bind-text value="[[ $current.data ]]" ></oj-bind-text></span>
+          </oj-bind-if>
+
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-text disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.workerdterp.supplier }}">
+            </oj-input-text>
+
+          </oj-bind-if>
+        </template>
+
+
+        
+
+        <!-- ------------ 7. status ---------------- -->
+        <template slot="status">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-text value="{{ $variables.workerdterp.status }}"></oj-input-text>
+          </oj-bind-if>
+        </template>
+
+        <!-- ------------ 8. rate ---------------- -->
+        <template slot="rate">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-number value="{{ $variables.workerdterp.rate }}"></oj-input-number>
+          </oj-bind-if>
+        </template>
+
+        <!-- ------------ 9. project_number ---------------- -->
+
+
+        <template slot="project_number">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-select-single value="{{ $variables.workerdterp.project_number }}"
+              on-value-item-changed="[[$listeners.selectValueItem2]]"
+              data="[[$variables.getFscmRestApiResourcesLatestProjectsListSDP]]" item-text="ProjectNumber">
+            </oj-select-single>
+          </oj-bind-if>
+        </template>
+
+        
+
+
+        <!-- ------------ 10. start_date ---------------- -->
+
+        <!-- <template slot="start_date" data-oj-as="cell">
+
+          <oj-bind-text value="[[ $functions.formatDate2ToDDMMMYYYY(cell.row.start_date) ]]">
+
+
+          </oj-bind-text>
+        </template> -->
+
+        <template slot="start_date" data-oj-as="cell">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <oj-bind-text value="[[ $functions.formatDate2ToDDMMMYYYY(cell.row.start_date) ]]">
+            </oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-date value="{{ $variables.workerdterp.start_date }}">
+            </oj-input-date>
+          </oj-bind-if>
+        </template>
+
+
+
+
+        <template slot="end_date" data-oj-as="cell">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <oj-bind-text value="[[ $functions.formatDate2ToDDMMMYYYY(cell.row.end_date) ]]">
+            </oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-date value="{{ $variables.workerdterp.end_date }}">
+            </oj-input-date>
+          </oj-bind-if>
+        </template>
+
+
+
+        <!-- ------------ 12. price_type ---------------- -->
+        <template slot="price_type">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-text value="{{ $variables.workerdterp.price_type }}"></oj-input-text>
+          </oj-bind-if>
+        </template>
+
+        <!-- ------------ 13. po_line_id ---------------- -->
+
+
+        <!-- ------------ 14. po_header_id ---------------- -->
+
+
+        <!-- ------------ 15. person_number ---------------- -->
+        <template slot="person_number">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <!-- <oj-input-text value="{{ $variables.workerdterp.person_number }}"></oj-input-text> -->
+            <oj-select-single label-hint="" data="[[$variables.getERPWORKERListSDP3]]" item-text="person_number"
+              disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.workerdterp.person_number }}">
+            </oj-select-single>
+
+          </oj-bind-if>
+        </template>
+
+        <!-- ------------ 16. full_name ---------------- -->
+        <template slot="full_name">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-text value="{{ $variables.workerdterp.full_name }}"></oj-input-text>
+          </oj-bind-if>
+        </template>
+
+        <!-- ------------ 17. person_id ---------------- -->
+
+
+
+
+        <!-- ------------ 18. email_address ---------------- -->
+        <template slot="email_address">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <span :title="[[$current.data]]" > <oj-bind-text value="[[ $current.data ]]" ></oj-bind-text></span>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-input-text disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.workerdterp.email_address }}">
+            </oj-input-text>
+          </oj-bind-if>
+        </template>
+
+        <!-- ------------ 19. display_name ---------------- -->
+        <template slot="display_name">
+          <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+            <span :title="[[$current.data]]" > <oj-bind-text value="[[ $current.data ]]" ></oj-bind-text></span>
+          </oj-bind-if>
+          <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+            <oj-select-single label-hint="" data="[[$variables.getERPWORKERListSDP2]]" item-text="display_name"
+              disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.workerdterp.display_name }}"
+              on-value-item-changed="[[$listeners.selectValueItem4]]">
+            </oj-select-single>
+          </oj-bind-if>
+        </template>
+
+
+        <!-- <template slot="ponum">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-select-single item-text="po_number" value="{{ $variables.workerdterp.po_number }}"
+              on-value-item-changed="[[$listeners.selectValueItem7]]"
+              data="[[$variables.getCWKERPPROJECTNUMBERCONDITIONListSDP3]]">
+            </oj-select-single>
+          </oj-bind-if>
+        </template> -->
+
+        <template slot="ponum">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-select-single item-text="po_number" value="{{ $variables.workerdterp.po_number }}"
+              on-value-item-changed="[[$listeners.selectValueItem7]]"
+              data="[[ $variables.ponumadp ]]">
+            </oj-select-single>
+          </oj-bind-if>
+        </template>
+
+       
+        
+
+
+
+        <template slot="allocation">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-input-text value="{{ $variables.workerdterp.allocation }}"></oj-input-text>
+          </oj-bind-if>
+        </template>
+
+
+        <template slot="qty">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-input-text value="{{ $variables.workerdterp.quantity }}"></oj-input-text>
+          </oj-bind-if>
+        </template>
+
+
+        <template slot="amount">
+          <oj-bind-if test='[[$current.mode=="navigation"]]'>
+            <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+          </oj-bind-if>
+          <oj-bind-if test='[[$current.mode=="edit"]]'>
+            <oj-input-text value="{{ $variables.workerdterp.amount }}"></oj-input-text>
+          </oj-bind-if>
+        </template>
+
+
+
+      </oj-table>
+
+
+      <!-- Save / Cancel Buttons -->
+      <div style="
+                display:flex;
+                justify-content:flex-end;
+                gap:14px;
+                margin-top:24px;
+            ">
+        <oj-button label="Save" class="oj-button-sm" chroming="callToAction" 
+          on-oj-action="[[$listeners.buttonAction4]]">
+          <span class="oj-ux-ico-save" slot="startIcon"></span>
+        </oj-button>
+
+        <!-- <oj-button label="Cancel" class="oj-button-sm" chroming="callToAction"
+          on-oj-action="[[$listeners.buttonAction8]]">
+          <span class="oj-ux-ico-file-image" slot="startIcon"></span>
+        </oj-button> -->
+      </div>
+
+      </oj-dialog>
+
+
+
+
+</oj-sp-welcome-page>
+</div>
+
+
+<!-- Save / Cancel Buttons -->
+<div style="
+                display:flex;
+                justify-content:flex-end;
+                gap:14px;
+                margin-top:24px;
+            ">
+
+
+
+</div>
+
+</oj-dialog>
+
+<oj-dialog dialog-title="Workers Information" id="oj-dialog-1908967662-1" style="
+    width: 90vw;
+    max-width: 1100px;
+    height: 70vh;
+    max-height: 600px;
+  ">
+  <div slot="body">
+    <div class="oj-flex">
+
+
+      <oj-table scroll-policy="loadMoreOnScroll" data="[[ $variables.tabledata2 ]]"
+        class="oj-flex-item oj-sm-12 oj-md-12"
+        columns='[{"headerText":"Worker Name","field":"worker_name","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Project Number","field":"project_number","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Supplier","field":"supplier","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Supplier Site","field":"supplier_site","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"PO Number","field":"po_number","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"PO Line","field":"po_line","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Task Number","field":"task_number","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Worker Status","field":"worker_status","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Rate","field":"rate","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Price Type","field":"price_type","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Worker Email","field":"worker_email","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Worker Start Date","field":"assignment_start_date","template":"workerStartDateTpl","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Worker End Date","field":"assignment_end_date","template":"workerEndDateTpl","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Amount","field":"amount","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Quantity","field":"qty","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Percentage of Allowcation","field":"percentage_of_allowcation","headerStyle":"background-color:black; color:white; font-weight:bold;"}]'
+        display="grid">
+
+
+        <!-- Worker Start Date -->
+        <template slot="workerStartDateTpl" data-oj-as="cell">
+          <oj-bind-text value="[[ $functions.formatDateToDDMMMYYYY(cell.row.assignment_start_date) ]]">
+          </oj-bind-text>
+        </template>
+
+        <!-- Worker End Date -->
+        <template slot="workerEndDateTpl" data-oj-as="cell">
+          <oj-bind-text value="[[ $functions.formatDateToDDMMMYYYY(cell.row.assignment_end_date) ]]">
+          </oj-bind-text>
+        </template>
+
+
+
+
+
+
+      </oj-table>
+
+
+    </div>
+
+    <oj-paging-control class="oj-flex-item oj-sm-12 oj-md-12" page-size="10" data="[[ $variables.tabledata2 ]]">
+    </oj-paging-control>
+  </div>
+  <div slot="footer">
+    <oj-button chroming="callToAction" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction6]]">
+      <span class="oj-ux-ico-close" slot="startIcon"></span>Close
+    </oj-button>
+  </div>
+</oj-dialog>
+
+
+</oj-sp-welcome-page>
+
+</div>

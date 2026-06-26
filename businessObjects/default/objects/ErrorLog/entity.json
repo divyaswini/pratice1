@@ -1,0 +1,134 @@
+{
+    "fields": [
+        {
+            "type": "number",
+            "name": "id",
+            "internal": false,
+            "key": true,
+            "oid": "b23b325f-6944-47a3-9695-8a379c31ef5a",
+            "required": true,
+            "unique": true,
+            "displayLabel": "Id"
+        },
+        {
+            "type": "datetime",
+            "name": "creationDate",
+            "internal": false,
+            "oid": "37a173f1-78fd-4a17-b131-095e771bfbf5",
+            "displayLabel": "Created",
+            "historyType": "timeCreated"
+        },
+        {
+            "type": "datetime",
+            "name": "lastUpdateDate",
+            "internal": false,
+            "oid": "190205a7-f5d3-41a9-a815-759a319b8caa",
+            "displayLabel": "Last Updated",
+            "historyType": "timeUpdated"
+        },
+        {
+            "type": "string",
+            "name": "createdBy",
+            "internal": false,
+            "oid": "e911c9c5-2ece-4378-9e59-7752a96feeff",
+            "displayLabel": "Created By",
+            "historyType": "createdBy"
+        },
+        {
+            "type": "string",
+            "name": "lastUpdatedBy",
+            "internal": false,
+            "oid": "26b9aa3e-f9dd-473d-8e3b-a884ad5e55ee",
+            "displayLabel": "Last Updated By",
+            "historyType": "updatedBy"
+        },
+        {
+            "type": "number",
+            "name": "versionNumber",
+            "internal": false,
+            "oid": "a638d239-2bf7-4942-b10e-4563ebeb3dd7",
+            "displayLabel": "Version Number",
+            "historyType": "versionNumber"
+        },
+        {
+            "type": "string",
+            "name": "pageName",
+            "oid": "bf9d83b1-5391-4bea-ad92-ce0d0f4da860",
+            "displayLabel": "pageName"
+        },
+        {
+            "type": "string",
+            "name": "buttonName",
+            "oid": "f3af0000-eb96-4f34-8e22-43130785f2a4",
+            "displayLabel": "buttonName"
+        },
+        {
+            "type": "string",
+            "name": "errorMessage",
+            "oid": "b1131185-b440-4066-86b9-4e4034bb3ebc",
+            "displayLabel": "errorMessage"
+        },
+        {
+            "type": "string",
+            "name": "userName",
+            "oid": "2a673684-93a7-4ae8-9178-140409e11d68",
+            "displayLabel": "userName"
+        },
+        {
+            "type": "string",
+            "name": "createdAt",
+            "oid": "b496c956-1005-45f8-976e-52e5060e53ff",
+            "displayLabel": "createdAt"
+        }
+    ],
+    "name": "ErrorLog",
+    "oid": "9e156912-e7d7-440b-b3d0-9343532981e1",
+    "displayLabel": "Error Log",
+    "security": {
+        "type": "local",
+        "acl": [
+            {
+                "roleId": "approle.anonymous.user",
+                "privileges": [
+                    {
+                        "name": "view",
+                        "value": true
+                    },
+                    {
+                        "name": "create",
+                        "value": true
+                    },
+                    {
+                        "name": "update",
+                        "value": true
+                    },
+                    {
+                        "name": "delete",
+                        "value": true
+                    }
+                ]
+            },
+            {
+                "roleId": "approle.authenticated.user",
+                "privileges": [
+                    {
+                        "name": "view",
+                        "value": false
+                    },
+                    {
+                        "name": "create",
+                        "value": false
+                    },
+                    {
+                        "name": "update",
+                        "value": false
+                    },
+                    {
+                        "name": "delete",
+                        "value": false
+                    }
+                ]
+            }
+        ]
+    }
+}

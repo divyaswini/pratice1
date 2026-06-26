@@ -1,0 +1,8 @@
+{
+  "id": "cwk_timesheet_entry",
+  "description": "Flow main",
+  "defaultPage": "timesheet_entry_start_copy",
+  "services": {},
+  "types": {},
+  "variables": {}
+}

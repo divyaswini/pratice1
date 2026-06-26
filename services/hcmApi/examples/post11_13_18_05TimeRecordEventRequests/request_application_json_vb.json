@@ -1,0 +1,51 @@
+{
+    "processInline": "Y",
+    "processMode": "TIME_SUBMIT",
+    "timeRecordEvent": [
+        {
+            "startTime": "2024-02-12T08:00:00.000-08:00",
+            "stopTime": "2024-02-12T16:00:00.000-08:00",
+            "reporterIdType": "PERSON",
+            "comment": "Time Entry Test",
+            "reporterId": "60004",
+            "assignmentNumber": "E60004",
+            "measure": 8,
+          
+            "operationType": "ADD",
+            "timeRecordEventAttribute": [
+                {
+                    "attributeName": "PJC_PROJECT_ID",
+                    "attributeValue": "300000322436882"
+                },
+                {
+                    "attributeName": "PJC_TASK_ID",
+                    "attributeValue": "100002471920507"
+                },
+                {
+                    "attributeName": "PJC_EXPENDITURE_TYPE_NAME",
+                    "attributeValue": "300000047429450 - ST"
+                },
+                {
+                    "attributeName": "PJC_PROJECT_UNIT",
+                    "attributeValue": "300000047370493"
+                },
+                {
+                    "attributeName": "PJC_EXPENDITURE_TYPE_ID",
+                    "attributeValue": "300000047429450"
+                },
+                {
+                    "attributeName": "PJC_SYSTEM_LINKAGE_FUNCTION",
+                    "attributeValue": "ST"
+                },
+                {
+                    "attributeName": "PayrollTimeType",
+                    "attributeValue": "Regular Hours US TL"
+                },
+                {
+                    "attributeName": "JOB_OVERRIDE",
+                    "attributeValue": "Test Director"
+                }
+            ]
+        }
+    ]
+}

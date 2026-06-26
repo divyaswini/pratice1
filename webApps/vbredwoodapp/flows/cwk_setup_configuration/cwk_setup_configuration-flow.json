@@ -1,0 +1,8 @@
+{
+  "id": "cwk_setup_configuration",
+  "description": "Flow main",
+  "defaultPage": "setup_configuration_start",
+  "services": {},
+  "types": {},
+  "variables": {}
+}

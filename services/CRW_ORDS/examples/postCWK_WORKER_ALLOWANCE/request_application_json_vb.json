@@ -1,0 +1,16 @@
+{
+    "p_worker_allow_id": null,      
+    "p_cwk_worker_id": 1032,           
+    "p_allowance_id": 1,               
+    "p_amount": 500,
+    "p_effective_start": "2025-12-04",
+    "p_effective_end": "2025-12-31",
+    "p_created_by": "SHIVANI",
+    "p_creation_date": "2025-12-04",
+    "p_last_update_date": "2025-12-04",
+    "p_last_updated_by": "SHIVANI",
+    "p_type": "Housing",                 
+    "p_unit": "Monthly",
+    "p_crew_id": 243  
+
+}          

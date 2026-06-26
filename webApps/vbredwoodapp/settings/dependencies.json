@@ -1,0 +1,26 @@
+{
+  "component-dependencies": {
+    "oj-sp": {
+      "version": "2507.0.3",
+      "components": {
+        "messages-banner": "2507.0.3",
+        "messages-toast": "2507.0.3",
+        "welcome-page": "2507.0.3",
+        "card": "2507.0.3",
+        "group-list-item-header": "2507.0.3",
+        "chart-configuration-panel": "2507.0.3",
+        "list-item-template": "2507.0.3",
+        "list-section": "2507.0.3",
+        "dynamic-dashboard-grid": "2507.0.3",
+        "selection-chart-card": "2507.0.3",
+        "diagram-node": "2507.0.3"
+      }
+    },
+    "oj-dyn": {
+      "version": "18.0.3",
+      "components": {
+        "form": "18.0.3"
+      }
+    }
+  }
+ }

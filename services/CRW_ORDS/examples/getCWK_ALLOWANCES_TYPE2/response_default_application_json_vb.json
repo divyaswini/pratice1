@@ -1,0 +1,59 @@
+{
+    "items": [
+        {
+            "allowance_id": 125,
+            "allowance_code": "REGULAR",
+            "allowance_name": "REGULAR",
+            "created_by": null,
+            "creation_date": null,
+            "last_update_date": null,
+            "last_updated_by": null,
+            "unit": "HOUR",
+            "type": "HOUR"
+        },
+        {
+            "allowance_id": 126,
+            "allowance_code": "OVERTIME",
+            "allowance_name": "OVERTIME",
+            "created_by": null,
+            "creation_date": null,
+            "last_update_date": null,
+            "last_updated_by": null,
+            "unit": "HOUR",
+            "type": "AMOUNT"
+        },
+        {
+            "allowance_id": 127,
+            "allowance_code": "SPECIALALLOWANCE",
+            "allowance_name": "SPECIALALLOWANCE",
+            "created_by": null,
+            "creation_date": null,
+            "last_update_date": null,
+            "last_updated_by": null,
+            "unit": "DAY",
+            "type": "AMOUNT"
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 3,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_ALLOWANCES_TYPE"
+        },
+        {
+            "rel": "edit",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_ALLOWANCES_TYPE"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_ALLOWANCES_TYPE"
+        }
+    ]
+}

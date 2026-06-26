@@ -1,0 +1,11 @@
+{
+    "p_int_endpoint_id": null,               
+    "p_module": "shift/rite",
+    "p_api_endpoint": "shift/rite/api",
+    "p_status": "ACTIVE",
+    "p_last_sync": "2025-12-03 08:00:00",      
+    "p_created_by": "ADMIN_USER",
+    "p_creation_date": "2025-12-03",           
+    "p_last_update_date": "2025-12-03",        
+    "p_last_updated_by": "ADMIN_USER"
+}

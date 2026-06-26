@@ -1,0 +1,162 @@
+{
+    "items": [
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 500,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 234,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 13,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 13,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 12,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 500,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 78,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 78,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 500,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 11,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 500,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 500,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SHIFT",
+            "allowance_name": "Shift Allowance",
+            "amount": 234,
+            "allowance_id": 1
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "amount": 45,
+            "allowance_id": 2
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "amount": 45,
+            "allowance_id": 2
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "amount": 67,
+            "allowance_id": 2
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "amount": 345,
+            "allowance_id": 2
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "amount": 345,
+            "allowance_id": 2
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SRN",
+            "allowance_name": "Transport Allowance",
+            "amount": 8765,
+            "allowance_id": 10
+        },
+        {
+            "cwk_worker_id": 16,
+            "allowance_code": "SRN",
+            "allowance_name": "Transport Allowance",
+            "amount": 8765,
+            "allowance_id": 10
+        }
+    ],
+    "hasMore": false,
+    "limit": 32,
+    "offset": 0,
+    "count": 20,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_WORKER_ALLOW_GETBYID?worker_id=16"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_WORKER_ALLOW_GETBYID?worker_id=16"
+        }
+    ]
+}

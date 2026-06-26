@@ -1,0 +1,64 @@
+{
+    "crew_id": 152,
+    "cwk_worker_id": 1032,
+    "row_unique_id": null,
+    "data": [
+        {
+            "info_type": "workername",
+            "info_value": "divya test"
+        },
+        {
+            "info_type": "project",
+            "info_value": "PRJ-2025-011"
+        },
+        {
+            "info_type": "task",
+            "info_value": "TSK-10215"
+        },
+        {
+            "info_type": "start_date",
+            "info_value": "29-12-2025"
+        },
+        {
+            "info_type": "end_date",
+            "info_value": "04-01-2026"
+        },
+        {
+            "info_type": "total_hours",
+            "info_value": "40"
+        },
+        {
+            "info_type": "rate",
+            "info_value": "2500"
+        },
+
+        {
+            "info_type": "MONDAY_RECORD_TYPE",
+            "info_value": "9"
+        },
+        {
+            "info_type": "TUESDAY_RECORD_TYPE",
+            "info_value": "9"
+        },
+        {
+            "info_type": "WEDNESDAY_RECORD_TYPE",
+            "info_value": "9"
+        },
+        {
+            "info_type": "THURSDAY_RECORD_TYPE",
+            "info_value": "9"
+        },
+        {
+            "info_type": "FRIDAY_RECORD_TYPE",
+            "info_value": "10"
+        },
+        {
+            "info_type": "SATURDAY_RECORD_TYPE",
+            "info_value": "10"
+        },
+        {
+            "info_type": "SUNDAY_RECORD_TYPE,
+            "info_value": "0"
+        },
+        ]
+}

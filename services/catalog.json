@@ -1,0 +1,108 @@
+{
+    "backends": {
+        "CWK_master": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080",
+                    "description": "129.158.228.138"
+                }
+            ]
+        },
+        "CWK_masterPOST": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080",
+                    "description": "129.158.228.138"
+                }
+            ]
+        },
+        "CWK_Assignment": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080",
+                    "description": "129.158.228.138"
+                }
+            ]
+        },
+        "CWK_AssignmentPOST": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080",
+                    "description": "129.158.228.138"
+                }
+            ]
+        },
+        "getassignmentdata": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080",
+                    "description": "129.158.228.138"
+                }
+            ]
+        },
+        "CREATE_SETUP_CONFIGURATION": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080",
+                    "description": "129.158.228.138"
+                }
+            ]
+        },
+        "CWK_ORDS": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080/ords/contingentrite/CWK",
+                    "description": "129.158.228.138",
+                    "x-vb": {
+                        "anonymousAccess": true
+                    }
+                }
+            ]
+        },
+        "fa": {
+            "description": "Oracle Cloud Applications",
+            "serviceType": "fa-base",
+            "servers": [
+                {
+                    "url": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com/hcmRestApi/resources",
+                    "description": "hcm",
+                    "x-vb": {
+                        "authentication": {
+                            "authenticated": {
+                                "type": "basic",
+                                "credentials": "vb_d0885f4b-08c9-4a84-8cbf-dc64e028db85"
+                            },
+                            "anonymous": {
+                                "type": "basic",
+                                "credentials": "vb_a248da9c-2739-41ea-9cf9-adcc30914c56"
+                            }
+                        },
+                        "anonymousAccess": true
+                    }
+                }
+            ]
+        },
+        "FSCM": {
+            "description": "FSCM",
+            "servers": [
+                {
+                    "url": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com",
+                    "description": "Fa Etao Dev20 Saasfademo1 Ds Fa Oraclepdemos Com",
+                    "x-vb": {
+                        "authentication": {
+                            "authenticated": {
+                                "type": "basic",
+                                "credentials": "vb_05b2b399-b425-4be8-8469-b1da0029a7de"
+                            },
+                            "anonymous": {
+                                "type": "basic",
+                                "credentials": "vb_99d3133e-b257-4123-a399-52531ac3dca6"
+                            }
+                        },
+                        "anonymousAccess": true
+                    }
+                }
+            ]
+        }
+      }
+}

@@ -1,0 +1,28 @@
+{
+
+  "id": "cwk_definition",
+  "description": "Flow main",
+  "defaultPage": "cwk_definition-start_copy",
+  "chains": {},
+  "services": {},
+  "types": {
+    "@decorators.getall_ErrorLog": {
+      "endpoint": "getall_ErrorLog",
+      "service": "businessObjects",
+      "path": "response-_-items[0]"
+    },
+    "getall_ErrorLog": {
+      "buttonName": "string",
+      "createdAt": "string",
+      "createdBy": "string",
+      "creationDate": "string",
+      "errorMessage": "string",
+      "id": "number"
+    }
+  },
+  "variables": {
+    "errorlogs": {
+      "type": "getall_ErrorLog"
+    }
+  }
+}

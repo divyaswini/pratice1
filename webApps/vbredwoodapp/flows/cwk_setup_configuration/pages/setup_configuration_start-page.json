@@ -1,0 +1,1353 @@
+{
+  "title": "",
+  "description": "",
+  "variables": {
+    "AllowanceDataList": {
+      "type": "allowance_row_type[]",
+      "defaultValue": []
+    },
+    "AllowanceDefinitionADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.AllowanceDataList }}",
+        "itemType": "allowance_row_type",
+        "keyAttributes": "id"
+      }
+    },
+    "AllowanceStaticUnitADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.AllowanceUnitStaticList }}",
+        "keyAttributes": "value"
+      }
+    },
+    "AllowanceTypeADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.AllowanceTypeStaticList }}",
+        "keyAttributes": "value"
+      }
+    },
+    "AllowanceTypeStaticList": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "HOUR",
+          "label": "HOUR"
+        },
+        {
+          "value": "AMOUNT",
+          "label": "AMOUNT"
+        }
+      ]
+    },
+    "AllowanceUnitStaticList": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "HOUR",
+          "label": "HOUR"
+        },
+        {
+          "value": "DAY",
+          "label": "DAY"
+        },
+        {
+          "value": "WEEKLY",
+          "label": "WEEKLY"
+        }
+      ]
+    },
+    "EditMode": {
+      "type": "boolean"
+    },
+    "getCWKALLOWANCESTYPE2ListSDP3": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "CRW_ORDS/getCWK_ALLOWANCES_TYPE2",
+        "keyAttributes": "allowance_name",
+        "itemsPath": "items",
+        "responseType": "getCWKALLOWANCESTYPE2Response2",
+        "transformsContext": {
+          "vb-textFilterAttributes": [
+            "allowance_name"
+          ]
+        }
+      }
+    },
+    "getCWKALLOWANCESTYPE2ListSDP4": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "CRW_ORDS/getCWK_ALLOWANCES_TYPE2",
+        "keyAttributes": "allowance_name",
+        "itemsPath": "items",
+        "responseType": "getCWKALLOWANCESTYPE2Response3",
+        "transformsContext": {
+          "vb-textFilterAttributes": [
+            "allowance_name"
+          ]
+        }
+      }
+    },
+    "getCWKALLOWANCESTYPE2ListSDP5": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "CRW_ORDS/getCWK_ALLOWANCES_TYPE2",
+        "keyAttributes": "allowance_id",
+        "itemsPath": "items",
+        "responseType": "getCWKALLOWANCESTYPE2Response5",
+        "transformsContext": {
+          "vb-textFilterAttributes": [
+            "allowance_name"
+          ]
+        }
+      }
+    },
+    "getCWKALLOWANCESTYPE2ListSDP6": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+
+        "keyAttributes": "allowance_id",
+        "itemsPath": "items",
+        "responseType": "getCWKALLOWANCESTYPE2Response6",
+        "transformsContext": {
+          "vb-textFilterAttributes": [
+            "allowance_name"
+          ]
+        },
+        "fetchChain": "getCWK_ALLOWANCES_TYPE2Fetch"
+      }
+    },
+    "selectedShift": {
+      "type": "object"
+    },
+    "shift_definition_start_time_iso": {
+  "type": "string",
+  "defaultValue": null
+},
+"shift_definition_end_time_iso": {
+  "type": "string",
+  "defaultValue": null
+},
+    "AllowanceNameList": {
+      "type": "allowance_row_type[]",
+      "defaultValue": []
+    },
+    "allowanceFieldMap": {
+      "type": "object",
+      "defaultValue": {},
+      "description": ""
+    },
+    "clearanceAccountADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.clearanceAccountList }}",
+        "keyAttributes": "value"
+      }
+    },
+    "clearanceAccountList": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "Yes",
+          "label": "Yes"
+        },
+        {
+          "value": "No",
+          "label": "No"
+        }
+      ]
+    },
+    "createAllowanceInputs": {
+      "type": [
+        {
+          "id": "number",
+          "p_allowance_name": "string",
+          "p_amount": "string"
+        }
+      ],
+      "defaultValue": []
+    },
+    "dynamicAllowanceInputs": {
+      "type": "object[]"
+    },
+    "ErrorPreferenceList": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "Stop on Error",
+          "label": "Stop on Error"
+        },
+        {
+          "value": "Warning only",
+          "label": "Warning only"
+        },
+        {
+          "value": "Skip and  Log",
+          "label": "Skip and  Log"
+        }
+      ]
+    },
+    "ErrorPreferenceListADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.ErrorPreferenceList }}",
+        "keyAttributes": "value"
+      }
+    },
+    "getCWKALLOWANCESTYPE2ListSDP": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "CRW_ORDS/getCWK_ALLOWANCES_TYPE2",
+        "keyAttributes": "allowance_id",
+        "itemsPath": "items",
+        "responseType": "getCWKALLOWANCESTYPE2Response"
+      }
+    },
+    "getCWKALLOWANCESTYPE2ListSDP2": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "CRW_ORDS/getCWK_ALLOWANCES_TYPE2",
+        "keyAttributes": "allowance_id",
+        "itemsPath": "items",
+        "responseType": "getCWKALLOWANCESTYPE2Response4",
+        "transformsContext": {
+          "vb-textFilterAttributes": [
+            "allowance_name"
+          ]
+        }
+      }
+    },
+    "getCWKSHIFTALLOWANCESGETJOINListSDP": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "CRW_ORDS/getCWK_SHIFT_ALLOWANCES_GETJOIN",
+        "keyAttributes": "shift_code",
+        "itemsPath": "items",
+        "responseType": "getCWKSHIFTALLOWANCESGETJOINResponse"
+      }
+    },
+    "illustrationBackground": {
+      "type": "string",
+      "defaultValue": "https://static.oracle.com/cdn/fnd/gallery/2307.0.2/images/illust-welcome-banner-bg-01.png"
+    },
+    "illustrationForeground": {
+      "type": "string",
+      "defaultValue": "https://static.oracle.com/cdn/fnd/gallery/2307.0.2/images/illust-welcome-banner-fg-01.png "
+    },
+    "integrate_endpoint_status_list": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "ACTIVE",
+          "label": "ACTIVE"
+        },
+        {
+          "value": "INACTIVE",
+          "label": "INACTIVE"
+        }
+      ]
+    },
+    "integrateEndpointStatusListADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.integrate_endpoint_status_list }}",
+        "keyAttributes": "value"
+      }
+    },
+    "integration_endpoint": {
+      "type": "integration_endpoints_type"
+    },
+    "integration_endpoint_copy": {
+      "type": "integration_endpoints_type"
+    },
+    "integrationEndpointADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.integrationEndpointDataList }}",
+        "itemType": "integration_endpoints_type",
+        "keyAttributes": "id"
+      }
+    },
+    "integrationEndpointDataList": {
+      "type": "integration_endpoints_type[]"
+    },
+    "newAllowanceRow": {
+      "type": "allowance_row_type"
+    },
+    "newAllowanceRow_copy": {
+      "type": "allowance_row_type"
+    },
+    "ojTabBar15324924211SelectedItem": {
+      "type": "string",
+      "defaultValue": "oj-tab-bar-1532492421-1-tab-1"
+    },
+    "otlImplementationStatusList": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "Yes-OTL Implemented",
+          "label": "Yes-OTL Implemented"
+        },
+        {
+          "value": "No-Direct PPM/Procurement",
+          "label": "No-Direct PPM/Procurement"
+        }
+      ]
+    },
+    "otlImplementStatusADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.otlImplementationStatusList }}",
+        "keyAttributes": "value"
+      }
+    },
+    "selectedShiftForSave": {
+      "type": "object",
+      "defaultValue": {}
+    },
+    "shift_definition": {
+      "type": "shift_definition_type"
+    },
+    "shift_definition_copy": {
+      "type": "shift_definition_type"
+    },
+    "shiftAllowanceLovADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {}
+    },
+    "shiftDataADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.shiftDefinitionDataList }}",
+        "itemType": "shift_definition_type",
+        "keyAttributes": "id"
+      }
+    },
+    "shiftDefinitionAllowanceADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.shiftDefinitionAllowanceDataList }}",
+        "itemType": "shift_definition_allowance",
+        "keyAttributes": "shift_allow_id"
+      }
+    },
+    "shiftDefinitionAllowanceDataList": {
+      "type": "shift_definition_allowance[]"
+    },
+    "shiftDefinitionDataList": {
+      "type": "shift_definition_type[]"
+    },
+    "displayStartTime": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "displayEndTime": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "shiftStatusADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.shiftStatusList }}",
+        "keyAttributes": "value"
+      }
+    },
+    "shiftStatusList": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "ACTIVE",
+          "label": "ACTIVE"
+        },
+        {
+          "value": "INACTIVE",
+          "label": "INACTIVE"
+        }
+      ]
+    },
+    "staticShiftColumns": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "headerText": "ID",
+          "field": "id",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "Shift Name",
+          "template": "Shift Name",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "Start Time",
+          "template": "Start Time",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "End Time",
+          "template": "End Time",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "Duration",
+          "template": "Duration",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "Actions",
+          "template": "Actions",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        }
+      ]
+    },
+    "staticShiftColumnsBefore": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "headerText": "ID",
+          "field": "id",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "Shift Name",
+          "field": "p_shift_name",
+          "template": "Shift Name",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "Start Time",
+          "field": "p_start_time",
+          "template": "Start Time",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "End Time",
+          "field": "p_end_time",
+          "template": "End Time",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        }
+      ]
+    },
+    "staticShiftColumnsAfter": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "headerText": "Duration",
+          "field": "p_duration_hours",
+          "template": "Duration (Hours)",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        },
+        {
+          "headerText": "Actions",
+          "template": "Actions",
+          "headerStyle": "background-color:#413D3B; color:#FFFFFF;border-bottom:2px solid #d0d0d0;"
+        }
+      ]
+    },
+    "TimesheetApprovalADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.timesheetApprovalMethod }}",
+        "keyAttributes": "value"
+      }
+    },
+    "timesheetApprovalMethod": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "Manual Approval Required",
+          "label": "Manual Approval Required"
+        },
+        {
+          "value": "Auto-Approval on Validation",
+          "label": "Auto-Approval on Validation"
+        },
+        {
+          "value": "Hybrid-Manager Review",
+          "label": "Hybrid-Manager Review"
+        }
+      ]
+    }
+
+  },
+  "metadata": {
+    "dynamicContainerMetadata": {
+      "type": "vb/ContainerMetadataProviderDescriptor"
+    }
+  },
+   "types": {
+    "@decorators.getCWKALLOWANCESTYPE2Response": {
+      "endpoint": "getCWK_ALLOWANCES_TYPE2",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKALLOWANCESTYPE2Response2": {
+      "endpoint": "getCWK_ALLOWANCES_TYPE2",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKALLOWANCESTYPE2Response3": {
+      "endpoint": "getCWK_ALLOWANCES_TYPE2",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKALLOWANCESTYPE2Response4": {
+      "endpoint": "getCWK_ALLOWANCES_TYPE2",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKALLOWANCESTYPE2Response5": {
+      "endpoint": "getCWK_ALLOWANCES_TYPE2",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKALLOWANCESTYPE2Response6": {
+      "endpoint": "getCWK_ALLOWANCES_TYPE2",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKSHIFTALLOWANCEResponse": {
+      "endpoint": "getCWK_SHIFT_ALLOWANCE",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKSHIFTALLOWANCEResponse2": {
+      "endpoint": "getCWK_SHIFT_ALLOWANCE",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKSHIFTALLOWANCEResponse3": {
+      "endpoint": "getCWK_SHIFT_ALLOWANCE",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "@decorators.getCWKSHIFTALLOWANCESGETJOINResponse": {
+      "endpoint": "getCWK_SHIFT_ALLOWANCES_GETJOIN",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+    "allowance_row_type": {
+      "id": "number",
+      "isNewRow": "boolean",
+      "p_allowance_id": "number",
+      "p_allowance_code": "string",
+      "p_allowance_name": "string",
+      "p_type": "string",
+      "p_unit": "string"
+
+    },
+    "create_allowance_input_type": {
+      "id": "number",
+      "p_allowance_code": "string",
+      "p_allowance_name": "string"
+    },
+    "getCWKALLOWANCESTYPE2Response": {
+      "items": [
+        {
+          "allowance_code": "string",
+          "allowance_id": "number",
+          "allowance_name": "string"
+        }
+      ]
+    },
+    "getCWKALLOWANCESTYPE2Response2": {
+      "items": [
+        {
+          "allowance_code": "string",
+          "allowance_id": "number",
+          "allowance_name": "string"
+        }
+      ]
+    },
+    "getCWKALLOWANCESTYPE2Response3": {
+      "items": [
+        {
+          "allowance_code": "string",
+          "allowance_id": "number",
+          "allowance_name": "string"
+        }
+      ]
+    },
+    "getCWKALLOWANCESTYPE2Response4": {
+      "items": [
+        {
+          "allowance_id": "number",
+          "allowance_name": "string"
+        }
+      ]
+    },
+    "getCWKALLOWANCESTYPE2Response5": {
+      "items": [
+        {
+          "allowance_code": "string",
+          "allowance_id": "number",
+          "allowance_name": "string"
+        }
+      ]
+    },
+    "getCWKALLOWANCESTYPE2Response6": {
+      "items": [
+        {
+          "allowance_code": "string",
+          "allowance_id": "number",
+          "allowance_name": "string"
+        }
+      ]
+    },
+    "getCWKSHIFTALLOWANCEResponse": {
+      "items": [
+        {
+          "allowance_id": "number",
+          "amount": "number",
+          "duration_hours": "number",
+          "end_time": "string",
+          "shift_allow_id": "number",
+          "shift_id": "number",
+          "shift_name": "string",
+          "start_time": "string"
+        }
+      ]
+    },
+    "getCWKSHIFTALLOWANCEResponse2": {
+      "items": [
+        {
+          "allowance_id": "number",
+          "amount": "number",
+          "duration_hours": "number",
+          "end_time": "string",
+          "shift_name": "string",
+          "start_time": "string"
+        }
+      ]
+    },
+    "getCWKSHIFTALLOWANCEResponse3": {
+      "items": [
+        {
+          "allow_created_by": "string",
+          "allow_creation_date": "string",
+          "allow_last_update_date": "string",
+          "allow_last_updated_by": "string",
+          "allowance_id": "number",
+          "amount": "number",
+          "duration_hours": "number",
+          "effective_end": "string",
+          "effective_start": "string",
+          "end_time": "string",
+          "shift_allow_id": "number",
+          "shift_created_by": "string",
+          "shift_creation_date": "string",
+          "shift_id": "number",
+          "shift_last_update_date": "string",
+          "shift_last_updated_by": "string",
+          "shift_name": "string",
+          "start_time": "string"
+        }
+      ]
+    },
+    "getCWKSHIFTALLOWANCESGETJOINResponse": {
+      "items": [
+        {
+          "allowance_name": "string",
+          "amount": "number",
+          "shift_code": "any",
+          "shift_name": "string"
+        }
+      ]
+    },
+    "integration_endpoints_type": {
+      "id": "number",
+      "isNewRow": "boolean",
+      "p_api_endpoint": "string",
+      "p_int_endpoint_id": "number",
+      "p_last_sync": "string",
+      "p_module": "string",
+      "p_status": "string"
+
+    },
+    "shift_allowance_payload_type": {
+      "shift_allow_id": "any",
+      "allowance_id": "number",
+      "amount": "number"
+    },
+    "shift_definition_allowance": {
+      "allowance_code": "string",
+      "allowance_id": "number",
+      "allowance_name": "string",
+      "amount": "number",
+      "id": "number",
+      "isNewRow": "boolean",
+      "p_type": "string",
+      "shift_allow_id": "number",
+      "shift_code": "string",
+      "shift_name": "string"
+
+    },
+    "shift_definition_type": {
+      "field1": "string",
+      "field2": "string",
+      "id": "number",
+      "isNewRow": "boolean",
+      "p_shift_id": "string",
+      "p_shift_name": "string",
+      "p_start_time": "string",
+      "p_shift_code": "string",
+      "p_end_time": "string",
+      "p_duration_hours": "number",
+      "p_allowances": "shift_allowance_payload_type[]"
+
+    }
+
+  },
+  "eventListeners": {
+    "buttonAction": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction10": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain12",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction11": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain13",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}",
+            "rowId": "{{ $current.data.id }}"
+          }
+        }
+      ]
+    },
+    "buttonAction12": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain14",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction13": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain15",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "buttonAction14": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain16",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "buttonAction15": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain17",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction16": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain18",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction17": {
+      "chains": [
+        {
+          "chain": "saveButtonActionChain19",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction18": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain20",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction19": {
+      "chains": [
+        {
+          "chain": "addNewAllowanceRow",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction2": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain1",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "buttonAction20": {
+      "chains": [
+        {
+          "chain": "removeAllowanceRow",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction21": {
+      "chains": [
+        {
+          "chain": "Updateactionchain",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction22": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain21",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "buttonAction23": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain21",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "buttonAction3": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain2",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction4": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain4"
+        }
+      ]
+    },
+    "buttonAction5": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain8",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction6": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain7",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction7": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain9",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction8": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain10",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction9": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain11",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+
+    "iconClick": {
+      "chains": [
+        {
+          "chain": "IconClickChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "iconClick2": {
+      "chains": [
+        {
+          "chain": "IconClickChain1",
+          "parameters": {
+            "event": "{{$event}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "iconClick3": {
+      "chains": [
+        {
+          "chain": "IconClickChain2",
+          "parameters": {
+            "event": "{{$event}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "iconClick4": {
+      "chains": [
+        {
+          "chain": "IconClickChain3",
+          "parameters": {
+            "event": "{{$event}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "iconClick5": {
+      "chains": [
+        {
+          "chain": "IconClickChain4",
+          "parameters": {
+            "event": "{{$event}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "iconClick6": {
+      "chains": [
+        {
+          "chain": "IconClickChain5",
+          "parameters": {
+            "event": "{{$event}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "inputDateTimeValue": {
+      "chains": [
+        {
+          "chain": "InputDateTimeValueChangeChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "previousValue": "{{$event.detail.previousValue}}",
+            "value": "{{ $event.detail.value }}",
+            "updatedFrom": "{{$event.detail.updatedFrom}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "inputDateTimeValue2": {
+      "chains": [
+        {
+          "chain": "InputDateTimeValueChangeChain1",
+          "parameters": {
+            "event": "{{$event}}",
+            "previousValue": "{{$event.detail.previousValue}}",
+            "value": "{{ $event.detail.value }}",
+            "updatedFrom": "{{$event.detail.updatedFrom}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "inputNumberValue": {
+      "chains": [
+        {
+          "chain": "dynamicAllowanceChanged",
+          "parameters": {
+            "event": "{{$event}}",
+            "previousValue": "{{$event.detail.previousValue}}",
+            "value": "{{ $event.detail.value }}",
+            "updatedFrom": "{{$event.detail.updatedFrom}}",
+            "key": "{{ $current.key }}",
+            "index": "{{ $current.index }}",
+            "current": "{{ $current }}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEdit": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEdit2": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditChain1",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEdit3": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditChain2",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEdit4": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditChain3",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEdit5": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditChain3",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEditEnd": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditEndChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "setUpdatedItem": "{{$event.detail.setUpdatedItem}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "cancelEdit": "{{$event.detail.cancelEdit}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEditEnd2": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditEndChain1",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "setUpdatedItem": "{{$event.detail.setUpdatedItem}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "cancelEdit": "{{$event.detail.cancelEdit}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "tableBeforeRowEditEnd3": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditEndChain2",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "setUpdatedItem": "{{$event.detail.setUpdatedItem}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "cancelEdit": "{{$event.detail.cancelEdit}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "vbEnter": {
+      "chains": [
+        {
+          "parameters": {},
+          "chain": "vbEnterListener"
+        }
+      ]
+    }
+
+  },
+  "imports": {
+    "components": {
+      "oj-button": {
+        "path": "ojs/ojbutton"
+      },
+      "oj-dialog": {
+        "path": "ojs/ojdialog"
+      },
+      "oj-dyn-form": {
+        "path": "oj-dyn/form/loader"
+      },
+      "oj-form-layout": {
+        "path": "ojs/ojformlayout"
+      },
+      "oj-input-date": {
+        "path": "ojs/ojdatetimepicker"
+      },
+      "oj-input-date-time": {
+        "path": "ojs/ojdatetimepicker"
+      },
+      "oj-input-number": {
+        "path": "ojs/ojinputnumber"
+      },
+      "oj-input-text": {
+        "path": "ojs/ojinputtext"
+      },
+      "oj-input-time": {
+        "path": "ojs/ojdatetimepicker"
+      },
+      "oj-label": {
+        "path": "ojs/ojlabel"
+      },
+      "oj-list-item-layout": {
+        "path": "ojs/ojlistitemlayout"
+      },
+      "oj-list-view": {
+        "path": "ojs/ojlistview"
+      },
+      "oj-option": {
+        "path": "ojs/ojoption"
+      },
+      "oj-popup": {
+        "path": "ojs/ojpopup"
+      },
+      "oj-select-single": {
+        "path": "ojs/ojselectsingle"
+      },
+      "oj-sp-chart-configuration-panel": {
+        "path": "oj-sp/chart-configuration-panel/loader"
+      },
+      "oj-sp-dynamic-dashboard-grid": {
+        "path": "oj-sp/dynamic-dashboard-grid/loader"
+      },
+      "oj-sp-group-list-item-header": {
+        "path": "oj-sp/group-list-item-header/loader"
+      },
+      "oj-sp-list-item-template": {
+        "path": "oj-sp/list-item-template/loader"
+      },
+      "oj-sp-list-section": {
+        "path": "oj-sp/list-section/loader"
+      },
+      "oj-sp-welcome-page": {
+        "path": "oj-sp/welcome-page/loader"
+      },
+      "oj-switcher": {
+        "path": "ojs/ojswitcher"
+      },
+      "oj-tab-bar": {
+        "path": "ojs/ojnavigationlist"
+      },
+      "oj-table": {
+        "path": "ojs/ojtable"
+      }
+
+    },
+    "modules": {
+      "ojValidationDateTime": {
+        "path": "ojs/ojvalidation-datetime"
+      }
+    }
+  },
+  "events": {},
+  "layouts": {
+    "containerLayout1": {
+      "label": "Container Rule Set 1",
+      "layoutType": "container",
+      "layouts": {
+        "case1": {
+          "label": "Case 1",
+          "layoutType": "container",
+          "layout": {
+            "sectionTemplateMap": {
+              "template1": "template1"
+            },
+            "displayProperties": [
+              "template1"
+            ]
+          }
+        }
+      },
+      "rules": [
+        "containerLayout1-rule1"
+      ]
+    },
+    "containerLayout1-rule1": {
+      "expression": "case1"
+    }
+  },
+  "templates": {
+    "template1": {
+      "title": "Default Section",
+      "extensible": "byReference",
+      "@dt": {
+        "type": "section",
+        "layout": "containerLayout1"
+      }
+    }
+  }
+}

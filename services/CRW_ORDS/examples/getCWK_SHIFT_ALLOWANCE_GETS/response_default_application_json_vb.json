@@ -1,0 +1,64 @@
+{
+    "items": [
+        {
+            "shift_name": " Shift",
+            "shift_code": null,
+            "start_time": "10-DEC-25",
+            "end_time": "20-DEC-25",
+            "duration_hours": 545
+        },
+        {
+            "shift_name": "Morning Shift",
+            "shift_code": null,
+            "start_time": "09:00",
+            "end_time": "17:00",
+            "duration_hours": 8
+        },
+        {
+            "shift_name": "Morning Shift",
+            "shift_code": null,
+            "start_time": "09:00",
+            "end_time": "17:00",
+            "duration_hours": 7
+        },
+        {
+            "shift_name": "Night Shift",
+            "shift_code": null,
+            "start_time": "11-DEC-25",
+            "end_time": "24-DEC-25",
+            "duration_hours": 40
+        },
+        {
+            "shift_name": "Afternoon Shift",
+            "shift_code": null,
+            "start_time": "11-DEC-25",
+            "end_time": "24-DEC-25",
+            "duration_hours": 40
+        },
+        {
+            "shift_name": "rite shift demo",
+            "shift_code": null,
+            "start_time": "10-DEC-25",
+            "end_time": "17-DEC-25",
+            "duration_hours": 322
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 6,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCE_GETS"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCE_GETS"
+        }
+    ]
+}

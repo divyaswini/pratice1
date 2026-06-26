@@ -1,0 +1,38 @@
+{
+    "items": [
+        {
+            "cwk_worker_number": "WD2025",
+            "project_number": "PRJ2025",
+            "task_number": "TSK2025",
+            "po_number": "PO2025",
+            "po_line": 2,
+            "percentage_of_allowcation": 60
+        },
+        {
+            "cwk_worker_number": "WD2025",
+            "project_number": "PRJ-2025-011",
+            "task_number": "TSK-1000",
+            "po_number": "PO-789654",
+            "po_line": 1,
+            "percentage_of_allowcation": 100
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 2,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_GET_WORKER_DATA_BY_NAME?p_worker_name=divya+test"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_GET_WORKER_DATA_BY_NAME?p_worker_name=divya+test"
+        }
+    ]
+}

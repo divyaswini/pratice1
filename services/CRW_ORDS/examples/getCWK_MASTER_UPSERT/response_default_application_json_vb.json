@@ -1,0 +1,65 @@
+{
+    "items": [
+        {
+            "cwk_worker_id": 1061,
+            "worker_name": "Laurence Epson",
+            "worker_email": "laurence.epson_etao-dev20@oraclepdemos.com",
+            "worker_status": "ACTIVE",
+            "cwk_worker_number": "1840",
+            "cwk_oracle_emp_num": null,
+            "worker_created_by": null,
+            "worker_creation_date": null,
+            "worker_last_update_date": null,
+            "worker_last_updated_by": null,
+            "worker_start_date": null,
+            "worker_end_date": null,
+            "craft_code": null,
+            "bu_name": null,
+            "worker_active_flag": null,
+            "cwk_assignment_id": 3080,
+            "project_number": "PCS10015",
+            "task_number": "4.0",
+            "supplier": "Lee Supplies",
+            "supplier_site": "Lee US1",
+            "po_number": "162716",
+            "po_line": 1,
+            "price_type": "online",
+            "rate": 7000,
+            "assignment_start_date": "2026-01-05T00:00:00Z",
+            "assignment_end_date": "2026-01-14T00:00:00Z",
+            "assignment_status": null,
+            "assignment_created_by": null,
+            "assignment_creation_date": null,
+            "assignment_last_update_date": null,
+            "assignment_last_updated_by": null,
+            "po_price": null,
+            "uom": null,
+            "amount": 8000,
+            "qty": 2,
+            "percentage_of_allowcation": null,
+            "assignment_active_flag": "Y"
+        }
+    ],
+    "hasMore": false,
+    "limit": 42,
+    "offset": 0,
+    "count": 1,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_MASTER_UPSERT?p_worker_name=Laurence+Epson"
+        },
+        {
+            "rel": "edit",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_MASTER_UPSERT?p_worker_name=Laurence+Epson"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_MASTER_UPSERT?p_worker_name=Laurence+Epson"
+        }
+    ]
+}

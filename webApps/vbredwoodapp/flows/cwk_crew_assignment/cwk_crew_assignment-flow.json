@@ -1,0 +1,8 @@
+{
+  "id": "cwk_crew_assignment",
+  "description": "Flow main",
+  "defaultPage": "crew_assignment_start_copy_3",
+  "services": {},
+  "types": {},
+  "variables": {}
+}

@@ -1,0 +1,518 @@
+{
+  "title": "",
+  "description": "",
+  "variables": {
+    "crew_StaticStatusLIst": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "value": "save",
+          "label": "open"
+        },
+        {
+          "value": "submit",
+          "label": "pending"
+        },
+        {
+          "value": "approve",
+          "label": "Approved"
+        },
+        {
+          "value": "reject",
+          "label": "Rejected"
+        }
+      ]
+    },
+      "currentStatus": {
+    "type": "string"
+  },
+    "currentStatus1": {
+      "type": "string"
+    },
+    "isSaved": {
+      "type": "boolean",
+      "defaultValue": false
+    },
+    "showApproveRejectButtons": {
+    "type": "boolean",
+    "defaultValue": false
+  },
+    "showSaveButton": {
+      "type": "boolean"
+    },
+    "showStatusField": {
+      "type": "boolean",
+      "defaultValue": false
+    },
+    "showSubmitButton": {
+    "type": "boolean",
+    "defaultValue": true
+  },
+  "selectedStatus": {
+    "type": "string",
+    "defaultValue": "save"
+  },
+
+    "crew_weekly_timesheet": {
+      "type": "crew_timesheet_type"
+    },
+    "crew_weekly_timesheet_copy": {
+      "type": "crew_timesheet_type"
+    },
+    "crewSummaryData": {
+      "type": "crew_summary_type"
+    },
+    "editedRowKeys": {
+  "type": "number[]",
+  "defaultValue": []
+},
+    "isSaveEnabled": {
+      "type": "boolean",
+      "defaultValue": true
+    },
+    "selectedCrewName": {
+      "type": "string"
+    },
+    "getCWKCREWGETALLBYCREWNAMEListSDP": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "CRW_ORDS/getCWK_CREW_GETALL_BY_CREWNAME",
+        "keyAttributes": "crew_id",
+        "itemsPath": "items",
+        "responseType": "getCWKCREWGETALLBYCREWNAMEResponse4",
+        "transformsContext": {
+          "vb-textFilterAttributes": [
+            "crew_name"
+          ]
+        }
+      }
+    },
+    "isTableReadonly": {
+      "type": "boolean",
+      "defaultValue": false
+    },
+    "selectedCrewId": {
+      "type": "number"
+    },
+    "selectedCrewItem": {
+      "type": "object"
+    },
+    "showUpdateButton": {
+      "type": "boolean",
+      "defaultValue": false
+    },
+    "totalCost": {
+      "type": "number"
+    },
+    "trainarray": {
+      "type": "object[]",
+      "defaultValue": [
+        {
+          "id": "0",
+          "label": "Save"
+        },
+        {
+          "id": "1",
+          "label": "Submit"
+        },
+        {
+          "id": "2",
+          "label": "Approve"
+        },
+        {
+          "id": "3",
+          "label": "ERP"
+        }
+      ]
+    },
+    "variable1": {
+      "type": "string"
+    },
+    "variable2": {
+      "type": "boolean",
+      "defaultValue": false
+    },
+    "variable3": {
+      "type": "boolean",
+      "defaultValue": true
+    },
+    "variable4": {
+      "type": "string"
+    },
+    "weekStartDate": {
+      "type": "string"
+    },
+    "start_date": {
+      "type": "string"
+    },
+    "end_date": {
+      "type": "string"
+    },
+    "crewStatusListADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.crew_StaticStatusLIst }}",
+        "keyAttributes": "value"
+      }
+    },
+    "crewWeeklyTimesheetADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $variables.crewWeeklyTimesheetData }}",
+        "itemType": "crew_timesheet_type",
+        "keyAttributes": "id"
+      }
+    },
+    "activeTrainStep": {
+  "type": "string",
+  "defaultValue": "\"0\""
+},
+
+    "crewWeeklyTimesheetData": {
+      "type": "crew_timesheet_type[]"
+    },
+    "illustrationBackground": {
+      "type": "string",
+      "defaultValue": "https://static.oracle.com/cdn/fnd/gallery/2307.0.2/images/illust-welcome-banner-bg-01.png "
+    },
+    "illustrationForeground": {
+      "type": "string",
+      "defaultValue": "https://static.oracle.com/cdn/fnd/gallery/2307.0.2/images/illust-welcome-banner-fg-01.png "
+    }
+
+  },
+  "metadata": {},
+  "types": {
+    "@decorators.crew_summary_type": {
+      "endpoint": "getGET_TIMESHEET_CREW_DETAILS",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+
+    "@decorators.getCWKCREWGETALLBYCREWNAMEResponse4": {
+      "endpoint": "getCWK_CREW_GETALL_BY_CREWNAME",
+      "service": "CRW_ORDS",
+      "path": "response"
+    },
+
+    "crew_timesheet_type": {
+      "end_date": "string",
+      "id": "number",
+      "isNewRow": "boolean",
+      "crew_id": "number",
+      "cwk_worker_id": "number",
+      "record_type": "string",
+      "row_unique_id": "number",
+      "start_date": "string",
+      "status": "string",
+      "workername": "string",
+      "project": "string",
+      "task": "string",
+      "mon": "number",
+      "tue": "number",
+      "wed": "number",
+      "thu": "number",
+      "fri": "number",
+      "sat": "number",
+      "sun": "number",
+      "total": "number",
+      "rate": "number",
+      "amount": "number",
+      "po_balance": "number"
+
+    },
+    "getCWKCREWGETALLBYCREWNAMEResponse4": {
+      "items": [
+        {
+          "crew_id": "number",
+          "crew_name": "string"
+        }
+      ]
+    },
+    "crew_summary_type": {
+      "total_hours": "number",
+      "total_overtime_hours": "number",
+      "total_regular_hours": "number",
+      "total_workers": "number"
+    }
+
+
+  },
+  "eventListeners": {
+    "buttonAction": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction10": {
+      "chains": [
+        {
+          "chain": "ApproveButtonAction",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction11": {
+      "chains": [
+        {
+          "chain": "RejectButtonAction",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction12": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain1",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction13": {
+      "chains": [
+        {
+          "chain": "yesButtonActionChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction14": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain3",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction2": {
+      "chains": [
+        {
+          "chain": "saveButtonActionChain1",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction3": {
+      "chains": [
+        {
+          "chain": "ButtonActionChain2",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction4": {
+      "chains": [
+        {
+          "chain": "AutoGenerateYesChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction5": {
+      "chains": [
+        {
+          "chain": "AutoGenerateNoChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction6": {
+      "chains": [
+        {
+          "chain": "UpdateButtonAction",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction7": {
+      "chains": [
+        {
+          "chain": "submitButtonAction",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction8": {
+      "chains": [
+        {
+          "chain": "previousWeek",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "buttonAction9": {
+      "chains": [
+        {
+          "chain": "nextWeek",
+          "parameters": {
+            "event": "{{$event}}",
+            "originalEvent": "{{$event.detail.originalEvent}}"
+          }
+        }
+      ]
+    },
+    "inputDateValue": {
+      "chains": [
+        {
+          "chain": "WeekStartChangedChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "previousValue": "{{$event.detail.previousValue}}",
+            "value": "{{ $event.detail.value }}",
+            "updatedFrom": "{{$event.detail.updatedFrom}}"
+          }
+        }
+      ]
+    },
+    "selectValueItem": {
+      "chains": [
+        {
+          "chain": "SelectValueItemChangeChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "previousValue": "{{$event.detail.previousValue}}",
+            "value": "{{$event.detail.value}}",
+            "updatedFrom": "{{$event.detail.updatedFrom}}",
+            "key": "{{$event.detail.value.key}}",
+            "data": "{{$event.detail.value.data}}",
+            "metadata": "{{$event.detail.value.metadata}}",
+            "valueItem": "{{ $event.detail.value }}"
+          }
+        }
+      ]
+    },
+    "timesheetTblBeforeRowEdit": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "timesheetTblBeforeRowEditEnd": {
+      "chains": [
+        {
+          "chain": "TableBeforeRowEditEndChain",
+          "parameters": {
+            "event": "{{$event}}",
+            "accept": "{{$event.detail.accept}}",
+            "setUpdatedItem": "{{$event.detail.setUpdatedItem}}",
+            "rowContext": "{{$event.detail.rowContext}}",
+            "cancelEdit": "{{$event.detail.cancelEdit}}",
+            "rowKey": "{{$event.detail.rowContext.status.rowKey}}",
+            "rowIndex": "{{$event.detail.rowContext.status.rowIndex}}",
+            "rowData": "{{$event.detail.rowContext.componentElement.getDataForVisibleRow($event.detail.rowContext.status.rowIndex).data}}"
+          }
+        }
+      ]
+    },
+    "vbEnter": {
+      "chains": [
+        {
+          "chain": "PageVbEnterChain",
+          "parameters": {
+            "event": "{{$event}}"
+          }
+        }
+      ]
+    }
+
+  },
+  "imports": {
+    "components": {
+      "oj-button": {
+        "path": "ojs/ojbutton"
+      },
+      "oj-dialog": {
+        "path": "ojs/ojdialog"
+      },
+      "oj-form-layout": {
+        "path": "ojs/ojformlayout"
+      },
+      "oj-input-date": {
+        "path": "ojs/ojdatetimepicker"
+      },
+      "oj-input-date-time": {
+        "path": "ojs/ojdatetimepicker"
+      },
+      "oj-input-number": {
+        "path": "ojs/ojinputnumber"
+      },
+      "oj-input-text": {
+        "path": "ojs/ojinputtext"
+      },
+      "oj-label": {
+        "path": "ojs/ojlabel"
+      },
+      "oj-select-single": {
+        "path": "ojs/ojselectsingle"
+      },
+      "oj-sp-welcome-page": {
+        "path": "oj-sp/welcome-page/loader"
+      },
+      "oj-table": {
+        "path": "ojs/ojtable"
+      },
+      "oj-train": {
+        "path": "ojs/ojtrain"
+      }
+    },
+    "modules": {
+      "ojValidationBase": {
+        "path": "ojs/ojvalidation-base"
+      },
+      "ojValidationDateTime": {
+        "path": "ojs/ojvalidation-datetime"
+      }
+    }
+  }
+}

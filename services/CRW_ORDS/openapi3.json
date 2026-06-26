@@ -1,0 +1,4637 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "129.158.228.138",
+        "version": "1.0.0",
+        "x-vb": {
+            "transforms": {
+                "path": "../Transform.js"
+            }
+        }
+    },
+    "servers": [
+        {
+            "url": "vb-catalog://backends/CWK_ORDS"
+        }
+    ],
+    "paths": {
+        "/CWK_MASTER_SCREEN": {
+            "get": {
+                "operationId": "getCWK_MASTER_SCREEN",
+                "parameters": [
+{
+                        "name": "p_cwk_worker_number",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "supplier",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }                    ,
+                    {
+                        "name": "worker_name",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }                    ,
+                    {
+                        "name": "status",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_MASTER_SCREEN"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_MASTER_SCREEN/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_MASTER_UPSERT": {
+            "get": {
+                "operationId": "getCWK_MASTER_UPSERT",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_MASTER_UPSERT"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_MASTER_UPSERT/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                },
+                "parameters": [
+                    {
+                        "name": "p_worker_name",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+               ]
+            },
+            "post": {
+                "operationId": "postCWK_MASTER_UPSERT",
+                "requestBody": {
+                    "description": "Request for application/json",
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCWK_MASTER_UPSERTRequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "summary": "Example stored by VB User",
+                                    "externalValue": "./examples/postCWK_MASTER_UPSERT/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostCWK_MASTER_UPSERTResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/postCWK_MASTER_UPSERT/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+               },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            }
+        },
+        "/CWK_SHIFT_INDPOINT_UPSERT": {
+            "post": {
+                "summary": "CREATE_SETUP_CONFIGURATION",
+                "operationId": "CWK_SHIFT_INDPOINT_UPSERT",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCWK_SHIFT_INDPOINT_UPSERTRequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/CWK_SHIFT_INDPOINT_UPSERT/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Default response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            }
+        },
+        "/cwk_int_endpoint": {
+            "get": {
+                "operationId": "getCwk_int_endpoint2",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCwk_int_endpoint"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCwk_int_endpoint2/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            },
+            "post": {
+                "summary": "CREATE_INTEGRATION_ENDPOINTS",
+                "operationId": "POSTCwk_int_endpoint",
+                "requestBody": {
+                    "description": "Request for application/json",
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCwk_int_endpointRequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "summary": "Example stored by VB User",
+                                    "externalValue": "./examples/POSTCwk_int_endpoint/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostCwk_int_endpointResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/POSTCwk_int_endpoint/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+               },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+
+            },
+            "delete": {
+                "summary": "DELETE_INTEGRATION_ENDPOINTS",
+                "operationId": "deleteCwk_int_endpoint",
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete"
+                }
+            }
+
+        },
+        "//cwk_int_endpoint/": {},
+        "/CWK_ALLOWANCES_TYPE": {
+            "get": {
+                "summary": "GET_CWK_ALLOWANCE",
+                "operationId": "getCWK_ALLOWANCES_TYPE2",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_ALLOWANCES_TYPE"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_ALLOWANCES_TYPE2/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            },
+            "post": {
+                "summary": "CREATE_CWK_ALL0WANCE",
+                "operationId": "postCWK_ALLOWANCES_TYPE",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCWK_ALLOWANCES_TYPERequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/postCWK_ALLOWANCES_TYPE/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Default response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostCWK_ALLOWANCES_TYPEResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "externalValue": "./examples/postCWK_ALLOWANCES_TYPE/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+               },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            },
+            "delete": {
+                "summary": "DELTE_ALLOWANCE_DEFINITION",
+                "operationId": "deleteCWK_ALLOWANCES_TYPE",
+                "parameters": [
+                    {
+                        "name": "ALLOWANCE_ID",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "88"
+                        }
+                    }
+                ],
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete"
+                }
+            }
+        },
+        "/CWK_SHIFT_ALLOWANCE": {
+            "get": {
+                "summary": "GET_SHIFT_ALLOWANCE",
+                "operationId": "getCWK_SHIFT_ALLOWANCE",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_SHIFT_ALLOWANCE"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_SHIFT_ALLOWANCE/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            },
+            "post": {
+                "summary": "CREATE_SHIFT_ALLOWANCE",
+                "operationId": "postCWK_SHIFT_ALLOWANCE",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCWK_SHIFT_ALLOWANCERequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/postCWK_SHIFT_ALLOWANCE/request_application_json_vb.json",
+                                    "summary": "Example stored by VB User"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostCWK_SHIFT_ALLOWANCEResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/postCWK_SHIFT_ALLOWANCE/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+               },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            },
+            "delete": {
+                "summary": "DELETE_SHIFT_DEFINITION_ALLOWANCE",
+                "operationId": "deleteCWK_SHIFT_ALLOWANCE",
+                "parameters": [
+                    {
+                        "name": "SHIFT_ID",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "204"
+                        }
+                    }
+                ],
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete"
+                }
+            }
+        },
+        "/CREW_SHIFT_ALLOWANCES ": {
+        },
+        "/CREW_ALLOWANCE": {
+            "get": {
+                "summary": "Get_Assignment_Allowance",
+                "operationId": "getCREW_ALLOWANCE",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCREW_ALLOWANCE"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCREW_ALLOWANCE/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                },
+                "parameters": [
+                    {
+                        "name": "crew_id",
+                        "in": "query",
+                        "schema": {
+                            "type": "number"
+                        },
+                        "x-vb": {
+                            "defaultValue": 125
+                        }
+                    }
+                ]
+            },
+            "post": {
+                "operationId": "postCREW_ALLOWANCE",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCREW_ALLOWANCERequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/postCREW_ALLOWANCE/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostCREW_ALLOWANCEResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/postCREW_ALLOWANCE/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            },
+            "delete": {
+                "operationId": "deleteCREW_ALLOWANCE",
+                "parameters": [
+{
+                        "name": "CREW_ALLOW_ID",
+                        "in": "query",
+                        "schema": {
+                            "type": "number"
+                        },
+                        "x-vb": {
+                            "defaultValue": 2001
+                        }
+                    }
+                ],
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete"
+                }
+            }
+        },
+        "/CREW_SHIFT_ALLOWANCES": {
+            "get": {
+                "summary": "getCREW_SHIFT_ALLOWANCES_Assignment",
+                "operationId": "getCREW_SHIFT_ALLOWANCES",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCREW_SHIFT_ALLOWANCES"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCREW_SHIFT_ALLOWANCES/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/timesheet/upsert": {
+            "post": {
+                "operationId": "postTimesheetUpsert",
+                "requestBody": {
+                    "description": "Request for application/json",
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostTimesheetUpsertRequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "summary": "Example stored by VB User",
+                                    "externalValue": "./examples/postTimesheetUpsert/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostTimesheetUpsertResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/postTimesheetUpsert/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            }
+        },
+        "/timesheet/detailed/": {
+            "get": {
+                "summary": "GET_SINGLE_CREW_TIMESHEET_DETAILS",
+                "operationId": "getTimesheetDetailed",
+                "parameters": [
+                    {
+                        "name": "crew_id",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "152"
+                        }
+                    },
+{
+                        "name": "start_date",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "22-12-2025"
+                        }
+                    },
+                    {
+                        "name": "end_date",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "21-11-2025"
+                        }
+                    }
+                ],
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetTimesheetDetailed"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getTimesheetDetailed/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_WORKER_ALLOWANCE": {
+
+            "post": {
+                "operationId": "postCWK_WORKER_ALLOWANCE",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCWK_WORKER_ALLOWANCERequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/postCWK_WORKER_ALLOWANCE/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostCWK_WORKER_ALLOWANCEResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/postCWK_WORKER_ALLOWANCE/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            }
+        },
+        "/ERP_WORKER": {
+            "get": {
+                "operationId": "getERP_WORKER",
+                "parameters": [
+                    {
+                        "name": "assignment_type",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "C"
+                        }
+                    }
+                ],
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetERP_WORKER"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getERP_WORKER/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+
+            }
+        },
+        "/ERP_WORKER?assignment_type=C": {
+        },
+        "/CWK_WORKER_ALLOW_GETBYID": {
+            "get": {
+                "operationId": "getCWK_WORKER_ALLOW_GETBYID",
+                "parameters": [
+                    {
+                        "name": "worker_id",
+                        "in": "query",
+                        "schema": {
+                            "type": "number"
+                        },
+                        "x-vb": {
+                            "defaultValue": 217
+                        }
+                    }
+                ],
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_WORKER_ALLOW_GETBYID"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_WORKER_ALLOW_GETBYID/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            },
+            "delete": {
+                "operationId": "deleteCWK_WORKER_ALLOW_GETBYID",
+                "parameters": [
+                    {
+                        "name": "WORKER_ALLOW_ID",
+                        "in": "query",
+                        "schema": {
+                            "type": "number"
+                        },
+                        "x-vb": {
+                            "defaultValue": 199
+                        }
+                    }
+                ],
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete"
+                }
+            }
+        },
+        "/CWK_CREW_MASTER_UPSERT": {
+            "get": {
+                "operationId": "getCWK_CREW_MASTER_UPSERT",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_CREW_MASTER_UPSERT"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_CREW_MASTER_UPSERT/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                },
+                "parameters": [
+                    {
+                        "name": "crew_name",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "saitest2"
+                        }
+                    }
+                ]
+            },
+            "post": {
+                "operationId": "postCWK_CREW_MASTER_UPSERT",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PostCWK_CREW_MASTER_UPSERTRequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/postCWK_CREW_MASTER_UPSERT/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PostCWK_CREW_MASTER_UPSERTResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/postCWK_CREW_MASTER_UPSERT/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "create"
+                },
+                "parameters": [
+               ]
+            },
+            "delete": {
+                "operationId": "deleteCWK_CREW_MASTER_UPSERT",
+                "parameters": [
+                    {
+                        "name": "CREW_MEMBER_ID",
+                        "in": "query",
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/DeleteCWK_CREW_MASTER_UPSERTRequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/deleteCWK_CREW_MASTER_UPSERT/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete"
+                }
+            }
+        },
+        "/CWK_CREW_GETALL_BY_CREWNAME": {
+            "get": {
+                "operationId": "getCWK_CREW_GETALL_BY_CREWNAME",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_CREW_GETALL_BY_CREWNAME"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_CREW_GETALL_BY_CREWNAME/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                },
+                "parameters": []
+            }
+        },
+        "/CWK_WORKER_NAME": {
+            "get": {
+                "operationId": "getCWK_WORKER_NAME",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_WORKER_NAME"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_WORKER_NAME/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_ERP_PROJECT_NUMBER_GETALL": {
+            "get": {
+                "operationId": "getCWK_ERP_PROJECT_NUMBER_GETALL",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_ERP_PROJECT_NUMBER_GETALL"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_ERP_PROJECT_NUMBER_GETALL/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_ERP_PO_NUMBER_GETALL": {
+            "get": {
+                "operationId": "getCWK_ERP_PO_NUMBER_GETALL",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_ERP_PO_NUMBER_GETALL"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_ERP_PO_NUMBER_GETALL/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_SHIFT_ALLOWANCE_GETS": {
+            "get": {
+                "summary": "GET_SHIFT_DEFINITION_LIST",
+                "operationId": "getCWK_SHIFT_ALLOWANCE_GETS",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_SHIFT_ALLOWANCE_GETS"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_SHIFT_ALLOWANCE_GETS/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_SHIFT_ALLOWANCES_GETJOIN": {
+            "get": {
+                "summary": "GET_SHIFT_DEFINIITION_ALLOWANCE_LIST",
+                "operationId": "getCWK_SHIFT_ALLOWANCES_GETJOIN",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_SHIFT_ALLOWANCES_GETJOIN"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_SHIFT_ALLOWANCES_GETJOIN/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                },
+                "parameters": [
+                    {
+                        "name": "P_SHIFT_ID",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "246"
+                        }
+                    }
+                ]
+            }
+        },
+        "/CWK_WORKER_NUMBER": {
+            "get": {
+                "operationId": "getCWK_WORKER_NUMBER",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_WORKER_NUMBER"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_WORKER_NUMBER/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_ERP_PO_LINE_CONDITION": {
+            "get": {
+                "operationId": "getCWK_ERP_PO_LINE_CONDITION",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_ERP_PO_LINE_CONDITIONP_PO_NUMBERUS166139"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_ERP_PO_LINE_CONDITION/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany",
+                    "queryParameters": {}
+                },
+                "parameters": [
+                    {
+                        "name": "P_PO_NUMBER",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ]
+            }
+        },
+        "/CWK_ERP_PO_DETAILS_GETALL": {
+            "get": {
+                "operationId": "getCWK_ERP_PO_DETAILS_GETALL",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_ERP_PO_DETAILS_GETALL"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_ERP_PO_DETAILS_GETALL/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_GET_WORKER_DATA_BY_NAME": {
+            "get": {
+                "operationId": "getCWK_GET_WORKER_DATA_BY_NAME",
+                "parameters": [
+                    {
+                        "name": "p_worker_name",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "required": true,
+                        "x-vb": {
+                            "defaultValue": "Rosa Parks"
+                        }
+                    }
+                ],
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_GET_WORKER_DATA_BY_NAME"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_GET_WORKER_DATA_BY_NAME/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_ERP_PROJECT_NUMBER_CONDITION": {
+            "get": {
+                "operationId": "getCWK_ERP_PROJECT_NUMBER_CONDITION",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_ERP_PROJECT_NUMBER_CONDITION"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_ERP_PROJECT_NUMBER_CONDITION/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany",
+                    "queryParameters": {}
+                },
+                "parameters": [
+                    {
+                        "name": "P_PROJECT_NUMBER",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "number"
+                        },
+                        "x-vb": {
+                            "defaultValue": 20007
+                        }
+                    }
+                ]
+            }
+        },
+        "/GETTIMESHEET": {
+            "get": {
+                "summary": "GET_CREW_TIMESHEET_ENTRY_LIST",
+                "operationId": "getGETTIMESHEET",
+                "parameters": [
+                    {
+                        "name": "crew_name",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "truck"
+                        }
+                    }
+                ],
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetGETTIMESHEET"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getGETTIMESHEET/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_CREW_DELETE": {
+            "delete": {
+                "operationId": "deleteCWK_CREW_DELETE",
+                "parameters": [
+                    {
+                        "name": "p_crew_id",
+                        "in": "query",
+                        "schema": {
+                            "type": "number"
+                        },
+                        "x-vb": {
+                            "defaultValue": 147
+                        }
+                    }
+                ],
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete"
+                }
+            }
+        },
+        "/CWK_MASTER_UPSERT?CWK_ASSIGNMENT_ID": {
+            "delete": {
+                "operationId": "deleteCWK_MASTER_UPSERT",
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete",
+                    "queryParameters": {
+                    }
+                },
+                "parameters": [
+                    {
+                        "name": "CWK_ASSIGNMENT_ID",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ]
+            }
+        },
+        "/CWK_WORKERS_DELETE?CWK_WORKER_ID": {
+            "delete": {
+                "operationId": "deleteCWK_WORKERS_DELETE",
+                "responses": {},
+                "x-vb": {
+                    "actionHint": "delete",
+                    "queryParameters": {
+                        "CWK_WORKER_ID": ""
+                    }
+                }
+            }
+        },
+        "/timesheet/detailed": {
+        },
+        "/overtime": {
+            "get": {
+                "summary": "GET_TIMESHEET_CREW_WORKER_OVERTIME_RATE",
+                "operationId": "getOvertime2",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetOvertime"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getOvertime2/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/GET_TIMESHEET_CREW_DETAILS": {
+            "get": {
+                "summary": "GET_TIMESHEEET_CREW_WORKER_DETAILS",
+                "operationId": "getGET_TIMESHEET_CREW_DETAILS",
+                "parameters": [
+                    {
+                        "name": "crew_id",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "152"
+                        }
+                    },
+                    {
+                        "name": "week_start_date",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "22-12-2025"
+                        }
+                    },
+                    {
+                        "name": "week_end_date",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "28-12-2025"
+                        }
+                    }
+                ],
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetGET_TIMESHEET_CREW_DETAILS"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getGET_TIMESHEET_CREW_DETAILS/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                }
+            }
+        },
+        "/CWK_MASTER_GETALL": {
+            "get": {
+                "operationId": "getCWK_MASTER_GETALL2",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCWK_MASTER_GETALL"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCWK_MASTER_GETALL2/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                },
+                "parameters": [
+                    {
+                        "name": "p_worker_name",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "Laurence Epson"
+                        }
+                    }
+                ]
+            }
+        },
+        "/cwk_timesheet_test": {
+            "get": {
+                "operationId": "getCwk_timesheet_test2",
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/GetCwk_timesheet_test"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/getCwk_timesheet_test2/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "getMany"
+                },
+                "parameters": [
+                    {
+                        "name": "crew_id",
+                        "in": "query",
+                        "schema": {
+                            "type": "number"
+                        },
+                        "x-vb": {
+                            "defaultValue": 245
+                        }
+                    },
+                    {
+                        "name": "start_date",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "02-02-2026"
+                        }
+                    },
+                    {
+                        "name": "end_date",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        },
+                        "x-vb": {
+                            "defaultValue": "08-02-2026"
+                        }
+                    }
+                ]
+            }
+        }
+
+    },
+    "components": {
+        "schemas": {
+            "GetCWK_MASTER_SCREEN": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "cwk_worker_id": {
+                                    "type": "integer"
+                                },
+                                "worker_name": {
+                                    "type": "string"
+                                },
+                                "worker_email": {
+                                    "type": "string"
+                                },
+                                "worker_status": {
+                                    "type": "string"
+                                },
+                                "cwk_worker_number": {
+                                    "type": "string"
+                                },
+                                "cwk_oracle_emp_num": {
+                                    "type": "string"
+                                },
+                                "worker_created_by": {
+                                    "type": "string"
+                                },
+                                "worker_creation_date": {
+                                    "type": "string"
+                                },
+                                "worker_last_update_date": {
+                                    "type": "string"
+                                },
+                                "worker_last_updated_by": {
+                                    "type": "string"
+                                },
+                                "worker_start_date": {
+                                    "type": "string"
+                                },
+                                "worker_end_date": {
+                                    "type": "string"
+                                },
+                                "craft_code": {
+                                    "type": "string"
+                                },
+                                "bu_name": {
+                                    "type": "string"
+                                },
+                                "worker_active_flag": {
+                                    "type": "string"
+                                },
+                                "cwk_assignment_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "supplier": {
+                                    "type": "string"
+                                },
+                                "supplier_site": {
+                                    "type": "string"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line": {
+                                    "type": "integer"
+                                },
+                                "price_type": {
+                                    "type": "string"
+                                },
+                                "rate": {
+                                    "type": "integer"
+                                },
+                                "assignment_start_date": {
+                                    "type": "string"
+                                },
+                                "assignment_end_date": {
+                                    "type": "string"
+                                },
+                                "assignment_status": {
+                                    "type": "string"
+                                },
+                                "assignment_created_by": {
+                                    "type": "string"
+                                },
+                                "assignment_creation_date": {
+                                    "type": "string"
+                                },
+                                "assignment_last_update_date": {
+                                    "type": "string"
+                                },
+                                "assignment_last_updated_by": {
+                                    "type": "string"
+                                },
+                                "po_price": {
+                                    "type": "integer"
+                                },
+                                "uom": {
+                                    "type": "string"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                },
+                                "qty": {
+                                    "type": "integer"
+                                },
+                                "assignment_active_flag": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_CREW_MASTER_UPSERT": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "crew_id": {
+                                    "type": "integer"
+                                },
+                                "crew_name": {
+                                    "type": "string"
+                                },
+                                "default_shift_id": {
+                                    "type": "integer"
+                                },
+                                "work_hours": {
+                                    "type": "integer"
+                                },
+                                "crew_status": {
+                                    "nullable": true
+                                },
+                                "crew_start_date": {
+                                    "type": "string"
+                                },
+                                "crew_end_date": {
+                                    "type": "string"
+                                },
+                                "timesheet_frequency": {
+                                    "type": "string"
+                                },
+                                "timesheet_submission_method": {
+                                    "type": "string"
+                                },
+                                "timesheet_approval_method": {
+                                    "type": "string"
+                                },
+                                "crew_manager": {
+                                    "nullable": true
+                                },
+                                "crew_supervisor": {
+                                    "nullable": true
+                                },
+                                "worklogin_type": {
+                                    "type": "string"
+                                },
+                                "weekstartday": {
+                                    "type": "string"
+                                },
+                                "weekendday": {
+                                    "type": "string"
+                                },
+                                "crew_member_id": {
+                                    "type": "integer"
+                                },
+                                "member_crew_id": {
+                                    "type": "integer"
+                                },
+                                "cwk_worker_id": {
+                                    "type": "integer"
+                                },
+                                "shift_id": {
+                                    "type": "integer"
+                                },
+                                "from_date": {
+                                    "type": "string"
+                                },
+                                "to_date": {
+                                    "type": "string"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line": {
+                                    "type": "integer"
+                                },
+                                "unit_rate": {
+                                    "type": "integer"
+                                },
+                                "percentage_of_allowcation": {
+                                    "type": "integer",
+                                    "nullable": true
+                                },
+                                "qty": {
+                                    "type": "integer",
+                                    "nullable": true
+                                },
+                                "worker_name": {
+                                    "type": "string",
+                                    "nullable": true
+                                },
+                                "shift_name": {
+                                    "type": "string",
+                                    "nullable": true
+                                },
+                                "cwk_worker_number": {
+                                    "type": "string",
+                                    "nullable": true
+                                }
+
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_CREW_MASTER_UPSERTRequest": {
+                "type": "object",
+                "properties": {
+                    "p_crew_id": {
+                        "nullable": true
+                    },
+                    "p_crew_name": {
+                        "type": "string"
+                    },
+                    "p_default_shift_id": {
+                        "type": "integer"
+                    },
+                    "p_work_hours": {
+                        "type": "integer"
+                    },
+                    "p_status": {
+                        "type": "string"
+                    },
+                    "p_crew_start_date": {
+                        "type": "string"
+                    },
+                    "p_crew_end_date": {
+                        "type": "string"
+                    },
+                    "p_timesheet_frequency": {
+                        "type": "string"
+                    },
+                    "p_timesheet_submission_method": {
+                        "type": "string"
+                    },
+                    "p_timesheet_approval_method": {
+                        "type": "string"
+                    },
+                    "p_crew_manager": {
+                        "type": "string"
+                    },
+                    "p_crew_supervisor": {
+                        "type": "string"
+                    },
+                    "p_worklogin_type": {
+                        "type": "string"
+                    },
+                    "p_weekstartday": {
+                        "type": "string"
+                    },
+                    "p_weekendday": {
+                        "type": "string"
+                    },
+                    "p_crew_member_id": {
+                        "nullable": true
+                    },
+                    "p_cwk_worker_id": {
+                        "type": "integer"
+                    },
+                    "p_shift_id": {
+                        "type": "integer"
+                    },
+                    "p_from_date": {
+                        "type": "string"
+                    },
+                    "p_to_date": {
+                        "type": "string"
+                    },
+                    "p_project_number": {
+                        "type": "string"
+                    },
+                    "p_task_number": {
+                        "type": "string"
+                    },
+                    "p_po_number": {
+                        "type": "string"
+                    },
+                    "p_po_line": {
+                        "type": "integer"
+                    },
+                    "p_unit_rate": {
+                        "type": "integer"
+                    },
+                    "p_percentage_of_allowcation": {
+                        "type": "integer"
+                    }
+
+                }
+            },
+            "GetCWK_MASTER_UPSERT": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "cwk_worker_id": {
+                                    "type": "integer"
+                                },
+                                "worker_name": {
+                                    "type": "string"
+                                },
+                                "worker_email": {
+                                    "type": "string"
+                                },
+                                "worker_status": {
+                                    "type": "string"
+                                },
+                                "cwk_worker_number": {
+                                    "type": "string"
+                                },
+                                "cwk_oracle_emp_num": {
+                                    "nullable": true
+                                },
+                                "worker_created_by": {
+                                    "nullable": true
+                                },
+                                "worker_creation_date": {
+                                    "nullable": true
+                                },
+                                "worker_last_update_date": {
+
+                                    "nullable": true
+                                },
+                                "worker_last_updated_by": {
+
+                                    "nullable": true
+                                },
+                                "worker_start_date": {
+
+                                    "nullable": true
+                                },
+                                "worker_end_date": {
+
+                                    "nullable": true
+                                },
+                                "craft_code": {
+                                    "nullable": true
+                                },
+                                "bu_name": {
+                                    "nullable": true
+                                },
+                                "worker_active_flag": {
+
+                                    "nullable": true
+                                },
+                                "cwk_assignment_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "supplier": {
+                                    "type": "string"
+                                },
+                                "supplier_site": {
+                                    "type": "string"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line": {
+                                    "type": "integer"
+                                },
+                                "price_type": {
+                                    "type": "string"
+                                },
+                                "rate": {
+                                    "type": "integer"
+                                },
+                                "assignment_start_date": {
+                                    "type": "string"
+                                },
+                                "assignment_end_date": {
+                                    "type": "string"
+                                },
+                                "assignment_status": {
+
+                                    "nullable": true
+                                },
+                                "assignment_created_by": {
+
+                                    "nullable": true
+                                },
+                                "assignment_creation_date": {
+
+                                    "nullable": true
+                                },
+                                "assignment_last_update_date": {
+
+                                    "nullable": true
+                                },
+                                "assignment_last_updated_by": {
+
+                                    "nullable": true
+                                },
+                                "po_price": {
+
+                                    "nullable": true
+                                },
+                                "uom": {
+
+                                    "nullable": true
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                },
+                                "qty": {
+                                    "type": "integer"
+                                },
+                                "percentage_of_allowcation": {
+                                    "nullable": true
+                                },
+                                "assignment_active_flag": {
+                                    "type": "string"
+                                }
+
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_MASTER_UPSERTRequest": {
+                "type": "object",
+                "properties": {
+                    "p_worker_name": {
+                        "type": "string"
+                    },
+                    "p_worker_email": {
+                        "type": "string"
+                    },
+                    "p_worker_status": {
+                        "type": "string"
+                    },
+                    "p_cwk_worker_number": {
+                        "type": "string"
+                    },
+                    "p_cwk_oracle_emp_num": {
+                        "type": "string"
+                    },
+                    "p_created_by": {
+                        "type": "string"
+                    },
+                    "p_creation_date": {
+                        "type": "string"
+                    },
+                    "p_last_update_date": {
+                        "type": "string"
+                    },
+                    "p_last_updated_by": {
+                        "type": "string"
+                    },
+                    "p_worker_start_date": {
+                        "type": "string"
+                    },
+                    "p_worker_end_date": {
+                        "type": "string"
+                    },
+                    "p_active_flag": {
+                        "type": "string"
+                    },
+                    "p_assignment_id": {
+                        "nullable": true
+                    },
+                    "p_project_number": {
+                        "type": "string"
+                    },
+                    "p_task_number": {
+                        "type": "string"
+                    },
+                    "p_supplier": {
+                        "type": "string"
+                    },
+                    "p_supplier_site": {
+                        "type": "string"
+                    },
+                    "p_po_number": {
+                        "type": "string"
+                    },
+                    "p_po_line": {
+                        "type": "integer"
+                    },
+                    "p_price_type": {
+                        "type": "string"
+                    },
+                    "p_rate": {
+                        "type": "integer"
+                    },
+                    "p_startdate": {
+                        "type": "string"
+                    },
+                    "p_end_date": {
+                        "type": "string"
+                    },
+                    "p_status": {
+                        "type": "string"
+                    },
+                    "p_po_price": {
+                        "type": "number"
+                    },
+                    "p_uom": {
+                        "type": "string"
+                    },
+                    "p_amount": {
+                        "type": "number"
+                    },
+                    "p_qty": {
+                        "type": "integer"
+                    },
+                    "p_percentage_of_allowcation": {
+                        "type": "integer"
+                    }
+
+                }
+            },
+            "PostCWK_CREW_MASTER_UPSERTResponse": {
+                "type": "object",
+                "properties": {
+                    "p_out_crew_id": {
+                        "type": "string"
+                    },
+                    "p_out_crew_member_id": {
+                        "type": "string"
+                    }
+                }
+            },
+            "PostCWK_SHIFT_INDPOINT_UPSERTRequest": {
+                "type": "object",
+                "properties": {
+                    "p_shift_id": {
+                        "nullable": true
+                    },
+                    "p_shift_name": {
+                        "type": "string"
+                    },
+                    "p_shift_code": {
+                        "type": "string"
+                    },
+                    "p_start_time": {
+                        "type": "string"
+                    },
+                    "p_end_time": {
+                        "type": "string"
+                    },
+                    "p_duration": {
+                        "type": "integer"
+                    },
+                    "p_shift_allowance": {
+                        "type": "integer"
+                    },
+                    "p_meal_allowance": {
+                        "type": "integer"
+                    },
+                    "p_status": {
+                        "type": "string"
+                    },
+                    "p_otl_impl_status": {
+                        "type": "string"
+                    },
+                    "p_enable_clearance_acct": {
+                        "type": "string"
+                    },
+                    "p_clearance_acct_code": {
+                        "type": "string"
+                    },
+                    "p_po_overage_tolerance": {
+                        "type": "integer"
+                    },
+                    "p_po_underage_tolerance": {
+                        "type": "integer"
+                    },
+                    "p_error_handling_pref": {
+                        "type": "string"
+                    },
+                    "p_created_by": {
+                        "type": "string"
+                    },
+                    "p_creation_date": {
+                        "type": "string"
+                    },
+                    "p_last_update_date": {
+                        "type": "string"
+                    },
+                    "p_last_updated_by": {
+                        "type": "string"
+                    },
+                    "p_int_endpoint_id": {
+                        "nullable": true
+                    },
+                    "p_module": {
+                        "type": "string"
+                    },
+                    "p_api_endpoint": {
+                        "type": "string"
+                    },
+                    "p_ep_status": {
+                        "type": "string"
+                    },
+                    "p_last_sync": {
+                        "type": "string"
+                    },
+                    "p_ep_created_by": {
+                        "type": "string"
+                    },
+                    "p_ep_creation_date": {
+                        "type": "string"
+                    },
+                    "p_ep_last_update_date": {
+                        "type": "string"
+                    },
+                    "p_ep_last_updated_by": {
+                        "type": "string"
+                    }
+                }
+            },
+            "PostCwk_int_endpointRequest": {
+                "type": "object",
+                "properties": {
+                    "p_int_endpoint_id": {
+                        "nullable": true
+                    },
+                    "p_module": {
+                        "type": "string"
+                    },
+                    "p_api_endpoint": {
+                        "type": "string"
+                    },
+                    "p_status": {
+                        "type": "string"
+                    },
+                    "p_last_sync": {
+                        "type": "string"
+                    },
+                    "p_created_by": {
+                        "type": "string"
+                    },
+                    "p_creation_date": {
+                        "type": "string"
+                    },
+                    "p_last_update_date": {
+                        "type": "string"
+                    },
+                    "p_last_updated_by": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetCwk_int_endpoint": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "int_endpoint_id": {
+                                    "type": "integer"
+                                },
+                                "module": {
+                                    "type": "string"
+                                },
+                                "api_endpoint": {
+                                    "type": "string"
+                                },
+                                "status": {
+                                    "type": "string"
+                                },
+                                "last_sync": {
+                                    "type": "string"
+                                },
+                                "created_by": {
+                                    "type": "string"
+                                },
+                                "creation_date": {
+                                    "type": "string"
+                                },
+                                "last_update_date": {
+                                    "type": "string"
+                                },
+                                "last_updated_by": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCwk_int_endpointResponse": {
+                "type": "object",
+                "properties": {
+                    "p_out_int_endpoint_id": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetCWK_ALLOWANCES_TYPE": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "allowance_code": {
+                                    "type": "string"
+                                },
+                                "allowance_name": {
+                                    "type": "string"
+                                },
+                                "created_by": {
+                                    "nullable": true
+                                },
+                                "creation_date": {
+                                    "nullable": true
+                                },
+                                "last_update_date": {
+                                    "nullable": true
+                                },
+                                "last_updated_by": {
+                                    "nullable": true
+                                },
+                                "unit": {
+                                    "type": "string"
+                                },
+                                "type": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_ALLOWANCES_TYPERequest": {
+                "type": "object",
+                "properties": {
+                    "p_allowance_id": {
+                        "nullable": true
+                    },
+                    "p_allowance_code": {
+                        "type": "string"
+                    },
+                    "p_allowance_name": {
+                        "type": "string"
+                    },
+                    "p_created_by": {
+                        "type": "string"
+                    },
+                    "p_creation_date": {
+                        "type": "string"
+                    },
+                    "p_last_update_date": {
+                        "type": "string"
+                    },
+                    "p_last_updated_by": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetCWK_SHIFT_ALLOWANCE": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "shift_id": {
+                                    "type": "integer"
+                                },
+                                "shift_name": {
+                                    "type": "string"
+                                },
+                                "start_time": {
+                                    "type": "string"
+                                },
+                                "end_time": {
+                                    "type": "string"
+                                },
+                                "duration_hours": {
+                                    "type": "integer"
+                                },
+                                "shift_created_by": {
+
+                                    "nullable": true
+                                },
+                                "shift_creation_date": {
+
+                                    "nullable": true
+                                },
+                                "shift_last_update_date": {
+                                    "nullable": true
+                                },
+                                "shift_last_updated_by": {
+                                    "nullable": true
+                                },
+                                "shift_allow_id": {
+                                    "type": "integer"
+                                },
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                },
+                                "effective_start": {
+                                    "nullable": true
+                                },
+                                "effective_end": {
+                                    "nullable": true
+                                },
+                                "allow_created_by": {
+                                    "nullable": true
+                                },
+                                "allow_creation_date": {
+                                    "nullable": true
+                                },
+                                "allow_last_update_date": {
+                                    "nullable": true
+                                },
+                                "allow_last_updated_by": {
+                                    "nullable": true
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_SHIFT_ALLOWANCERequest": {
+                "type": "object",
+                "properties": {
+                    "p_shift_id": {
+                        "nullable": true
+                    },
+                    "p_shift_name": {
+                        "type": "string"
+                    },
+                    "p_start_time": {
+                        "type": "string"
+                    },
+                    "p_end_time": {
+                        "type": "string"
+                    },
+                    "p_duration_hours": {
+                        "type": "integer"
+                    },
+                    "p_allowances": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "shift_allow_id": {
+                                    "nullable": true
+                                },
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCREW_SHIFT_ALLOWANCES": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "shift_id": {
+                                    "type": "integer"
+                                },
+                                "shift_name": {
+                                    "type": "string"
+                                },
+                                "start_time": {
+                                    "type": "string"
+                                },
+                                "end_time": {
+                                    "type": "string"
+                                },
+                                "duration_hours": {
+                                    "type": "integer"
+                                },
+                                "allowance_id": {
+                                    "type": "integer",
+                                    "nullable": true
+                                },
+                                "allowance_code": {
+                                    "type": "string",
+                                    "nullable": true
+                                },
+                                "allowance_name": {
+                                    "type": "string",
+                                    "nullable": true
+                                },
+                                "unit": {
+                                    "type": "string",
+                                    "nullable": true
+                                },
+                                "type": {
+                                    "type": "string",
+                                    "nullable": true
+                                },
+                                "allowance_amount": {
+                                    "type": "integer"
+                                }
+
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCREW_ALLOWANCE": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "crew_id": {
+                                    "type": "integer"
+                                },
+                                "crew_name": {
+                                    "type": "string"
+                                },
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "allowance_code": {
+                                    "type": "string"
+                                },
+                                "allowance_name": {
+                                    "type": "string"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                },
+                                "crew_allow_id": {
+                                    "type": "integer"
+                                },
+                                "unit": {
+                                    "type": "string"
+                                },
+                                "type": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCREW_ALLOWANCERequest": {
+                "type": "object",
+                "properties": {
+                    "p_crew_allow_id": {
+                        "nullable": true
+                    },
+                    "p_crew_id": {
+                        "type": "integer"
+                    },
+                    "p_allowance_id": {
+                        "type": "integer"
+                    },
+                    "p_amount": {
+                        "type": "integer"
+                    },
+                    "p_effective_start": {
+                        "type": "string"
+                    },
+                    "p_effective_end": {
+                        "type": "string"
+                    },
+                    "p_created_by": {
+                        "type": "string"
+                    },
+                    "p_creation_date": {
+                        "type": "string"
+                    },
+                    "p_last_update_date": {
+                        "type": "string"
+                    },
+                    "p_last_updated_by": {
+                        "type": "string"
+                    }
+
+                }
+            },
+            "PostCREW_ALLOWANCEResponse": {
+                "type": "object",
+                "properties": {
+                    "p_out_crew_allow_id": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetTimesheetDetailed": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "cwk_worker_id": {
+                            "type": "integer"
+                        },
+                        "row_unique_id": {
+                            "type": "integer"
+                        },
+                        "worker_name": {
+                            "type": "string"
+                        },
+                        "project": {
+                            "type": "string"
+                        },
+                        "task": {
+                            "type": "string"
+                        },
+                        "start_date": {
+                            "type": "string"
+                        },
+                        "end_date": {
+                            "type": "string"
+                        },
+                        "total_hours": {
+                            "type": "string"
+                        },
+                        "crew_name": {
+                            "type": "string"
+                        },
+                        "record_type": {
+                            "type": "string"
+                        },
+                        "mon": {
+                            "type": "string"
+                        },
+                        "tue": {
+                            "type": "string"
+                        },
+                        "wed": {
+                            "type": "string"
+                        },
+                        "thu": {
+                            "type": "string"
+                        },
+                        "fri": {
+                            "type": "string"
+                        },
+                        "sat": {
+                            "type": "string"
+                        },
+                        "sun": {
+                            "type": "string"
+                        }
+
+                    }
+                }
+            },
+            "PostTimesheetUpsertRequest": {
+                "type": "object",
+                "properties": {
+                    "crew_id": {
+                        "type": "integer"
+                    },
+                    "cwk_worker_id": {
+                        "type": "integer"
+                    },
+                    "row_unique_id": {
+                        "nullable": true
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "info_type": {
+                                    "type": "string"
+                                },
+                                "info_value": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostTimesheetUpsertResponse": {
+                "type": "object",
+                "properties": {
+                    "response_text": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetCWK_WORKER_ALLOWANCE": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "worker_allow_id": {
+                                    "type": "integer"
+                                },
+                                "cwk_worker_id": {
+                                    "type": "integer"
+                                },
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                },
+                                "effective_start": {
+                                    "type": "string"
+                                },
+                                "effective_end": {
+                                    "type": "string"
+                                },
+                                "created_by": {
+                                    "type": "string"
+                                },
+                                "creation_date": {
+                                    "type": "string"
+                                },
+                                "last_update_date": {
+                                    "type": "string"
+                                },
+                                "last_updated_by": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_WORKER_ALLOWANCERequest": {
+                "type": "object",
+                "properties": {
+                    "p_worker_allow_id": {
+                        "nullable": true
+                    },
+                    "p_cwk_worker_id": {
+                        "type": "integer"
+                    },
+                    "p_allowance_id": {
+                        "type": "integer"
+                    },
+                    "p_amount": {
+                        "type": "integer"
+                    },
+                    "p_effective_start": {
+                        "type": "string"
+                    },
+                    "p_effective_end": {
+                        "type": "string"
+                    },
+                    "p_created_by": {
+                        "type": "string"
+                    },
+                    "p_creation_date": {
+                        "type": "string"
+                    },
+                    "p_last_update_date": {
+                        "type": "string"
+                    },
+                    "p_last_updated_by": {
+                        "type": "string"
+                    },
+                    "p_type": {
+                        "type": "string"
+                    },
+                    "p_unit": {
+                        "type": "string"
+                    },
+                    "p_crew_id": {
+                        "type": "integer"
+                    }
+                }
+            },
+            "PostCWK_WORKER_ALLOWANCEResponse": {
+                "type": "object",
+                "properties": {
+                    "p_out_worker_allow_id": {
+                        "type": "string"
+                    }
+                }
+            },
+            "PostCWK_SHIFT_ALLOWANCEResponse": {
+                "type": "object",
+                "properties": {
+                    "p_out_shift_allow_id": {
+                        "type": "string"
+                    },
+                    "p_out_shift_id": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetERP_WORKER": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "person_id": {
+                                    "type": "string"
+                                },
+                                "person_number": {
+                                    "type": "string"
+                                },
+                                "full_name": {
+                                    "type": "string"
+                                },
+                                "display_name": {
+                                    "type": "string"
+                                },
+                                "email_address": {
+                                    "type": "string"
+                                },
+                                "assignment_id": {
+                                    "type": "string"
+                                },
+                                "assignment_number": {
+                                    "type": "string"
+                                },
+                                "assignment_type": {
+                                    "type": "string"
+                                },
+                                "system_person_type": {
+                                    "type": "string"
+                                },
+                                "status": {
+                                    "type": "string"
+                                },
+                                "po_header_id": {
+                                    "nullable": true
+                                },
+                                "po_line_id": {
+                                    "nullable": true
+                                },
+                                "supplier": {
+                                    "nullable": true
+                                },
+                                "supplier_site": {
+                                    "nullable": true
+                                },
+                                "project_number": {
+                                    "nullable": true
+                                },
+                                "task_number": {
+                                    "nullable": true
+                                },
+                                "price_type": {
+                                    "nullable": true
+                                },
+                                "rate": {
+                                    "nullable": true
+                                },
+                                "start_date": {
+                                    "nullable": true
+                                },
+                                "end_date": {
+                                    "nullable": true
+                                },
+                                "worker_name": {
+                                    "nullable": true
+                                },
+                                "po_number": {
+                                    "nullable": true
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetERP_WORKERAssignment_typeC": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "person_id": {
+                                    "type": "string"
+                                },
+                                "person_number": {
+                                    "type": "string"
+                                },
+                                "full_name": {
+                                    "type": "string"
+                                },
+                                "display_name": {
+                                    "type": "string"
+                                },
+                                "email_address": {
+                                    "type": "string"
+                                },
+                                "assignment_id": {
+                                    "type": "string"
+                                },
+                                "assignment_number": {
+                                    "type": "string"
+                                },
+                                "assignment_type": {
+                                    "type": "string"
+                                },
+                                "system_person_type": {
+                                    "type": "string"
+                                },
+                                "status": {
+                                    "type": "string"
+                                },
+                                "po_header_id": {
+                                    "nullable": true
+                                },
+                                "po_line_id": {
+                                    "nullable": true
+                                },
+                                "supplier": {
+                                    "nullable": true
+                                },
+                                "supplier_site": {
+                                    "nullable": true
+                                },
+                                "project_number": {
+                                    "nullable": true
+                                },
+                                "task_number": {
+                                    "nullable": true
+                                },
+                                "price_type": {
+                                    "nullable": true
+                                },
+                                "rate": {
+                                    "nullable": true
+                                },
+                                "start_date": {
+                                    "nullable": true
+                                },
+                                "end_date": {
+                                    "nullable": true
+                                },
+                                "worker_name": {
+                                    "nullable": true
+                                }
+
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_WORKER_ALLOW_GETBYID": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "cwk_worker_id": {
+                                    "type": "integer"
+                                },
+                                "allowance_code": {
+                                    "type": "string"
+                                },
+                                "allowance_name": {
+                                    "type": "string"
+                                },
+                                "amount": {
+                                    "type": "integer",
+                                    "nullable": true
+                                },
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "unit": {
+                                    "nullable": true
+                                },
+                                "type": {
+                                    "nullable": true
+                                },
+                                "worker_allow_id": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_MASTER_UPSERTResponse": {
+                "type": "object",
+                "properties": {
+                    "p_cwk_assignment_id": {
+                        "type": "string"
+                    },
+                    "p_cwk_master_id": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetCWK_CREW_GETALL_BY_CREWNAME": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+
+                                "crew_name": {
+                                    "type": "string"
+                                },
+                                "crew_id": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_WORKER_NAME": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "worker_name": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_WORKER_NUMBER": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "cwk_worker_number": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_ERP_PROJECT_NUMBER_GETALL": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "project_number": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_ERP_PO_NUMBER_GETALL": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "po_number": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_ERP_PROJECT_NUMBER_CONDITION": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "project_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "project_name": {
+                                    "type": "string"
+                                },
+                                "project_unit_id": {
+                                    "type": "integer"
+                                },
+                                "business_unit_name": {
+                                    "type": "string"
+                                },
+                                "task_id": {
+                                    "type": "integer"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "task_name": {
+                                    "type": "string"
+                                },
+                                "vendor_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_name": {
+                                    "type": "string"
+                                },
+                                "vendor_site_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_site_code": {
+                                    "type": "string"
+                                },
+                                "supplier_site_name": {
+                                    "type": "string"
+                                },
+                                "po_header_id": {
+                                    "type": "integer"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line_id": {
+                                    "type": "integer"
+                                },
+                                "po_line_num": {
+                                    "type": "integer"
+                                },
+                                "item_description": {
+                                    "type": "string"
+                                },
+                                "unit_price": {
+                                    "type": "integer"
+                                },
+                                "start_date": {
+                                    "nullable": true
+                                },
+                                "expiration_date": {
+                                    "nullable": true
+                                },
+                                "price_type": {
+                                    "nullable": true
+                                },
+                                "po_line_amount": {
+                                    "type": "integer",
+                                    "nullable": true
+                                },
+                                "po_distribution_id": {
+                                    "type": "integer"
+                                },
+                                "quantitity": {
+                                    "type": "integer"
+                                },
+                                "pjc_expenditure_type_id": {
+                                    "type": "integer"
+                                }
+                            }
+                     }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_ERP_PO_LINE_CONDITION": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "project_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "project_name": {
+                                    "type": "string"
+                                },
+                                "task_id": {
+                                    "type": "integer"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "task_name": {
+                                    "type": "string"
+                                },
+                                "vendor_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_name": {
+                                    "type": "string"
+                                },
+                                "vendor_site_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_site_code": {
+                                    "type": "string"
+                                },
+                                "supplier_site_name": {
+                                    "type": "string"
+                                },
+                                "po_header_id": {
+                                    "type": "integer"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line_id": {
+                                    "type": "integer"
+                                },
+                                "quantity": {
+                                    "type": "integer"
+                                },
+                                "po_line_num": {
+                                    "type": "integer"
+                                },
+                                "item_description": {
+                                    "type": "string"
+                                },
+                                "unit_price": {
+                                    "type": "integer"
+                                },
+                                "start_date": {
+                                    "nullable": true
+                                },
+                                "expiration_date": {
+                                    "nullable": true
+                                },
+                                "price_type": {
+                                    "nullable": true
+                                },
+                                "po_line_amount": {
+                                    "nullable": true
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_SHIFT_ALLOWANCE_TESTResponse": {
+                "type": "object",
+                "properties": {
+                    "p_shift_id": {
+                        "nullable": true
+                    },
+                    "p_shift_name": {
+                        "type": "string"
+                    },
+                    "p_start_time": {
+                        "type": "string"
+                    },
+                    "p_end_time": {
+                        "type": "string"
+                    },
+                    "p_duration_hours": {
+                        "type": "integer"
+                    },
+                    "p_shift_allow_id": {
+                        "nullable": true
+                    },
+                    "p_amount": {
+                        "type": "integer"
+                    },
+                    "p_allowance_name": {
+                        "type": "string"
+                    }
+                }
+            },
+            "GetCWK_SHIFT_ALLOWANCE_TEST": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "shift_id": {
+                                    "type": "integer"
+                                },
+                                "shift_name": {
+                                    "type": "string"
+                                },
+                                "start_time": {
+                                    "type": "string"
+                                },
+                                "end_time": {
+                                    "type": "string"
+                                },
+                                "duration_hours": {
+                                    "type": "integer"
+                                },
+                                "shift_allow_id": {
+                                    "type": "integer"
+                                },
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                },
+                                "allowance_name": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_SHIFT_ALLOWANCE_GETS": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "shift_name": {
+                                    "type": "string"
+                                },
+                                "shift_code": {
+                                    "nullable": true
+                                },
+                                "start_time": {
+                                    "type": "string"
+                                },
+                                "end_time": {
+                                    "type": "string"
+                                },
+                                "duration_hours": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_SHIFT_ALLOWANCES_GETJOIN": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "shift_name": {
+                                    "type": "string"
+                                },
+                                "shift_code": {
+                                    "nullable": true
+                                },
+                                "allowance_name": {
+                                    "type": "string"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "PostCWK_ALLOWANCES_TYPEResponse": {
+                "type": "object",
+                "properties": {
+                    "p_shift_id": {
+                        "nullable": true
+                    },
+                    "p_shift_name": {
+                        "type": "string"
+                    },
+                    "p_start_time": {
+                        "type": "string"
+                    },
+                    "p_end_time": {
+                        "type": "string"
+                    },
+                    "p_duration_hours": {
+                        "type": "integer"
+                    },
+                    "p_allowances": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "shift_allow_id": {
+                                    "nullable": true
+                                },
+                                "allowance_id": {
+                                    "type": "integer"
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_ERP_PROJECT_NUMBER_CONDITIONP_PROJECT_NUMB": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "project_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "project_name": {
+                                    "type": "string"
+                                },
+                                "task_id": {
+                                    "type": "integer"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "task_name": {
+                                    "type": "string"
+                                },
+                                "vendor_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_name": {
+                                    "type": "string"
+                                },
+                                "vendor_site_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_site_code": {
+                                    "type": "string"
+                                },
+                                "supplier_site_name": {
+                                    "type": "string"
+                                },
+                                "po_header_id": {
+                                    "type": "integer"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line_id": {
+                                    "type": "integer"
+                                },
+                                "quantity": {
+                                    "type": "integer"
+                                },
+                                "po_line_num": {
+                                    "type": "integer"
+                                },
+                                "item_description": {
+                                    "type": "string"
+                                },
+                                "unit_price": {
+                                    "type": "integer"
+                                },
+                                "start_date": {
+                                    "nullable": true
+                                },
+                                "expiration_date": {
+                                    "nullable": true
+                                },
+                                "price_type": {
+                                    "nullable": true
+                                },
+                                "po_line_amount": {
+                                    "nullable": true
+                                }
+                            }
+                     }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_ERP_PO_LINE_CONDITIONP_PO_NUMBERUS166139": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "project_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "project_name": {
+                                    "type": "string"
+                                },
+                                "task_id": {
+                                    "type": "integer"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "task_name": {
+                                    "type": "string"
+                                },
+                                "vendor_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_name": {
+                                    "type": "string"
+                                },
+                                "vendor_site_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_site_code": {
+                                    "type": "string"
+                                },
+                                "supplier_site_name": {
+                                    "type": "string"
+                                },
+                                "po_header_id": {
+                                    "type": "integer"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line_id": {
+                                    "type": "integer"
+                                },
+                                "quantity": {
+                                    "type": "integer"
+                                },
+                                "po_line_num": {
+                                    "type": "integer"
+                                },
+                                "item_description": {
+                                    "type": "string"
+                                },
+                                "unit_price": {
+                                    "type": "integer"
+                                },
+                                "start_date": {
+                                    "nullable": true
+                                },
+                                "expiration_date": {
+                                    "nullable": true
+                                },
+                                "price_type": {
+                                    "nullable": true
+                                },
+                                "po_line_amount": {
+                                    "nullable": true
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "DeleteCWK_CREW_MASTER_UPSERTRequest": {
+                "type": "object",
+                "properties": {
+                    "p_crew_member_id": {
+                        "type": "integer"
+                    }
+                }
+            },
+            "GetCWK_ERP_PO_DETAILS_GETALL": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "project_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "project_name": {
+                                    "type": "string"
+                                },
+                                "task_id": {
+                                    "type": "integer"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "task_name": {
+                                    "type": "string"
+                                },
+                                "vendor_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_name": {
+                                    "type": "string"
+                                },
+                                "vendor_site_id": {
+                                    "type": "integer"
+                                },
+                                "vendor_site_code": {
+                                    "type": "string"
+                                },
+                                "supplier_site_name": {
+                                    "type": "string"
+                                },
+                                "po_header_id": {
+                                    "type": "integer"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line_id": {
+                                    "type": "integer"
+                                },
+                                "quantity": {
+                                    "type": "integer",
+                                    "nullable": true
+                                },
+                                "po_line_num": {
+                                    "type": "integer"
+                                },
+                                "item_description": {
+                                    "type": "string"
+                                },
+                                "unit_price": {
+                                    "type": "integer",
+                                    "nullable": true
+                                },
+                                "start_date": {
+                                    "nullable": true
+                                },
+                                "expiration_date": {
+                                    "nullable": true
+                                },
+                                "price_type": {
+                                    "nullable": true
+                                },
+                                "po_line_amount": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_GET_WORKER_DATA_BY_NAME": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "cwk_worker_number": {
+                                    "type": "string"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line": {
+                                    "type": "integer"
+                                },
+                                "percentage_of_allowcation": {
+                                    "type": "integer"
+                                }
+                            }
+                     }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetGETTIMESHEET": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {}
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetOvertime": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {}
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetGET_TIMESHEET_CREW_DETAILS": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {}
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCWK_MASTER_GETALL": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "cwk_worker_id": {
+                                    "type": "integer"
+                                },
+                                "worker_name": {
+                                    "type": "string"
+                                },
+                                "worker_email": {
+                                    "type": "string"
+                                },
+                                "worker_status": {
+                                    "type": "string"
+                                },
+                                "cwk_worker_number": {
+                                    "type": "string"
+                                },
+                                "cwk_oracle_emp_num": {
+                                    "nullable": true
+                                },
+                                "worker_created_by": {
+                                    "nullable": true
+                                },
+                                "worker_creation_date": {
+                                    "nullable": true
+                                },
+                                "worker_last_update_date": {
+                                    "nullable": true
+                                },
+                                "worker_last_updated_by": {
+                                    "nullable": true
+                                },
+                                "worker_start_date": {
+
+                                    "nullable": true
+                                },
+                                "worker_end_date": {
+
+                                    "nullable": true
+                                },
+                                "craft_code": {
+                                    "nullable": true
+                                },
+                                "bu_name": {
+                                    "nullable": true
+                                },
+                                "worker_active_flag": {
+                                    "nullable": true
+                                },
+                                "cwk_assignment_id": {
+                                    "type": "integer"
+                                },
+                                "project_number": {
+                                    "type": "string"
+                                },
+                                "task_number": {
+                                    "type": "string"
+                                },
+                                "supplier": {
+                                    "type": "string"
+                                },
+                                "supplier_site": {
+                                    "type": "string"
+                                },
+                                "po_number": {
+                                    "type": "string"
+                                },
+                                "po_line": {
+                                    "type": "integer"
+                                },
+                                "price_type": {
+                                    "type": "string"
+                                },
+                                "rate": {
+                                    "type": "integer"
+                                },
+                                "assignment_start_date": {
+                                    "type": "string"
+                                },
+                                "assignment_end_date": {
+                                    "type": "string"
+                                },
+                                "assignment_status": {
+                                    "nullable": true
+                                },
+                                "assignment_created_by": {
+                                    "nullable": true
+                                },
+                                "assignment_creation_date": {
+                                    "nullable": true
+                                },
+                                "assignment_last_update_date": {
+                                    "nullable": true
+                                },
+                                "assignment_last_updated_by": {
+                                    "nullable": true
+                                },
+                                "po_price": {
+                                    "nullable": true
+                                },
+                                "uom": {
+                                    "nullable": true
+                                },
+                                "amount": {
+                                    "type": "integer"
+                                },
+                                "qty": {
+                                    "type": "integer"
+                                },
+                                "percentage_of_allowcation": {
+
+                                    "nullable": true
+                                },
+                                "assignment_active_flag": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "GetCwk_timesheet_test": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "response": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "hasMore": {
+                        "type": "boolean"
+                    },
+                    "limit": {
+                        "type": "integer"
+                    },
+                    "offset": {
+                        "type": "integer"
+                    },
+                    "count": {
+                        "type": "integer"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,305 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Fa",
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "vb-catalog://backends/fa",
+            "description": "Fa"
+        }
+    ],
+    "paths": {
+        "/11.13.18.05/timeRecordEventRequests": {
+            "post": {
+                "operationId": "post11_13_18_05TimeRecordEventRequests",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Post11_13_18_05TimeRecordEventRequestsRequest"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/post11_13_18_05TimeRecordEventRequests/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Post11_13_18_05TimeRecordEventRequestsResponse"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/post11_13_18_05TimeRecordEventRequests/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Post11_13_18_05TimeRecordEventRequestsRequest": {
+                "type": "object",
+                "properties": {
+                    "processInline": {
+                        "type": "string"
+                    },
+                    "processMode": {
+                        "type": "string"
+                    },
+                    "timeRecordEvent": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "startTime": {
+                                    "type": "string"
+                                },
+                                "stopTime": {
+                                    "type": "string"
+                                },
+                                "reporterIdType": {
+                                    "type": "string"
+                                },
+                                "comment": {
+                                    "type": "string"
+                                },
+                                "reporterId": {
+                                    "type": "string"
+                                },
+                                "assignmentNumber": {
+                                    "type": "string"
+                                },
+                                "measure": {
+                                    "type": "integer"
+                                },
+                                "operationType": {
+                                    "type": "string"
+                                },
+                                "timeRecordEventAttribute": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "properties": {
+                                            "attributeName": {
+                                                "type": "string"
+                                            },
+                                            "attributeValue": {
+                                                "type": "string"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "Post11_13_18_05TimeRecordEventRequestsResponse": {
+                "type": "object",
+                "properties": {
+                    "timeRecordEventRequestId": {
+                        "type": "integer"
+                    },
+                    "processMode": {
+                        "type": "string"
+                    },
+                    "processInline": {
+                        "type": "string"
+                    },
+                    "timeRecordEvent": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "comment": {
+                                    "type": "string"
+                                },
+                                "crudStatusValue": {
+                                    "type": "integer"
+                                },
+                                "personId": {
+                                    "type": "string"
+                                },
+                                "referenceDate": {
+                                    "nullable": true
+                                },
+                                "reporterId": {
+                                    "type": "string"
+                                },
+                                "reporterIdType": {
+                                    "type": "string"
+                                },
+                                "startTime": {
+                                    "type": "string"
+                                },
+                                "stopTime": {
+                                    "type": "string"
+                                },
+                                "subresourceId": {
+                                    "type": "integer"
+                                },
+                                "timeRecordEventId": {
+                                    "type": "integer"
+                                },
+                                "timeRecordEventRequestId": {
+                                    "type": "integer"
+                                },
+                                "timeRecordId": {
+                                    "nullable": true
+                                },
+                                "timeRecordVersion": {
+                                    "nullable": true
+                                },
+                                "operationType": {
+                                    "type": "string"
+                                },
+                                "assignmentNumber": {
+                                    "type": "string"
+                                },
+                                "eventStatusValue": {
+                                    "type": "integer"
+                                },
+                                "eventStatus": {
+                                    "type": "string"
+                                },
+                                "measure": {
+                                    "type": "integer"
+                                },
+                                "changeReason": {
+                                    "nullable": true
+                                },
+                                "timeRecordEventAttribute": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "properties": {
+                                            "timeAttributeFieldId": {
+                                                "type": "integer"
+                                            },
+                                            "timeRecordEventAttributeId": {
+                                                "type": "integer"
+                                            },
+                                            "timeRecordEventId": {
+                                                "type": "integer"
+                                            },
+                                            "attributeValue": {
+                                                "type": "string"
+                                            },
+                                            "changeReason": {
+                                                "nullable": true
+                                            },
+                                            "attributeName": {
+                                                "type": "string"
+                                            },
+                                            "links": {
+                                                "type": "array",
+                                                "items": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "rel": {
+                                                            "type": "string"
+                                                        },
+                                                        "href": {
+                                                            "type": "string"
+                                                        },
+                                                        "name": {
+                                                            "type": "string"
+                                                        },
+                                                        "kind": {
+                                                            "type": "string"
+                                                        },
+                                                        "properties": {
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "changeIndicator": {
+                                                                    "type": "string"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                "links": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "properties": {
+                                            "rel": {
+                                                "type": "string"
+                                            },
+                                            "href": {
+                                                "type": "string"
+                                            },
+                                            "name": {
+                                                "type": "string"
+                                            },
+                                            "kind": {
+                                                "type": "string"
+                                            },
+                                            "properties": {
+                                                "type": "object",
+                                                "properties": {
+                                                    "changeIndicator": {
+                                                        "type": "string"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "kind": {
+                                    "type": "string"
+                                },
+                                "properties": {
+                                    "type": "object",
+                                    "properties": {
+                                        "changeIndicator": {
+                                            "type": "string"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

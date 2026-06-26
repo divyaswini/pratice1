@@ -1,0 +1,139 @@
+
+{
+
+    "p_shift_id": null,
+
+    "p_shift_name": "dfg",
+
+    "p_start_time": "2025-12-10",
+
+    "p_end_time": "2025-12-17",
+
+    "p_duration_hours": 322,
+
+    "p_allowances": [
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 74,
+
+            "amount": 7
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 75,
+
+            "amount": 3
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 1,
+
+            "amount": 3
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 2,
+
+            "amount": 4
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 3,
+
+            "amount": 54
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 4,
+
+            "amount": 4
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 5,
+
+            "amount": 34
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 8,
+
+            "amount": 43
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 10,
+
+            "amount": 32
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 76,
+
+            "amount": 32
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 72,
+
+            "amount": 43
+
+        },
+
+        {
+
+            "shift_allow_id": null,
+
+            "allowance_id": 73,
+
+            "amount": 32
+
+        }
+
+    ]
+
+}
+ 

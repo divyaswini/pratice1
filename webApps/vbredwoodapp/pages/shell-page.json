@@ -1,0 +1,159 @@
+{
+    "description": "",
+    "routerFlow": "cwk_definition",
+    "variables": {
+    "currentFlow": {
+      "type": "string"
+    },
+    "messageAdp": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "messageType",
+        "keyAttributes": "id",
+        "textFilterAttributes": [
+          "id"
+        ]
+      }
+    },
+    "messageToast": {
+        "type": "string"
+      },
+      "messagesBannerADP": {
+        "type": "vb/ArrayDataProvider2",
+        "defaultValue": {
+          "itemType": "MessagesBannerType",
+          "keyAttributes": "id"
+        }
+      },
+      "messageId": {
+        "type": "number",
+        "defaultValue": 1
+      }
+
+    },
+    "metadata": {},
+    "types": {
+      "MessagesBannerType": {
+        "id": "number",
+        "messageType": "string",
+        "primaryText": "string",
+        "primaryActionLabel": "string",
+        "secondaryText": "any",
+        "secondaryActionLabel": "string"
+      },
+    "messageType": {
+      "autoTimeout": "number",
+      "category": "string",
+      "detail": "string",
+      "id": "string",
+      "severity": "string",
+      "summary": "string",
+      "timestamp": "string"
+    }
+    },
+    "eventListeners": {
+    "application:spShowToast": {
+      "chains": [
+        {
+          "parameters": {
+            "event": "{{ $event }}"
+          },
+          "chain": "showMessageToast"
+        }
+      ]
+    },
+    "buttonAction": {
+      "chains": [
+        {
+          "chain": "application:toggleDrawerListener",
+          "parameters": {}
+        }
+      ]
+    },
+    "messagesBannerSpClose": {
+      "chains": [
+        {
+          "parameters": {
+            "event": "{{ $event }}"
+          },
+          "chain": "closeMessageBanner"
+        }
+      ]
+    },
+
+   
+     "onMessageClose": {
+      "chains": [
+        {
+          "chain": "closenotification",
+          "parameters": {
+            "eventMessage": "{{ $event.detail.message }}"
+          }
+        }
+      ]
+    },
+
+
+
+
+
+    "navigationListSelection": {
+      "chains": [
+        {
+          "chain": "navigationHandler",
+          "parameters": {
+            "event": "{{$event}}",
+            "previousValue": "{{$event.detail.previousValue}}",
+            "value": "{{$event.detail.value}}",
+            "updatedFrom": "{{$event.detail.updatedFrom}}",
+            "selection": "{{ $event.detail.value }}"
+          }
+        }
+      ]
+    },
+    "vbNotification": {
+      "chains": [
+{
+          "parameters": {
+            "event": "{{ $event }}"
+          },
+          "chain": "showNotificationMessage"
+        },
+        {
+          "parameters": {
+            "event": "{{ $event }}"
+          },
+          "chain": "vbNotificationListener"
+        }
+      ]
+    }
+
+    },
+    "imports": {
+    "components": {
+      "oj-button": {
+        "path": "ojs/ojbutton"
+      },
+      "oj-conveyor-belt": {
+        "path": "ojs/ojconveyorbelt"
+      },
+      "oj-drawer-popup": {
+        "path": "ojs/ojdrawerpopup"
+      },
+      "oj-messages": {
+        "path": "ojs/ojmessages"
+      },
+      "oj-navigation-list": {
+        "path": "ojs/ojnavigationlist"
+      },
+      "oj-sp-messages-banner": {
+        "path": "oj-sp/messages-banner/loader"
+      },
+      "oj-sp-messages-toast": {
+        "path": "oj-sp/messages-toast/loader"
+      }
+
+    }
+    },
+    "translations": {}
+  }

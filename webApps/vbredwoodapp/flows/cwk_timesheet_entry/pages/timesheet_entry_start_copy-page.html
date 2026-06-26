@@ -1,0 +1,428 @@
+<oj-sp-welcome-page id="oj-sp-wp1" page-title="Timesheet Entry"
+  illustration-background="[[ $variables.illustrationBackground ]]"
+  illustration-foreground="[[ $variables.illustrationForeground ]]" background-color="dark-pebble">
+
+
+
+  <!-- <h6 class="oj-header">Timesheet Selection</h6>
+  <hr class="header-line" / style="border:2px solid brown"> -->
+  <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+    <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Timesheet Selection</h6>
+
+  </div>
+
+  <!-- <div class="oj-flex oj-sm-justify-content-flex-end" style="gap: 10px; margin-bottom: 10px;">
+    
+    <oj-button label="Export" class="oj-button-sm" chroming="callToAction" on-oj-action="[[$listeners.buttonAction12]]"></oj-button>
+  </div> -->
+
+<oj-form-layout columns="5" label-edge="top">
+
+  <!-- Crew Name -->
+  <oj-select-single
+    label-hint="Crew Name"
+    item-text="crew_name"
+    item-value="crew_id"
+    value="{{ $variables.selectedCrewId }}"
+    value-item="{{ $variables.selectedCrewItem }}"
+    data="[[$variables.getCWKCREWGETALLBYCREWNAMEListSDP]]"
+    on-value-item-changed="[[$listeners.selectValueItem]]">
+  </oj-select-single>
+
+  <!-- Week -->
+  <div>
+    <label class="oj-label">
+      <oj-bind-text
+        value="[[ 
+          'Week Of: ' + 
+          ($variables.start_date && $variables.end_date
+            ? $variables.start_date + ' – ' + $variables.end_date
+            : '—')
+        ]]">
+      </oj-bind-text>
+    </label>
+
+    <div style="display:flex; align-items:center; gap:8px;">
+      <oj-button display="icons" chroming="borderless"
+        on-oj-action="[[$listeners.buttonAction8]]">
+        <span class="oj-ux-ico-chevron-left" slot="startIcon"></span>
+      </oj-button>
+
+      <oj-input-date
+        value="{{ $variables.weekStartDate }}"
+        style="flex:1"
+        converter='{
+          "type":"datetime",
+          "options":{"pattern":"dd/MM/yyyy","firstDayOfWeek":1}
+        }'
+        on-value-changed="[[$listeners.inputDateValue]]">
+      </oj-input-date>
+
+      <oj-button display="icons" chroming="borderless"
+        on-oj-action="[[$listeners.buttonAction9]]">
+        <span class="oj-ux-ico-chevron-right" slot="startIcon"></span>
+      </oj-button>
+    </div>
+  </div>
+
+  <!-- Status -->
+  <oj-select-single
+    label-hint="Status"
+    data="[[$variables.crewStatusListADP]]"
+    value="{{ $variables.currentStatus }}"
+    readonly="true">
+  </oj-select-single>
+
+  <!-- Search + Export (ALIGNED PROPERLY) -->
+  <div>
+    <!-- label spacer to align with other fields -->
+    <label class="oj-label">&nbsp;</label>
+
+    <div style="display:flex; gap:12px;">
+      <oj-button
+        label="Search"
+        chroming="callToAction"
+        class="oj-button-sm"
+        on-oj-action="[[$listeners.buttonAction3]]">
+        <span class="oj-ux-ico-search" slot="startIcon"></span>
+      </oj-button>
+
+      <oj-button
+        label="Export"
+        chroming="callToAction"
+        class="oj-button-sm"
+        on-oj-action="[[$listeners.buttonAction12]]">
+        <span class="oj-ux-ico-export" slot="startIcon"></span>
+      </oj-button>
+    </div>
+  </div>
+
+</oj-form-layout>
+
+  
+<div style="display:flex; gap:200px; height:70px; width:100%; background-color:#dcdcdc;padding:10px">
+    <oj-label id="workers-label" style="margin-top:10px">Total Workers
+      <h6>
+        <oj-bind-text value="[[ $variables.crewSummaryData.total_workers ]]"></oj-bind-text>
+      </h6>
+    </oj-label>
+    
+    <oj-label id="total-hours-label" style="margin-top:10px">Total Hours
+      <h6>
+        <oj-bind-text value="[[ $variables.crewSummaryData.total_hours ]]"></oj-bind-text>
+      </h6>
+    </oj-label>
+
+    <oj-label id="regular-hours-label" style="margin-top:10px">Regular Hours
+      <h6>
+        <oj-bind-text value="[[ $variables.crewSummaryData.total_regular_hours ]]"></oj-bind-text>
+      </h6>
+    </oj-label>
+    
+    <oj-label id="overtime-hours-label" style="margin-top:10px">Overtime Hours
+      <h6>
+        <oj-bind-text value="[[ $variables.crewSummaryData.total_overtime_hours ]]"></oj-bind-text>
+      </h6>
+    </oj-label>
+    
+    <oj-label id="total-cost-label" style="margin-top:10px">Total Cost
+      <h6>
+        <oj-bind-text value="[[  ($variables.totalCost || 0).toFixed(2) ]]"></oj-bind-text>
+      </h6>
+    </oj-label>
+</div>
+  <br>
+  </br>
+ <!-- TRAIN -->
+<oj-train
+  id="timeEntryTrain"
+  steps='[[$variables.trainarray]]'
+  selected-step="{{ $variables.activeTrainStep }}"
+  class="oj-train-stretch">
+</oj-train>
+
+
+<!-- SAVED INDICATOR -->
+<oj-bind-if test="[[ $variables.isSaved ]]">
+  <div class="save-status">
+    ✔ Saved
+  </div>
+</oj-bind-if>
+
+
+
+  <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+    <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Weekly Timesheet</h6>
+
+  </div>
+  <div class="oj-flex oj-sm-justify-content-flex-end" style="gap: 10px; margin-bottom: 10px;">
+    <!-- <oj-button label="Add " style="color:#ffff; background-color:blue;" class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction]]" chroming="callToAction">
+      <span class="oj-ux-ico-plus" slot="startIcon"></span>
+    </oj-button> -->
+
+  </div>
+
+  <oj-table id="timesheetTbl" data="[[ $variables.crewWeeklyTimesheetADP ]]" style="max-height:340px; overflow:auto;"
+    display="grid" class="oj-lg-width-full oj-sm-width-full"
+    on-oj-before-row-edit="[[$listeners.timesheetTblBeforeRowEdit]]"
+    on-oj-before-row-edit-end="[[$listeners.timesheetTblBeforeRowEditEnd]]" columns='[
+    {"headerText":"Worker Name","field":"workername","width":"140px","template":"workerTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Project","field":"project","template":"projectTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Task","field":"task","template":"taskTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+{"headerText":"Record Type",
+ "field":"record_type","width":"140px",
+ "template":"recordTypeTpl",
+ "headerStyle":"background-color:black;color:#FFFFFF;"},
+    
+    {"headerText":"Mon","field":"mon","template":"monTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Tue","field":"tue","template":"tueTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Wed","field":"wed","template":"wedTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Thu","field":"thu","template":"thuTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Fri","field":"fri","template":"friTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Sat","field":"sat","template":"satTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Sun","field":"sun","template":"sunTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Total","field":"total","template":"totalTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Rate","field":"rate","template":"rateTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"Amount","field":"amount","template":"amountTpl","headerStyle":"background-color:black;color:#FFFFFF;"},
+    {"headerText":"PO Balance","field":"po_balance","template":"poTpl","headerStyle":"background-color:black;color:#FFFFFF;"}
+  ]' edit-mode='[[ $variables.isTableReadonly ? "rowEdit" : "none" ]]'>
+
+    <!-- Worker -->
+    <template slot="workerTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-text  disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.crew_weekly_timesheet.workername }}"></oj-input-text>
+      </oj-bind-if>
+    </template>
+
+    <!-- Project -->
+    <template slot="projectTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-text  disabled="[[ $current.row.isnew === 'N' ]]" value="{{ $variables.crew_weekly_timesheet.project }}"></oj-input-text>
+      </oj-bind-if>
+    </template>
+
+    <!-- Task -->
+    <template slot="taskTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-text  disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.crew_weekly_timesheet.task }}"></oj-input-text>
+      </oj-bind-if>
+    </template>
+    <template slot="recordTypeTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-text value="{{ $variables.crew_weekly_timesheet.record_type }}">
+        </oj-input-text>
+      </oj-bind-if>
+    </template>
+
+    <!-- Days -->
+    <template slot="monTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number min="0" value="{{ $variables.crew_weekly_timesheet.mon }}"
+          ></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <template slot="tueTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number min="0" value="{{ $variables.crew_weekly_timesheet.tue }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <template slot="wedTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number min="0" value="{{ $variables.crew_weekly_timesheet.wed }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <template slot="thuTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number min="0" value="{{ $variables.crew_weekly_timesheet.thu }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <template slot="friTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number min="0" value="{{ $variables.crew_weekly_timesheet.fri }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <template slot="satTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number min="0" value="{{ $variables.crew_weekly_timesheet.sat }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <template slot="sunTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number min="0" value="{{ $variables.crew_weekly_timesheet.sun }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <!-- Totals -->
+    <template slot="totalTpl">
+      <oj-bind-text  disabled="[[ $current.row.isnew==='N']]" value="[[ $current.data ]]"></oj-bind-text>
+    </template>
+
+    <template slot="rateTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text  disabled="[[ $current.row.isnew==='N']]" value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <!-- <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+    <oj-input-number  value="{{ $variables.crew_weekly_timesheet.rate }}"></oj-input-number>
+    </oj-bind-if> -->
+    </template>
+
+    <template slot="amountTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text disabled="[[ $current.row.isnew==='N']]" value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number   value="{{ $variables.crew_weekly_timesheet.amount }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+    <template slot="poTpl">
+      <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+        <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+      </oj-bind-if>
+      <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+        <oj-input-number value="{{ $variables.crew_weekly_timesheet.po_balance }}"></oj-input-number>
+      </oj-bind-if>
+    </template>
+
+  </oj-table>
+
+  <oj-dialog id="oj-dialog-1265843751-1" dialog-title="Auto Generate Timesheet">
+
+    <div slot="body">
+      No timesheet data found for the selected crew and week.
+      <br/><br/>
+      <b>Do you want to automatically generate the timesheet?</b>
+    </div>
+
+    <div slot="footer">
+      <oj-button chroming="callToAction" on-oj-action="[[$listeners.buttonAction4]]">
+        Yes
+      </oj-button>
+
+      <oj-button chroming="callToAction" on-oj-action="[[$listeners.buttonAction5]]">
+        No
+      </oj-button>
+    </div>
+
+  </oj-dialog>
+
+
+  <br></br>
+  <div class="oj-flex oj-sm-justify-content-flex-end" style="gap:10px;margin-bottom:10px;">
+
+  <!-- APPROVE / REJECT -->
+  <oj-bind-if test="[[ $variables.showApproveRejectButtons ]]">
+    <oj-button label="Reject"
+      chroming="callToAction"
+      class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction11]]">
+    </oj-button>
+
+    <oj-button label="Approve"
+      chroming="callToAction"
+      class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction10]]">
+    </oj-button>
+  </oj-bind-if>
+
+  <oj-bind-if test="[[ $variables.showUpdateButton ]]">
+  <oj-button
+    label="Update"
+    chroming="callToAction"
+    class="oj-button-sm"
+    on-oj-action="[[$listeners.buttonAction6]]">
+  </oj-button>
+</oj-bind-if>
+
+
+  <!-- SAVE -->
+  <oj-bind-if test="[[ $variables.showSaveButton ]]">
+    <oj-button label="Save"
+      chroming="callToAction"
+      class="oj-button-sm"
+      disabled="[[ !$variables.isSaveEnabled ]]"
+      on-oj-action="[[$listeners.buttonAction2]]">
+      <span class="oj-ux-ico-save" slot="startIcon"></span>
+    </oj-button>
+  </oj-bind-if>
+
+  <!-- SUBMIT -->
+  <oj-bind-if test="[[ $variables.showSubmitButton ]]">
+    <oj-button label="Submit"
+      chroming="callToAction"
+      class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction7]]">
+    </oj-button>
+  </oj-bind-if>
+
+</div>
+ <oj-dialog dialog-title="Confirmation" id="oj-dialog--133144997-1">
+
+  <!-- BODY -->
+  <div slot="body">
+    <div style="padding:12px; font-size:14px;">
+      Do you want to submit this timesheet into OTL ??
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div slot="footer">
+    <oj-button
+      label="Yes"
+      chroming="callToAction"
+      class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction13]]">
+    </oj-button>
+
+    <oj-button
+      label="No"
+      class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction14]]" chroming="callToAction">
+    </oj-button>
+  </div>
+
+</oj-dialog>
+
+
+  </div>

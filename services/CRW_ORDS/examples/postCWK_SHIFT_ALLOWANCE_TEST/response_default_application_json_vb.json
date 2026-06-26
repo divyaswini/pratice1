@@ -1,0 +1,11 @@
+{
+  "p_shift_id": null,                  
+  "p_shift_name": "Morning Shift",
+  "p_start_time": "09:00",
+  "p_end_time": "17:00",
+  "p_duration_hours": 8,               
+  "p_shift_allow_id": null,          
+  "p_amount": 1500,
+ 
+  "p_allowance_name": "Overtime Allowance"
+}

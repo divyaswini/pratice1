@@ -1,0 +1,25 @@
+{
+    "items": [
+        {
+            "response": "{\"processInline\":\"Y\",\"processMode\":\"TIME_SUBMIT\",\"timeRecordEvent\":[{\"startTime\":\"02-02-2026T08:00:00.000-08:00\",\"stopTime\":\"02-02-2026T18:00:00.000-08:00\",\"reporterIdType\":\"PERSON\",\"comment\":\"Regular Hours\",\"reporterId\":\"1840\",\"assignmentNumber\":\"CT1840\",\"measure\":0,\"operationType\":\"ADD\",\"timeRecordEventAttribute\":[{\"attributeName\":\"PayrollTimeType\",\"attributeValue\":\"Regular Hours US TL\"}]},{\"startTime\":\"02-02-2026T08:00:00.000-08:00\",\"stopTime\":\"02-02-2026T18:00:00.000-08:00\",\"reporterIdType\":\"PERSON\",\"comment\":\"Regular Hours\",\"reporterId\":\"1840\",\"assignmentNumber\":\"CT1840\",\"measure\":0,\"operationType\":\"ADD\",\"timeRecordEventAttribute\":[{\"attributeName\":\"PayrollTimeType\",\"attributeValue\":\"Regular Hours US TL\"}]},{\"startTime\":\"02-02-2026T08:00:00.000-08:00\",\"stopTime\":\"02-02-2026T18:00:00.000-08:00\",\"reporterIdType\":\"PERSON\",\"comment\":\"Regular Hours\",\"reporterId\":\"1840\",\"assignmentNumber\":\"CT1840\",\"measure\":80,\"operationType\":\"ADD\",\"timeRecordEventAttribute\":[{\"attributeName\":\"PayrollTimeType\",\"attributeValue\":\"Regular Hours US TL\"}]},{\"startTime\":\"02-02-2026T08:00:00.000-08:00\",\"stopTime\":\"02-02-2026T18:00:00.000-08:00\",\"reporterIdType\":\"PERSON\",\"comment\":\"Regular Hours\",\"reporterId\":\"1840\",\"assignmentNumber\":\"CT1840\",\"measure\":0,\"operationType\":\"ADD\",\"timeRecordEventAttribute\":[{\"attributeName\":\"PayrollTimeType\",\"attributeValue\":\"Regular Hours US TL\"}]},{\"startTime\":\"02-02-2026T08:00:00.000-08:00\",\"stopTime\":\"02-02-2026T18:00:00.000-08:00\",\"reporterIdType\":\"PERSON\",\"comment\":\"Regular Hours\",\"reporterId\":\"1840\",\"assignmentNumber\":\"CT1840\",\"measure\":80,\"operationType\":\"ADD\",\"timeRecordEventAttribute\":[{\"attributeName\":\"PayrollTimeType\",\"attributeValue\":\"Regular Hours US TL\"}]},{\"startTime\":\"02-02-2026T08:00:00.000-08:00\",\"stopTime\":\"02-02-2026T18:00:00.000-08:00\",\"reporterIdType\":\"PERSON\",\"comment\":\"Regular Hours\",\"reporterId\":\"1840\",\"assignmentNumber\":\"CT1840\",\"measure\":0,\"operationType\":\"ADD\",\"timeRecordEventAttribute\":[{\"attributeName\":\"PayrollTimeType\",\"attributeValue\":\"Regular Hours US TL\"}]}]}"
+        }
+    ],
+    "hasMore": false,
+    "limit": 200,
+    "offset": 0,
+    "count": 1,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/cwk_timesheet_test?end_date=08-02-2026&crew_id=245&start_date=02-02-2026"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/cwk_timesheet_test?end_date=08-02-2026&crew_id=245&start_date=02-02-2026"
+        }
+    ]
+}

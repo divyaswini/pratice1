@@ -1,0 +1,113 @@
+{
+    "items": [
+        {
+            "shift_id": 227,
+            "shift_name": "Day Shift",
+            "start_time": "09:00",
+            "end_time": "18:00",
+            "duration_hours": 9,
+            "allowance_id": 1,
+            "allowance_code": "REGULAR",
+            "allowance_name": "Regular Working Hours",
+            "unit": "HOUR",
+            "type": "HOUR",
+            "allowance_amount": 500
+        },
+        {
+            "shift_id": 227,
+            "shift_name": "Day Shift",
+            "start_time": "09:00",
+            "end_time": "18:00",
+            "duration_hours": 9,
+            "allowance_id": 1,
+            "allowance_code": "REGULAR",
+            "allowance_name": "Regular Working Hours",
+            "unit": "HOUR",
+            "type": "HOUR",
+            "allowance_amount": 400
+        },
+        {
+            "shift_id": 227,
+            "shift_name": "Day Shift",
+            "start_time": "09:00",
+            "end_time": "18:00",
+            "duration_hours": 9,
+            "allowance_id": 2,
+            "allowance_code": "OVERTIME",
+            "allowance_name": "Overtime Rate",
+            "unit": "HOUR",
+            "type": "AMOUNT",
+            "allowance_amount": 2000
+        },
+        {
+            "shift_id": 227,
+            "shift_name": "Day Shift",
+            "start_time": "09:00",
+            "end_time": "18:00",
+            "duration_hours": 9,
+            "allowance_id": 3,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "unit": "DAY",
+            "type": "AMOUNT",
+            "allowance_amount": 150
+        },
+        {
+            "shift_id": 234,
+            "shift_name": "Night Shift",
+            "start_time": "16:30",
+            "end_time": "01:00",
+            "duration_hours": 8.5,
+            "allowance_id": 3,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "unit": "DAY",
+            "type": "AMOUNT",
+            "allowance_amount": 800
+        },
+        {
+            "shift_id": 227,
+            "shift_name": "Day Shift",
+            "start_time": "09:00",
+            "end_time": "18:00",
+            "duration_hours": 9,
+            "allowance_id": 4,
+            "allowance_code": "SPECIAL",
+            "allowance_name": "Special Allowance",
+            "unit": "WEEKLY",
+            "type": "AMOUNT",
+            "allowance_amount": 1000
+        },
+        {
+            "shift_id": 234,
+            "shift_name": "Night Shift",
+            "start_time": "16:30",
+            "end_time": "01:00",
+            "duration_hours": 8.5,
+            "allowance_id": null,
+            "allowance_code": null,
+            "allowance_name": null,
+            "unit": null,
+            "type": null,
+            "allowance_amount": 500
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 7,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CREW_SHIFT_ALLOWANCES"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CREW_SHIFT_ALLOWANCES"
+        }
+    ]
+}

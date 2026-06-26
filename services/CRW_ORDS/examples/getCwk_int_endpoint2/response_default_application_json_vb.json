@@ -1,0 +1,158 @@
+{
+    "items": [
+        {
+            "int_endpoint_id": 36,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-DEC-25",
+            "last_update_date": "03-DEC-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 34,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-DEC-25",
+            "last_update_date": "03-DEC-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 35,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-DEC-25",
+            "last_update_date": "03-DEC-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 39,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-DEC-25",
+            "last_update_date": "03-DEC-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 41,
+            "module": "shift/rite",
+            "api_endpoint": "shift/rite/api",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-DEC-25",
+            "last_update_date": "03-DEC-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 40,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-DEC-25",
+            "last_update_date": "03-DEC-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 33,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-12-25",
+            "last_update_date": "03-12-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 37,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/shivani/rite",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-12-25",
+            "last_update_date": "03-12-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 38,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/shivani/rite",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-12-25",
+            "last_update_date": "03-12-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 30,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/v1/shift/sync",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T06:58:08.842Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "2025-12-03",
+            "last_update_date": "2025-12-03",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 31,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-12-25",
+            "last_update_date": "03-12-25",
+            "last_updated_by": "ADMIN_USER"
+        },
+        {
+            "int_endpoint_id": 32,
+            "module": "SHIFT_API",
+            "api_endpoint": "/api/rite/shift",
+            "status": "ACTIVE",
+            "last_sync": "2025-12-03T08:00:00Z",
+            "created_by": "ADMIN_USER",
+            "creation_date": "03-12-25",
+            "last_update_date": "03-12-25",
+            "last_updated_by": "ADMIN_USER"
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 12,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/cwk_int_endpoint"
+        },
+        {
+            "rel": "edit",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/cwk_int_endpoint"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/cwk_int_endpoint"
+        }
+    ]
+}

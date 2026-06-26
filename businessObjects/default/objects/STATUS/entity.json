@@ -1,0 +1,116 @@
+{
+    "fields": [
+        {
+            "type": "number",
+            "name": "id",
+            "internal": false,
+            "key": true,
+            "oid": "2611f482-2cc2-4c0e-a303-493dc4581d51",
+            "required": true,
+            "unique": true,
+            "displayLabel": "Id"
+        },
+        {
+            "type": "datetime",
+            "name": "creationDate",
+            "internal": false,
+            "oid": "d9768600-3f67-4bf1-8e75-291629e6a8f2",
+            "displayLabel": "Created",
+            "historyType": "timeCreated"
+        },
+        {
+            "type": "datetime",
+            "name": "lastUpdateDate",
+            "internal": false,
+            "oid": "c0c02584-8be0-4f33-b6a3-0d0c6a1e340a",
+            "displayLabel": "Last Updated",
+            "historyType": "timeUpdated"
+        },
+        {
+            "type": "string",
+            "name": "createdBy",
+            "internal": false,
+            "oid": "e2679af7-9708-40b1-8549-12a5ea03c8e1",
+            "displayLabel": "Created By",
+            "historyType": "createdBy"
+        },
+        {
+            "type": "string",
+            "name": "lastUpdatedBy",
+            "internal": false,
+            "oid": "33bb9ede-0ffb-44b8-b621-4ddd0cec8f63",
+            "displayLabel": "Last Updated By",
+            "historyType": "updatedBy"
+        },
+        {
+            "type": "number",
+            "name": "versionNumber",
+            "internal": false,
+            "oid": "a8b9b96a-6280-4c38-bb53-2dafeea684e0",
+            "displayLabel": "Version Number",
+            "historyType": "versionNumber"
+        },
+        {
+            "type": "string",
+            "name": "aCTIVE",
+            "oid": "0a163b4b-3ee9-43f1-97e7-09762740ed94",
+            "displayLabel": "ACTIVE"
+        },
+        {
+            "type": "string",
+            "name": "iNACTIVE",
+            "oid": "3b4792ba-17a6-458f-83f7-9b97a38b84ca",
+            "displayLabel": "INACTIVE"
+        }
+    ],
+    "name": "STATUS",
+    "oid": "914cdd5a-43d1-4d4b-8eac-f6163ffb8efd",
+    "displayLabel": "Status",
+    "security": {
+        "type": "local",
+        "acl": [
+            {
+                "roleId": "approle.anonymous.user",
+                "privileges": [
+                    {
+                        "name": "view",
+                        "value": true
+                    },
+                    {
+                        "name": "create",
+                        "value": true
+                    },
+                    {
+                        "name": "update",
+                        "value": true
+                    },
+                    {
+                        "name": "delete",
+                        "value": true
+                    }
+                ]
+            },
+            {
+                "roleId": "approle.authenticated.user",
+                "privileges": [
+                    {
+                        "name": "view",
+                        "value": false
+                    },
+                    {
+                        "name": "create",
+                        "value": false
+                    },
+                    {
+                        "name": "update",
+                        "value": false
+                    },
+                    {
+                        "name": "delete",
+                        "value": false
+                    }
+                ]
+            }
+        ]
+    }
+}

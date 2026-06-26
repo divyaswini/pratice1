@@ -1,0 +1,40 @@
+{
+    "items": [
+        {
+            "project_number": "00009900"
+        },
+        {
+            "project_number": "00009801"
+        },
+        {
+            "project_number": "PCS10015"
+        },
+        {
+            "project_number": "PCS10021"
+        },
+        {
+            "project_number": "PCS10028"
+        },
+        {
+            "project_number": "PCS10002"
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 6,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_ERP_PROJECT_NUMBER_GETALL"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_ERP_PROJECT_NUMBER_GETALL"
+        }
+    ]
+}

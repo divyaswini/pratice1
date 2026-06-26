@@ -1,0 +1,46 @@
+{
+    "items": [
+        {
+            "shift_id": 272,
+            "shift_name": "DAYSHIFT",
+            "start_time": "09:00",
+            "end_time": "18:00",
+            "duration_hours": 9,
+            "shift_created_by": null,
+            "shift_creation_date": null,
+            "shift_last_update_date": null,
+            "shift_last_updated_by": null,
+            "shift_allow_id": 301,
+            "allowance_id": 124,
+            "amount": 8000,
+            "effective_start": null,
+            "effective_end": null,
+            "allow_created_by": null,
+            "allow_creation_date": null,
+            "allow_last_update_date": null,
+            "allow_last_updated_by": null
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 1,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCE"
+        },
+        {
+            "rel": "edit",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCE"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_SHIFT_ALLOWANCE"
+        }
+    ]
+}

@@ -1,0 +1,106 @@
+{
+    "items": [
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "OVERTIME",
+            "allowance_name": "Overtime Rate",
+            "amount": 1000,
+            "allowance_id": 2,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 202
+        },
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "OVERTIME",
+            "allowance_name": "Overtime Rate",
+            "amount": 1000,
+            "allowance_id": 2,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 210
+        },
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "amount": 1500,
+            "allowance_id": 3,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 203
+        },
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "MEAL",
+            "allowance_name": "Meal Allowance",
+            "amount": 1500,
+            "allowance_id": 3,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 211
+        },
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "SPECIAL",
+            "allowance_name": "Special Allowance",
+            "amount": null,
+            "allowance_id": 4,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 194
+        },
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "SPECIAL",
+            "allowance_name": "Special Allowance",
+            "amount": null,
+            "allowance_id": 4,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 186
+        },
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "SA001",
+            "allowance_name": "HEALTH ALLOWANCE",
+            "amount": null,
+            "allowance_id": 104,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 195
+        },
+        {
+            "cwk_worker_id": 1035,
+            "allowance_code": "SA001",
+            "allowance_name": "HEALTH ALLOWANCE",
+            "amount": null,
+            "allowance_id": 104,
+            "unit": null,
+            "type": null,
+            "worker_allow_id": 187
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 8,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_WORKER_ALLOW_GETBYID?worker_id=1035"
+        },
+        {
+            "rel": "edit",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_WORKER_ALLOW_GETBYID?worker_id=1035"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_WORKER_ALLOW_GETBYID?worker_id=1035"
+        }
+    ]
+}

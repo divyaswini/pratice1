@@ -1,0 +1,836 @@
+{
+    "items": [
+        {
+            "TaskId": 300000868647952,
+            "TaskNumber": "2121",
+            "TaskName": "Discovery",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000027371007E0002000000017371007E0002000000037372001B6F7261636C652E6A626F2E646F6D61696E2E4E756C6C56616C75655899C1C58DAABEEB02000149000A6D53514C54797065496478700000000C78"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544100000000EACED00057708000110D96535440E0000000EACED00057708000110D96535440FFFFFFFFF/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647955,
+            "TaskNumber": "2118",
+            "TaskName": "Planning",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000027371007E0002000000017371007E00020000000471007E000578"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544130000000EACED00057708000110D9653544110000000EACED00057708000110D9653544120000000EACED0005770800005AF3AC7FBC74/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647958,
+            "TaskNumber": "2115",
+            "TaskName": "Development",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000037371007E0002000000047371007E0002000000077371007E00020000000178"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544160000000EACED00057708000110D9653544140000000EACED00057708000110D9653544150000000EACED0005770800005AF3AC7FBC75/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647976,
+            "TaskNumber": "2097",
+            "TaskName": "APEX Development",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000037371007E00020000000271007E00047372001B6F7261636C652E6A626F2E646F6D61696E2E4E756C6C56616C75655899C1C58DAABEEB02000149000A6D53514C54797065496478700000000C78"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544280000000EACED00057708000110D9653544260000000EACED00057708000110D965354427FFFFFFFF/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647979,
+            "TaskNumber": "2094",
+            "TaskName": "EBS Package",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000027371007E00020000000171007E00047372001B6F7261636C652E6A626F2E646F6D61696E2E4E756C6C56616C75655899C1C58DAABEEB02000149000A6D53514C54797065496478700000000C78"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442B0000000EACED00057708000110D9653544290000000EACED00057708000110D96535442AFFFFFFFF/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647982,
+            "TaskNumber": "2091",
+            "TaskName": "UI Design",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000027371007E00020000000171007E00047372001B6F7261636C652E6A626F2E646F6D61696E2E4E756C6C56616C75655899C1C58DAABEEB02000149000A6D53514C54797065496478700000000C78"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535442E0000000EACED00057708000110D96535442C0000000EACED00057708000110D96535442DFFFFFFFF/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647973,
+            "TaskNumber": "2100",
+            "TaskName": "SIT ",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000047371007E0002000000037371007E0002000000067371007E00020000000278"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544250000000EACED00057708000110D9653544230000000EACED00057708000110D9653544240000000EACED0005770800005AF3AC7FBC79/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647961,
+            "TaskNumber": "2112",
+            "TaskName": "Testing",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000027371007E0002000000017371007E00020000000671007E000578"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D9653544190000000EACED00057708000110D9653544170000000EACED00057708000110D9653544180000000EACED0005770800005AF3AC7FBC78/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647964,
+            "TaskNumber": "2109",
+            "TaskName": "Deployment",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000027371007E0002000000017371007E00020000000571007E000478"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441C0000000EACED00057708000110D96535441A0000000EACED00057708000110D96535441B0000000EACED0005770800005AF3AC7FBC76/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "TaskId": 300000868647967,
+            "TaskNumber": "2106",
+            "TaskName": "Go Live",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77",
+                    "name": "Tasks",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000004770400000004737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000027371007E0002000000017371007E00020000000571007E000478"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77",
+                    "name": "Tasks",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073",
+                    "name": "projects",
+                    "kind": "item"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/lov/WorkTypes",
+                    "name": "WorkTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/lov/ProjectOrganization",
+                    "name": "ProjectOrganization",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/lov/ServiceTypes",
+                    "name": "ServiceTypes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "lov",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/lov/BurdenSchedules",
+                    "name": "BurdenSchedules",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/child/ExpenseResourceAssignments",
+                    "name": "ExpenseResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/child/LaborResourceAssignments",
+                    "name": "LaborResourceAssignments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/child/TaskAttachments",
+                    "name": "TaskAttachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/child/TaskTransactionControls",
+                    "name": "TaskTransactionControls",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks/00040000000EACED00057708000110D96535441F0000000EACED00057708000110D96535441D0000000EACED00057708000110D96535441E0000000EACED0005770800005AF3AC7FBC77/child/TasksDFF",
+                    "name": "TasksDFF",
+                    "kind": "collection"
+                }
+            ]
+        }
+    ],
+    "count": 10,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projects/300000868650073/child/Tasks",
+            "name": "Tasks",
+            "kind": "collection"
+        }
+    ]
+}

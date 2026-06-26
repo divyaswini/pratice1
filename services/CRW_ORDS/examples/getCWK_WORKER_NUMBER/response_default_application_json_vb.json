@@ -1,0 +1,49 @@
+{
+    "items": [
+        {
+            "cwk_worker_number": "CWK1018"
+        },
+        {
+            "cwk_worker_number": "CWK1008"
+        },
+        {
+            "cwk_worker_number": "CWK1001"
+        },
+        {
+            "cwk_worker_number": "CWK1002"
+        },
+        {
+            "cwk_worker_number": "CWK1003"
+        },
+        {
+            "cwk_worker_number": "CWK1004"
+        },
+        {
+            "cwk_worker_number": "CWK12345"
+        },
+        {
+            "cwk_worker_number": "CWK1010"
+        },
+        {
+            "cwk_worker_number": "CWK12345"
+        }
+    ],
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "count": 9,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_WORKER_NUMBER"
+        },
+        {
+            "rel": "describedby",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/metadata-catalog/CWK/item"
+        },
+        {
+            "rel": "first",
+            "href": "http://129.158.228.138:8080/ords/contingentrite/CWK/CWK_WORKER_NUMBER"
+        }
+    ]
+}

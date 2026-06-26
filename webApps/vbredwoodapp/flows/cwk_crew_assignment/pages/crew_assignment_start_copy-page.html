@@ -1,0 +1,558 @@
+<oj-sp-welcome-page id="oj-sp-wp1" page-title="Crew Assignment"
+  illustration-background="[[ $variables.illustrationBackground ]]"
+  illustration-foreground="[[ $variables.illustrationForeground ]]" background-color="dark-pebble"
+  description-text="Group Contingent Workers into Crews for Time Management">
+
+
+
+
+
+  <!-- <h6 class="oj-header">Crew Header Information</h6> -->
+  <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+    <oj-form-layout columns="2" max-columns="2" label-edge="top">
+
+
+      <oj-select-single label-hint="Crew Name" item-text="crew_name" value="{{ $variables.crewdata }}"
+        on-value-item-changed="[[$listeners.selectValueItem8]]"
+        data="[[$variables.getCWKCREWGETALLBYCREWNAMEListSDP2]]">
+      </oj-select-single>
+
+
+      <div style="display:flex; gap:10px; align-items:center; margin-top:22px;">
+
+
+        <oj-button label="Search" chroming="callToAction" on-oj-action="[[$listeners.buttonAction10]]"
+          class="oj-button-sm">
+          <span class="oj-ux-ico-search" slot="startIcon"></span>
+        </oj-button>
+
+
+        <oj-button label="Add" chroming="callToAction" on-oj-action="[[$listeners.buttonActionAdd]]"
+          class="oj-button-sm">
+          <span class="oj-ux-ico-plus" slot="startIcon"></span>
+        </oj-button>
+        <!-- <oj-button label="Delete" class="oj-button-sm" chroming="callToAction"
+          on-oj-action="[[$listeners.buttonAction11]]">
+          <span class="oj-ux-ico-delete-all" slot="startIcon"></span>
+        </oj-button> -->
+        <oj-button label="Reset" class="oj-button-sm" chroming="callToAction"
+          on-oj-action="[[$listeners.buttonAction14]]">
+          <span class="oj-ux-ico-dirty-data-reset" slot="startIcon"></span>
+        </oj-button>
+
+
+
+      </div>
+
+    </oj-form-layout>
+
+
+    <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Crew Header Information</h6>
+
+  </div>
+
+  <!-- <div class="oj-flex oj-sm-justify-content-flex-end" style="gap: 10px; margin-bottom: 10px;">
+    <div class="oj-flex-item oj-sm-flex-initial">
+        <oj-button label="Create Crew" chroming="callToAction" class="oj-button-sm">
+          <span class="oj-ux-ico-plus" slot="startIcon"></span>
+        </oj-button>
+    </div>
+    
+    <oj-button label="Export" class="oj-button-sm" chroming="callToAction"></oj-button>
+  </div> -->
+
+
+  <oj-form-layout columns="7" label-edge="top">
+
+    <oj-input-text label-hint="Crew Name" value="{{ $variables.headerinfo.crew_name }}"
+      readonly="[[ $variables.readonly ]]">
+    </oj-input-text>
+
+    <!-- <oj-select-single label-hint="Customer Name" data="[[$variables.customerNamesListSDP]]" item-text="customernames"
+      disabled="[[ $variables.readonly ]]" on-value-item-changed="[[$listeners.selectValueItem]]">
+    </oj-select-single> -->
+
+
+
+    <oj-input-date label-hint="Crew Start Date" value="{{ $variables.headerinfo.crew_start_date }}"
+      readonly="[[ $variables.readonly ]]" converter='{"type": "datetime", "options": {"pattern":"dd-MMM-yyyy"}}'>
+    </oj-input-date>
+
+    <oj-input-date label-hint="Crew End Date" value="{{ $variables.headerinfo.crew_end_date }}"
+      readonly="[[ $variables.readonly ]]" converter='{"type": "datetime", "options": {"pattern":"dd-MMM-yyyy"}}'>
+    </oj-input-date>
+
+
+
+    <oj-select-single label-hint="Shift" item-text="shift_name" data="[[ $variables.shiftdata ]]"
+      value="{{ $variables.headerinfo.shift_id }}" disabled="[[ $variables.readonly ]]"
+      on-value-item-changed="[[$listeners.selectValueItem7]]">
+    </oj-select-single>
+
+
+    <div class="oj-flex oj-sm-flex-wrap-nowrap oj-sm-align-items-center"
+      style="margin-top:22px; min-width:220px; gap:10px;">
+
+      <!-- <oj-bind-if test="[[ $variables.buttonhide ]]" -->
+      <oj-button label="Allowance" class="oj-button-sm" chroming="callToAction" disabled="[[ !$variables.buttonhide ]]"
+        on-oj-action="[[$listeners.buttonAction4]]">
+
+        <span class="oj-ux-ico-plus" slot="startIcon"></span>
+      </oj-button>
+
+      </oj-bind-if>
+
+
+    </div>
+
+  </oj-form-layout>
+
+
+
+
+
+
+
+  <div class="oj-flex">
+    <div class="oj-flex-item oj-sm-12 oj-md-10"></div>
+  </div>
+  <div class="oj-flex oj-sm-justify-content-flex-end" style="gap: 10px; margin-bottom: 10px;">
+  </div>
+  <div>
+    <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+      <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Timesheet Configuration</h6>
+
+    </div>
+  </div>
+  <oj-form-layout columns="4" max-columns="4" label-edge="top">
+    <oj-select-single label-hint="Timesheet Layout" item-text="names"
+      value="{{ $variables.headerinfo.timesheet_frequency }}" data="[[$variables.layoutListSDP2]]"
+      readonly="[[ $variables.readonly ]]">
+    </oj-select-single>
+    <oj-input-number label-hint="Work Hours" min="0" max="100" step="1" value="{{ $variables.headerinfo.work_hours }}"
+      readonly="[[ $variables.readonly ]]">
+    </oj-input-number>
+    <oj-select-single label-hint="Work Logging Type" data="[[$variables.workhrsListSDP]]" item-text="names"
+      value="{{ $variables.headerinfo.worklogin_type }}" readonly="[[ $variables.readonly ]]">
+    </oj-select-single>
+    <oj-select-single label-hint="Timesheet Entry Method" data="[[$variables.timeentryMethodListSDP]]" item-text="names"
+      value="{{ $variables.headerinfo.timesheet_submission_method }}" readonly="[[ $variables.readonly ]]">
+    </oj-select-single>
+    <oj-select-single label-hint="Approval Method" data="[[$variables.approvalListSDP]]" item-text="names"
+      value="{{ $variables.headerinfo.timesheet_approval_method }}" readonly="[[ $variables.readonly ]]">
+    </oj-select-single>
+    <oj-select-single label-hint="Week Start Day" data="[[$variables.weekdaysListSDP]]" item-text="names"
+      value="{{ $variables.headerinfo.weekstartday }}" readonly="[[ $variables.readonly ]]"></oj-select-single>
+    <oj-select-single label-hint="Week End Day" data="[[$variables.weekdaysListSDP2]]" item-text="names"
+      value="{{ $variables.headerinfo.weekendday }}" readonly="[[ $variables.readonly ]]"></oj-select-single>
+
+    <div>
+      <oj-label>&nbsp;</oj-label>
+      <oj-button label="Save" class="oj-button-sm" chroming="callToAction" on-oj-action="[[$listeners.buttonAction9]]">
+        <span class="oj-ux-ico-save" slot="startIcon"></span>
+      </oj-button>
+    </div>
+
+
+
+  </oj-form-layout>
+  <div>
+    <div style="margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #C74634">
+      <h6 style="margin:0px 0px; font-weight:600; font-size:0.95rem;">Crew Members</h6>
+    </div>
+  </div>
+
+  <div class="oj-flex oj-sm-justify-content-flex-end" style="gap: 10px; margin-bottom: 10px;">
+    <oj-button label="Add Worker to Crew" class="oj-button-sm" chroming="callToAction"
+      on-oj-action="[[$listeners.buttonAction]]">
+      <span class="oj-ux-ico-plus" slot="startIcon"></span>
+    </oj-button>
+  </div>
+
+  <div style="width:94vw !important">
+    <oj-table scroll-policy="loadMoreOnScroll" class="oj-flex-item oj-md-12 oj-sm-width-full"
+      data="[[ $variables.tableBDP.instance ]]"
+      columns='[{"headerText":"Worker Name","field":"worker_name","template":"workername","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"CWK Number","template":"num","headerStyle":"background-color:black; color:white; font-weight:bold;","field":"cwk_worker_number"},{"headerText":"Shift Name","field":"shift_name","width":"140px","template":"shift name","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"From Date","field":"from_date","width":"120px","template":"fromdate","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"To Date","field":"to_date","width":"120px","template":"todate","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Project","width":"140px","template":"project","headerStyle":"background-color:black; color:white; font-weight:bold;","field":"project_number"},{"headerText":"Task","field":"task_number","width":"120px","template":"task","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"PO Number","field":"po_number","template":"ponum","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"PO Line","field":"po_line","template":"poline","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"WorkHours","field":"qty","width":"140px","template":"workhrs","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"%Allowcation","field":"percentage_of_allowcation","width":"165px","template":"percentage","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Unit Rate","template":"unitrate","headerStyle":"background-color:black; color:white; font-weight:bold;","field":"unit_rate"},{"headerText":"Action","field":"","template":"Action","headerStyle":"background-color:black; color:white; font-weight:bold;"}]'
+      on-oj-before-row-edit="[[$listeners.tableBeforeRowEdit]]" edit-mode="rowEdit"
+      on-oj-before-row-edit-end="[[$listeners.tableBeforeRowEditEnd]]" selection-mode.row="single" display="grid">
+
+
+
+
+      <template slot="num">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-input-text disabled="[[ $current.row.isnew==='N']]"
+            value="{{ $variables.tablevariable.cwk_worker_number }}"></oj-input-text>
+        </oj-bind-if>
+      </template>
+
+      <template slot="workhrs">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-input-text value="{{ $variables.tablevariable.qty }}">
+          </oj-input-text>
+        </oj-bind-if>
+      </template>
+
+
+      <!-- <template slot="fromdate">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-input-date  disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.tablevariable.from_date }}"></oj-input-date>
+        </oj-bind-if>
+      </template> -->
+
+      <template slot="fromdate" data-oj-as="cell">
+        <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+          <oj-bind-text value="[[ $functions.formatDate2ToDDMMMYYYY(cell.row.from_date) ]]">
+          </oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+          <oj-input-date disabled="[[ cell.row.isnew === 'N' ]]" value="{{ $variables.tablevariable.from_date }}">
+          </oj-input-date>
+        </oj-bind-if>
+      </template>
+
+
+
+      <template slot="poline">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-input-text disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.tablevariable.po_line }}">
+          </oj-input-text>
+        </oj-bind-if>
+      </template>
+
+      <!-- <template slot="ponum">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-input-text disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.tablevariable.po_number }}">
+          </oj-input-text>
+        </oj-bind-if>
+      </template> -->
+
+      <template slot="ponum">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-select-single data="[[ $variables.ponumadp ]]" value="{{ $variables.tablevariable.po_number }}"
+            item-text="po_number"></oj-select-single>
+
+          
+         
+        </oj-bind-if>
+      </template>
+
+
+     
+
+      <!-- <template slot="project">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-select-single label-hint="" value="{{ $variables.tablevariable.project_number }}"
+            item-text="project_number" on-value-item-changed="[[$listeners.selectValueItem9]]"
+            data="[[$variables.getCWKGETWORKERDATABYNAMEListSDP4]]"></oj-select-single>
+        </oj-bind-if>
+      </template> -->
+
+      <template slot="project">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-select-single label-hint="" value="{{ $variables.tablevariable.project_number }}"
+            item-text="project_number" on-value-item-changed="[[$listeners.selectValueItem9]]"
+            data="[[ $variables.projectadp ]]"></oj-select-single>
+        </oj-bind-if>
+      </template>
+
+      <template slot="shift name">
+        <oj-bind-if test='[[$current.mode==="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-select-single data="[[ $variables.tableshift ]]" item-text="shift_name"
+            disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.tablevariable.shift_name }}"
+            on-value-item-changed="[[$listeners.selectValueItem6]]">
+          </oj-select-single>
+        </oj-bind-if>
+      </template>
+
+
+      <!-- <template slot="task">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-select-single data="[[$variables.getCWKGETWORKERDATABYNAMEListSDP5]]" item-text="task_number"
+            value="{{ $variables.tablevariable.task_number }}" on-value-item-changed="[[$listeners.selectValueItem10]]">
+          </oj-select-single>
+        </oj-bind-if>
+      </template> -->
+
+
+      <template slot="task">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-select-single data="[[ $variables.taskadp ]]" item-text="task_number"
+            value="{{ $variables.tablevariable.task_number }}" on-value-item-changed="[[$listeners.selectValueItem11]]">
+          </oj-select-single>
+        </oj-bind-if>
+      </template>
+
+
+      <template slot="todate" data-oj-as="cell">
+        <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+          <oj-bind-text value="[[ $functions.formatDate2ToDDMMMYYYY(cell.row.to_date) ]]">
+          </oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+          <oj-input-date value="{{ $variables.tablevariable.to_date }}">
+          </oj-input-date>
+        </oj-bind-if>
+      </template>
+
+      <template slot="unitrate">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[ $current.data]]"></oj-bind-text>
+        </oj-bind-if>
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-input-text disabled="[[ $current.row.isnew==='N']]" value="{{ $variables.tablevariable.unit_rate }}">
+          </oj-input-text>
+      </template>
+
+      <template slot="workername">
+
+        <!-- NAVIGATION MODE -->
+        <oj-bind-if test="[[ $current.mode === 'navigation' ]]">
+          <span :title="[[ $current.data ]]">
+      <oj-bind-text value="[[ $current.data ]]"></oj-bind-text>
+    </span>
+        </oj-bind-if>
+
+        <!-- EDIT MODE -->
+        <oj-bind-if test="[[ $current.mode === 'edit' ]]">
+          <oj-select-single data="[[ $variables.workernameadp ]]" item-text="worker_name"
+            value="{{ $variables.tablevariable.worker_name }}" disabled="[[ $current.row.isnew === 'N' ]]"
+            on-value-item-changed="[[$listeners.selectValueItem5]]">
+          </oj-select-single>
+        </oj-bind-if>
+
+      </template>
+
+
+      <!-- <template slot="Action">
+  <oj-bind-if test='[[$current.row.crew_member_id]]'>
+    <oj-button
+      on-click="[[$listeners.iconClick]]"
+      class="oj-button-sm"
+      chroming="borderless">
+      <span class="oj-ux-ico-plus"></span>
+    </oj-button>
+  </oj-bind-if>
+</template> -->
+
+      <template slot="Action">
+        <oj-bind-if test='[[$current.row.crew_member_id]]'>
+          <oj-button on-click="[[$listeners.iconClick]]" chroming="borderless" class="oj-button-sm">
+            <span style="
+        font-size:22px;
+        font-weight:900;
+        line-height:1;
+      ">+</span>
+          </oj-button>
+        </oj-bind-if>
+      </template>
+
+
+
+
+
+
+      <!-- <template slot="Delete">
+        <oj-button on-click="[[$listeners.iconClick3]]" class="oj-button-sm" chroming="borderless">
+          <span class="oj-ux-ico-delete-all" >
+            <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+          </span>
+        </oj-button>
+      </template> -->
+
+      <template slot="percentage">
+        <oj-bind-if test='[[$current.mode=="navigation"]]'>
+          <oj-bind-text value="[[$current.data]]"></oj-bind-text>
+        </oj-bind-if>
+
+        <oj-bind-if test='[[$current.mode=="edit"]]'>
+          <oj-input-number label-hint="" value="{{ $variables.tablevariable.percentage_of_allowcation }}">
+          </oj-input-number>
+        </oj-bind-if>
+      </template>
+
+  </div>
+  <div class="oj-flex oj-sm-justify-content-flex-end" style="gap: 10px; margin-top: 10px;">
+    <oj-button label="Save Crew" class="oj-button-sm" chroming="callToAction"
+      on-oj-action="[[$listeners.buttonAction2]]">
+      <span class="oj-ux-ico-save" slot="startIcon"></span>
+    </oj-button>
+
+    <!-- <oj-button label="Cancel" class="oj-button-sm" chroming="callToAction">
+      <span class="oj-ux-ico-cancel" slot="startIcon"></span>
+    </oj-button> -->
+  </div>
+
+  <oj-dialog dialog-title="Create Allowance" id="oj-dialog--1234271565-1"
+    style="width: 950px; max-width: 90vw; height: 450px; max-height: 90vh;">
+    <div slot="body">
+      <oj-form-layout columns="2" label-edge="top">
+        <oj-select-single label-hint="Allowance Name" item-text="allowance_name"
+          value="{{ $variables.getallowance.allowance_name }}" data="[[ $variables.shiftadp ]]"
+          on-value-item-changed="[[$listeners.selectValueItem3]]"></oj-select-single>
+
+        <oj-input-text label-hint="Amount" value="{{ $variables.getallowance.amount }}"></oj-input-text>
+        <oj-menu-select-many></oj-menu-select-many>
+
+
+      </oj-form-layout>
+      <div>
+        <oj-table scroll-policy="loadMoreOnScroll" style="width:100%" layout="fixed"
+          data="[[ $variables.crewAllowanceadp ]]" selection-mode.row="single"
+          selected.row="{{ $variables.selectedallowance }}"
+          columns='[{"headerText":"Allowance Name","field":"allowance_name","headerStyle":"background-color:black; color:white; font-weight:bold;","width":200},{"headerText":"Amount","template":"Amount","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Type","field":"type","headerStyle":"background-color:black; color:white; font-weight:bold;","width":150},{"headerText":"Unit","field":"unit","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Edit","template":"Edit","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Delete","template":"Delete","headerStyle":"background-color:black; color:white; font-weight:bold;"}]'>
+
+          <!-- Amount -->
+          <!-- Amount -->
+          <template slot="Amount" data-oj-as="cell">
+            <oj-bind-if test="[[ cell.row.type === 'AMOUNT' ]]">
+              <oj-bind-text value="[[ cell.row.amount ]]"></oj-bind-text>
+            </oj-bind-if>
+
+            <oj-bind-else>
+              <span></span>
+            </oj-bind-else>
+          </template>
+
+
+          <!-- Edit -->
+          <!-- Edit -->
+          <template slot="Edit" data-oj-as="cell">
+            <oj-bind-if test="[[ 
+      cell.row.type === 'AMOUNT' &&
+      cell.row.amount !== null &&
+      cell.row.amount !== undefined &&
+      cell.row.amount !== ''
+    ]]">
+              <span
+      class="oj-ux-ico-edit"
+      style="cursor:pointer"
+      on-click="[[$listeners.iconClick2]]">
+    </span>
+            </oj-bind-if>
+
+            <oj-bind-else>
+              <span></span>
+            </oj-bind-else>
+          </template>
+
+          <!-- Delete -->
+          <template slot="Delete">
+            <oj-button chroming="borderless" on-oj-action="[[$listeners.buttonAction12]]">
+              <span class="oj-ux-ico-delete-all" slot="startIcon"></span>
+            </oj-button>
+          </template>
+
+        </oj-table>
+
+
+      </div>
+    </div>
+    <div slot="footer">
+
+      <oj-button label="Save" chroming="callToAction" class="oj-button-sm"
+        on-oj-action="[[$listeners.buttonAction6]]">
+        <span class="oj-ux-ico-save" slot="startIcon"></span>
+      </oj-button>
+
+      <oj-button chroming="callToAction" on-oj-action="[[$listeners.buttonAction5]]" class="oj-button-sm">
+        <span class="oj-ux-ico-close" slot="startIcon"></span>Close
+      </oj-button>
+    </div>
+  </oj-dialog>
+
+  <oj-dialog dialog-title="Shift Allowance" id="oj-dialog--1234271565-2"
+    style="width: 950px; max-width: 90vw; height: 450px; max-height: 90vh;">
+    <div slot="body">
+      <div class="oj-flex">
+        <div class="oj-flex-item oj-sm-12 oj-md-12">
+          <oj-form-layout columns="2" label-edge="top">
+            <oj-select-single label-hint="Allowance Name" data="[[ $variables.shiftworker ]]" item-text="allowance_name"
+              on-value-item-changed="[[$listeners.selectValueItem4]]"
+              value="{{ $variables.shiftallowance.allowance_name }}"></oj-select-single>
+            <oj-input-text label-hint="Amount" value="{{ $variables.shiftallowance.amount }}"></oj-input-text>
+          </oj-form-layout>
+
+          <oj-table scroll-policy="loadMoreOnScroll" style="width:100%" data="[[ $variables.tableworkeradp ]]"
+            columns='[{"headerText":"Allowance Name","field":"allowance_name","headerStyle":"background-color:black; color:white; font-weight:bold;","width":200},{"headerText":"Amount","template":"Amount","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Type","field":"type","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Unit","field":"unit","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Edit","template":"Edit","headerStyle":"background-color:black; color:white; font-weight:bold;"},{"headerText":"Delete","template":"Delete","headerStyle":"background-color:black; color:white; font-weight:bold;"}]'>
+
+            <!-- Amount -->
+            <template slot="Amount">
+              <oj-bind-if test='[[$current.row.type === "AMOUNT"]]'>
+                <oj-bind-text value="[[$current.row.amount]]"></oj-bind-text>
+              </oj-bind-if>
+            </template>
+
+            <!-- Edit -->
+            <template slot="Edit">
+              <oj-bind-if test="[[ 
+      $current.row.type === 'AMOUNT' &&
+      $current.row.amount !== null &&
+      $current.row.amount !== '' 
+    ]]">
+                <span
+      class="oj-ux-ico-edit"
+      style="cursor:pointer"
+      on-click="[[$listeners.iconClick4]]">
+    </span>
+              </oj-bind-if>
+            </template>
+
+
+            <!-- Delete -->
+            <template slot="Delete">
+              <oj-button chroming="borderless" on-oj-action="[[$listeners.buttonAction13]]">
+                <span class="oj-ux-ico-delete-all" slot="startIcon"></span>
+              </oj-button>
+            </template>
+
+          </oj-table>
+
+
+
+        </div>
+      </div>
+    </div>
+    <div slot="footer">
+      <oj-button label="Save" chroming="callToAction" class="oj-button-sm"
+        on-oj-action="[[$listeners.buttonAction8]]">
+        <span class="oj-ux-ico-save" slot="startIcon"></span>
+      </oj-button>
+      <oj-button on-oj-action="[[$listeners.buttonAction7]]" chroming="callToAction" class="oj-button-sm">
+        <span class="oj-ux-ico-close" slot="startIcon"></span>Close
+      </oj-button>
+    </div>
+  </oj-dialog>
